@@ -2,8 +2,11 @@
 
 Prototype **non officiel**, en attente de validation par la direction (GST-RSK). Site statique, français et arabe, sans formulaire, cookie ni collecte de données.
 
-- Textes : `source/contenu.mjs` (services, urgences, questions, actualités) et `source/build.mjs` (autres pages).
-- Régénérer les pages : `node source/build.mjs` (aucune dépendance).
+- Contenu modifiable : Google Sheet « Contenu du site HER » (identifiant dans `source/feuille.json`). Relu chaque heure par `.github/workflows/publier.yml`.
+- Publier tout de suite : onglet Actions > Publier le site > Run workflow.
+- Signes d'alerte et numéros d'urgence : `source/contenu.mjs`, volontairement hors de la feuille. Autres pages : `source/build.mjs`.
+- `source/donnees.json` est une copie de secours. Si la feuille est illisible, la dernière version en ligne est conservée.
+- Pages doit être réglé sur la source « GitHub Actions ».
 - Avant toute mise en ligne officielle : faire valider les textes médicaux, confirmer les mentions « À confirmer », puis retirer le bandeau et la balise `noindex`.
 
 Ne jamais ajouter ici de données de patients, de coordonnées personnelles d'agents ou de plans techniques.

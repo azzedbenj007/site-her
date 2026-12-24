@@ -1,0 +1,491 @@
+{
+ "maj": "2026-12-24",
+ "infos": {
+  "telephone": [
+   "05 37 67 64 64",
+   "05 37 67 64 64",
+   false
+  ],
+  "adresse": [
+   "Avenue Ibn Rochd, Souissi, Rabat",
+   "شارع ابن رشد، السويسي، الرباط",
+   true
+  ]
+ },
+ "services": [
+  {
+   "id": "urgences",
+   "cat": "urg",
+   "confirme": true,
+   "n": [
+    "Urgences pédiatriques",
+    "المستعجلات الطبية للأطفال"
+   ],
+   "r": [
+    "Accueil et prise en charge des enfants dont l’état ne peut pas attendre : gêne respiratoire, convulsions, forte fièvre du nourrisson, déshydratation, intoxication.",
+    "استقبال الأطفال الذين لا تحتمل حالتهم الانتظار والتكفل بهم: صعوبة التنفس، التشنجات، الحمى الشديدة لدى الرضيع، الجفاف، التسمم."
+   ],
+   "a": [
+    "Directement, sans rendez-vous.",
+    "مباشرة، دون موعد."
+   ],
+   "d": [
+    "Carnet de santé, médicaments en cours, pièce d’identité du parent. Ne retardez jamais la venue pour un papier manquant.",
+    "الدفتر الصحي، الأدوية الحالية، بطاقة هوية أحد الوالدين. لا تؤخروا المجيء أبداً بسبب وثيقة ناقصة."
+   ],
+   "h": null
+  },
+  {
+   "id": "urgences-chirurgicales",
+   "cat": "urg",
+   "confirme": true,
+   "n": [
+    "Urgences chirurgicales pédiatriques",
+    "المستعجلات الجراحية للأطفال"
+   ],
+   "r": [
+    "Prise en charge des blessures, fractures, brûlures et douleurs du ventre qui peuvent nécessiter une opération.",
+    "التكفل بالجروح والكسور والحروق وآلام البطن التي قد تتطلب عملية جراحية."
+   ],
+   "a": [
+    "Directement, sans rendez-vous.",
+    "مباشرة، دون موعد."
+   ],
+   "d": [
+    "Gardez l’enfant à jeun jusqu’à l’avis du médecin si une opération est possible. Apportez les radios déjà faites.",
+    "أبقوا الطفل صائماً إلى حين رأي الطبيب إذا كانت العملية محتملة. أحضروا صور الأشعة المنجزة سابقاً."
+   ],
+   "h": null
+  },
+  {
+   "id": "reanimation",
+   "cat": "urg",
+   "confirme": true,
+   "n": [
+    "Réanimation pédiatrique",
+    "إنعاش الأطفال"
+   ],
+   "r": [
+    "Surveillance continue et soins intensifs pour les enfants dont les fonctions vitales sont menacées.",
+    "مراقبة مستمرة وعناية مركزة للأطفال الذين تكون وظائفهم الحيوية مهددة."
+   ],
+   "a": [
+    "Sur décision médicale uniquement.",
+    "بقرار طبي فقط."
+   ],
+   "d": [
+    "Les visites sont encadrées : demandez les consignes à l’équipe du service.",
+    "الزيارات منظمة: اطلبوا التعليمات من فريق المصلحة."
+   ],
+   "h": null
+  },
+  {
+   "id": "neonatologie",
+   "cat": "med",
+   "confirme": true,
+   "n": [
+    "Néonatologie et nutrition",
+    "طب حديثي الولادة والتغذية"
+   ],
+   "r": [
+    "Soins aux nouveau-nés malades ou prématurés. Le service a été érigé en centre national de référence en néonatologie et en nutrition.",
+    "رعاية حديثي الولادة المرضى أو الخدج. وقد أُحدث بالمصلحة مركز وطني مرجعي في طب حديثي الولادة والتغذية."
+   ],
+   "a": [
+    "Orientation par la maternité, un médecin ou les urgences.",
+    "بتوجيه من مصلحة الولادة أو طبيب أو المستعجلات."
+   ],
+   "d": [
+    "Carnet de santé, compte rendu d’accouchement, lettre du médecin.",
+    "الدفتر الصحي، تقرير الولادة، رسالة الطبيب."
+   ],
+   "h": null
+  },
+  {
+   "id": "pediatrie",
+   "cat": "med",
+   "confirme": true,
+   "n": [
+    "Services de pédiatrie",
+    "مصالح طب الأطفال"
+   ],
+   "r": [
+    "Diagnostic, hospitalisation et suivi des maladies de l’enfant, courantes ou complexes. Les spécialités sont réparties entre plusieurs services.",
+    "تشخيص أمراض الأطفال الشائعة والمعقدة والاستشفاء والتتبع. تتوزع التخصصات بين عدة مصالح."
+   ],
+   "a": [
+    "Consultation sur rendez-vous, avec une lettre d’orientation, ou depuis les urgences.",
+    "استشارة بموعد مع رسالة توجيه، أو عبر المستعجلات."
+   ],
+   "d": [
+    "Carnet de santé, lettre du médecin, analyses et ordonnances récentes.",
+    "الدفتر الصحي، رسالة الطبيب، التحاليل والوصفات الأخيرة."
+   ],
+   "h": null
+  },
+  {
+   "id": "hemato-oncologie",
+   "cat": "med",
+   "confirme": true,
+   "n": [
+    "Hématologie et oncologie pédiatrique",
+    "أمراض الدم والسرطان لدى الأطفال"
+   ],
+   "r": [
+    "Diagnostic, traitement et suivi des cancers de l’enfant et des maladies du sang, comme la thalassémie, la drépanocytose ou l’hémophilie. Le service dispose de son propre bâtiment.",
+    "تشخيص وعلاج وتتبع سرطانات الأطفال وأمراض الدم مثل الثلاسيميا وفقر الدم المنجلي والهيموفيليا. تتوفر المصلحة على بناية خاصة بها."
+   ],
+   "a": [
+    "Sur orientation médicale.",
+    "بتوجيه طبي."
+   ],
+   "d": [
+    "Dossier médical complet, lettre du médecin, résultats d’analyses et d’imagerie.",
+    "الملف الطبي الكامل، رسالة الطبيب، نتائج التحاليل والتصوير."
+   ],
+   "h": null
+  },
+  {
+   "id": "education-diabete",
+   "cat": "med",
+   "confirme": true,
+   "n": [
+    "Éducation thérapeutique — diabète",
+    "التربية العلاجية — داء السكري"
+   ],
+   "r": [
+    "Apprentissage pour les enfants diabétiques et leurs parents : comprendre la maladie, le traitement et la vie quotidienne. Centre inauguré en décembre 2024.",
+    "تكوين الأطفال المصابين بالسكري وآبائهم: فهم المرض والعلاج والحياة اليومية. افتُتح المركز في دجنبر 2024."
+   ],
+   "a": [
+    "Proposé par l’équipe qui suit l’enfant.",
+    "باقتراح من الفريق الذي يتابع الطفل."
+   ],
+   "d": [
+    "Carnet de suivi du diabète et ordonnance en cours.",
+    "دفتر تتبع السكري والوصفة الحالية."
+   ],
+   "h": null
+  },
+  {
+   "id": "chirurgie-viscerale",
+   "cat": "chir",
+   "confirme": true,
+   "n": [
+    "Chirurgie viscérale pédiatrique",
+    "جراحة الأحشاء للأطفال"
+   ],
+   "r": [
+    "Opérations du ventre et du thorax, et chirurgie des malformations du nouveau-né.",
+    "عمليات البطن والصدر وجراحة التشوهات لدى حديثي الولادة."
+   ],
+   "a": [
+    "Consultation sur rendez-vous ou depuis les urgences.",
+    "استشارة بموعد أو عبر المستعجلات."
+   ],
+   "d": [
+    "Lettre du médecin, échographies et radios.",
+    "رسالة الطبيب، صور الأشعة والفحص بالصدى."
+   ],
+   "h": null
+  },
+  {
+   "id": "orthopedie",
+   "cat": "chir",
+   "confirme": true,
+   "n": [
+    "Orthopédie et traumatologie pédiatriques",
+    "جراحة العظام والمفاصل للأطفال"
+   ],
+   "r": [
+    "Fractures, malformations et maladies des os et des articulations.",
+    "الكسور والتشوهات وأمراض العظام والمفاصل."
+   ],
+   "a": [
+    "Consultation sur rendez-vous ou depuis les urgences chirurgicales.",
+    "استشارة بموعد أو عبر المستعجلات الجراحية."
+   ],
+   "d": [
+    "Radios sur film ou CD, lettre du médecin.",
+    "صور الأشعة على فيلم أو قرص، رسالة الطبيب."
+   ],
+   "h": null
+  },
+  {
+   "id": "orl",
+   "cat": "chir",
+   "confirme": true,
+   "n": [
+    "ORL pédiatrique",
+    "أمراض الأنف والأذن والحنجرة للأطفال"
+   ],
+   "r": [
+    "Maladies et opérations des oreilles, du nez et de la gorge.",
+    "أمراض وعمليات الأذن والأنف والحنجرة."
+   ],
+   "a": [
+    "Consultation sur rendez-vous.",
+    "استشارة بموعد."
+   ],
+   "d": [
+    "Lettre du médecin, tests d’audition si déjà faits.",
+    "رسالة الطبيب، فحوص السمع إن وُجدت."
+   ],
+   "h": null
+  },
+  {
+   "id": "prelevements",
+   "cat": "exam",
+   "confirme": true,
+   "n": [
+    "Prélèvements et analyses",
+    "أخذ العينات والتحاليل"
+   ],
+   "r": [
+    "Prises de sang et autres analyses demandées par le médecin. Nouvelle unité inaugurée en octobre 2022.",
+    "أخذ عينات الدم وباقي التحاليل التي يطلبها الطبيب. افتُتحت الوحدة الجديدة في أكتوبر 2022."
+   ],
+   "a": [
+    "Avec une ordonnance.",
+    "بوصفة طبية."
+   ],
+   "d": [
+    "Ordonnance, pièce d’identité. Demandez avant si l’enfant doit être à jeun.",
+    "الوصفة، بطاقة الهوية. اسألوا مسبقاً هل يجب أن يكون الطفل صائماً."
+   ],
+   "h": null
+  },
+  {
+   "id": "radiologie",
+   "cat": "exam",
+   "confirme": false,
+   "n": [
+    "Radiologie",
+    "الأشعة"
+   ],
+   "r": [
+    "Radiographies, échographies et autres examens d’imagerie demandés par le médecin.",
+    "التصوير بالأشعة والصدى وباقي فحوص التصوير التي يطلبها الطبيب."
+   ],
+   "a": [
+    "Avec une demande médicale.",
+    "بطلب طبي."
+   ],
+   "d": [
+    "Demande du médecin et anciens clichés.",
+    "طلب الطبيب والصور السابقة."
+   ],
+   "h": null
+  },
+  {
+   "id": "reeducation",
+   "cat": "exam",
+   "confirme": true,
+   "n": [
+    "Centre Zahra de rééducation",
+    "مركز زهرة للترويض"
+   ],
+   "r": [
+    "Rééducation et suivi des enfants après leur hospitalisation, sans rester à l’hôpital. Centre inauguré en mai 2024.",
+    "ترويض الأطفال وتتبعهم بعد الاستشفاء دون المبيت بالمستشفى. افتُتح المركز في ماي 2024."
+   ],
+   "a": [
+    "Sur prescription du médecin qui suit l’enfant.",
+    "بوصفة من الطبيب الذي يتابع الطفل."
+   ],
+   "d": [
+    "Ordonnance, compte rendu d’hospitalisation.",
+    "الوصفة، تقرير الاستشفاء."
+   ],
+   "h": null
+  }
+ ],
+ "questions": [
+  {
+   "sujet": "rdv",
+   "q": [
+    "Comment prendre un rendez-vous ?",
+    "كيف آخذ موعداً؟"
+   ],
+   "r": [
+    "Présentez-vous au bureau des rendez-vous avec la lettre du médecin, ou appelez le standard. Les horaires du bureau seront publiés ici après confirmation.",
+    "توجهوا إلى مكتب المواعيد مع رسالة الطبيب، أو اتصلوا بالاستقبال. ستُنشر أوقات عمل المكتب هنا بعد تأكيدها."
+   ]
+  },
+  {
+   "sujet": "rdv",
+   "q": [
+    "Faut-il une lettre d’un médecin ?",
+    "هل يجب إحضار رسالة طبيب؟"
+   ],
+   "r": [
+    "Pour une consultation spécialisée, oui, apportez-la. Pour une urgence, non : venez directement.",
+    "بالنسبة للاستشارة المتخصصة نعم، أحضروها. أما في الحالات المستعجلة فلا: تعالوا مباشرة."
+   ]
+  },
+  {
+   "sujet": "rdv",
+   "q": [
+    "Je ne peux pas venir au rendez-vous. Que faire ?",
+    "لا أستطيع الحضور في الموعد، ماذا أفعل؟"
+   ],
+   "r": [
+    "Appelez dès que possible pour le reporter. La place pourra servir à un autre enfant.",
+    "اتصلوا في أقرب وقت لتأجيله، فقد يستفيد طفل آخر من المكان."
+   ]
+  },
+  {
+   "sujet": "pap",
+   "q": [
+    "Quels papiers apporter ?",
+    "ما الوثائق المطلوبة؟"
+   ],
+   "r": [
+    "La pièce d’identité du parent, un document d’état civil de l’enfant, son carnet de santé, la carte ou l’attestation d’assurance maladie et la lettre du médecin.",
+    "بطاقة هوية أحد الوالدين، وثيقة الحالة المدنية للطفل، دفتره الصحي، بطاقة أو شهادة التأمين الصحي، ورسالة الطبيب."
+   ]
+  },
+  {
+   "sujet": "pap",
+   "q": [
+    "Mon assurance prend-elle en charge les soins ?",
+    "هل يغطي تأميني العلاجات؟"
+   ],
+   "r": [
+    "Cela dépend de votre régime et du soin. Posez la question au bureau des admissions avant les soins programmés.",
+    "يتوقف ذلك على نظام تأمينكم ونوع العلاج. اسألوا مكتب القبول قبل العلاجات المبرمجة."
+   ]
+  },
+  {
+   "sujet": "pap",
+   "q": [
+    "Et si je n’ai pas tous les papiers en urgence ?",
+    "وإذا لم تكن لدي كل الوثائق في حالة مستعجلة؟"
+   ],
+   "r": [
+    "Venez quand même. Les soins urgents passent avant les papiers.",
+    "تعالوا رغم ذلك. العلاج المستعجل يسبق الوثائق."
+   ]
+  },
+  {
+   "sujet": "hosp",
+   "q": [
+    "Un parent peut-il rester avec l’enfant ?",
+    "هل يمكن لأحد الوالدين البقاء مع الطفل؟"
+   ],
+   "r": [
+    "Les règles changent selon le service et l’âge de l’enfant. Demandez au service dès l’admission.",
+    "تختلف القواعد حسب المصلحة وعمر الطفل. اسألوا المصلحة عند القبول."
+   ]
+  },
+  {
+   "sujet": "hosp",
+   "q": [
+    "Quelles sont les heures de visite ?",
+    "ما هي أوقات الزيارة؟"
+   ],
+   "r": [
+    "Elles seront publiées ici après confirmation par la direction. En attendant, appelez le standard.",
+    "ستُنشر هنا بعد تأكيدها من الإدارة. في انتظار ذلك، اتصلوا بالاستقبال."
+   ]
+  },
+  {
+   "sujet": "hosp",
+   "q": [
+    "Puis-je apporter à manger ?",
+    "هل يمكنني إحضار الطعام؟"
+   ],
+   "r": [
+    "Demandez d’abord à l’équipe : certains enfants doivent rester à jeun ou suivre un régime.",
+    "اسألوا الفريق أولاً: بعض الأطفال يجب أن يبقوا صائمين أو يتبعوا حمية."
+   ]
+  },
+  {
+   "sujet": "res",
+   "q": [
+    "Comment récupérer des résultats ?",
+    "كيف أحصل على النتائج؟"
+   ],
+   "r": [
+    "Auprès de l’unité qui a fait l’examen, avec le reçu et votre pièce d’identité. Ce site n’affiche aucun résultat.",
+    "من الوحدة التي أجرت الفحص، مع الوصل وبطاقة الهوية. هذا الموقع لا يعرض أي نتائج."
+   ]
+  },
+  {
+   "sujet": "res",
+   "q": [
+    "Comment demander le dossier médical ?",
+    "كيف أطلب الملف الطبي؟"
+   ],
+   "r": [
+    "Le parent ou le tuteur fait la demande auprès du service ou de l’administration, avec sa pièce d’identité.",
+    "يقدم الوالد أو الوصي الطلب لدى المصلحة أو الإدارة مع بطاقة هويته."
+   ]
+  },
+  {
+   "sujet": "rec",
+   "q": [
+    "Comment déposer une réclamation ?",
+    "كيف أقدم شكاية؟"
+   ],
+   "r": [
+    "Parlez-en d’abord au responsable du service si c’est possible. Vous pouvez aussi utiliser la plateforme nationale Chikaya Santé, dont le lien se trouve sur la page Contact.",
+    "تحدثوا أولاً مع مسؤول المصلحة إن أمكن. يمكنكم أيضاً استعمال المنصة الوطنية «شكاية الصحة»، ورابطها في صفحة الاتصال."
+   ]
+  }
+ ],
+ "actualites": [
+  {
+   "date": "2026-04-13",
+   "t": [
+    "Réclamations : une plateforme nationale rénovée",
+    "الشكايات: منصة وطنية محدثة"
+   ],
+   "x": [
+    "Le ministère de la Santé a lancé la nouvelle version de Chikaya Santé pour recevoir et suivre les réclamations sur les soins.",
+    "أطلقت وزارة الصحة النسخة الجديدة من منصة «شكاية الصحة» لتلقي وتتبع الشكايات المتعلقة بالعلاجات."
+   ],
+   "source": "Médias24",
+   "lien": "https://medias24.com/2026/04/13/chikaya-la-version-actualisee-de-la-plateforme-numerique-lancee-par-le-ministere-de-la-sante-1659019/"
+  },
+  {
+   "date": "2024-12-10",
+   "t": [
+    "Un centre pour apprendre à vivre avec le diabète",
+    "مركز لتعلم التعايش مع السكري"
+   ],
+   "x": [
+    "Un centre d’éducation thérapeutique destiné aux enfants diabétiques a ouvert à l’Hôpital des Enfants.",
+    "افتُتح بمستشفى الأطفال مركز للتربية العلاجية موجه للأطفال المصابين بالسكري."
+   ],
+   "source": "Médias24",
+   "lien": "https://medias24.com/sujet/enfants-et-adolescents/"
+  },
+  {
+   "date": "2024-05-20",
+   "t": [
+    "Ouverture du centre Zahra de rééducation",
+    "افتتاح مركز زهرة للترويض"
+   ],
+   "x": [
+    "Le centre accompagne les enfants après l’hospitalisation, en consultation de jour.",
+    "يواكب المركز الأطفال بعد الاستشفاء عبر استشارات نهارية."
+   ],
+   "source": "Médias24",
+   "lien": "https://medias24.com/2024/05/20/inauguration-du-centre-zahra-de-reeducation-des-enfants-au-chu-ibn-sina-de-rabat/"
+  },
+  {
+   "date": "2022-10-07",
+   "t": [
+    "Une nouvelle unité de prélèvements et d’analyses",
+    "وحدة جديدة لأخذ العينات والتحاليل"
+   ],
+   "x": [
+    "L’unité doit améliorer l’accueil des familles venues pour des analyses.",
+    "تهدف الوحدة إلى تحسين استقبال الأسر القادمة لإجراء التحاليل."
+   ],
+   "source": "Le360",
+   "lien": "https://fr.le360.ma/societe/lhopital-des-enfants-ibn-sina-de-rabat-se-dote-dune-nouvelle-unite-de-prelevements-et-danalyses-268228/"
+  }
+ ]
+}
