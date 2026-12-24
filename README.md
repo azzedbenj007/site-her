@@ -11,9 +11,3 @@ Prototype **non officiel**, en attente de validation par la direction (GST-RSK).
 
 Ne jamais ajouter ici de données de patients, de coordonnées personnelles d'agents ou de plans techniques.
 Polices : Baloo Bhaijaan 2 et Readex Pro (licence OFL, dans `assets/fonts`).
-
-## Assistant
-
-`source/assistant.json` contient l'adresse du serveur (webhook n8n). Vide : l'assistant cherche seulement dans les pages, sans IA et sans rien envoyer.
-La clé OpenRouter reste dans n8n. **Ne jamais écrire de clé dans ce dépôt.**
-Échange attendu : `POST {"question","langue"}`, réponse `{"reponse"}`. Les questions de santé sont interceptées avant tout envoi.
