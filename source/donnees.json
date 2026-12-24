@@ -4,12 +4,17 @@
   "telephone": [
    "05 37 67 64 64",
    "05 37 67 64 64",
-   false
+   true
   ],
   "adresse": [
    "Avenue Ibn Rochd, Souissi, Rabat",
    "شارع ابن رشد، السويسي، الرباط",
    true
+  ],
+  "gps_urgences": [
+   "33.98645, -6.85420",
+   "33.98645, -6.85420",
+   false
   ]
  },
  "services": [

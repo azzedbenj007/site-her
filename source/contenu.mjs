@@ -1,7 +1,7 @@
 // TEXTES FIXES, volontairement hors du Google Sheet : numéros d'urgence et signes d'alerte
 // ne changent qu'après validation médicale. Chaque texte est [français, arabe].
 export const site = {
-  carte: 'https://www.openstreetmap.org/?mlat=33.98645&mlon=-6.85420#map=17/33.98645/-6.85420',
+gps: ['33.98645', '-6.85420'], // secours si la feuille ne donne pas de point valide
   chikaya: 'https://www.chikayasante.ma',
 };
 export const cats = {

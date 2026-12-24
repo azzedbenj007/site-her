@@ -15,12 +15,14 @@ export function lignes(texte,colonnes,onglet){const [t,...r]=csv(texte.replace(/
 const inv=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[v[0].toLowerCase(),k]));
 export function dateIso(v){let m;const s=(m=v.match(/^(\d{4})-(\d\d?)-(\d\d?)$/))?[m[1],m[2],m[3]]:(m=v.match(/^(\d\d?)\/(\d\d?)\/(\d{4})$/))?[m[3],m[2],m[1]]:null;if(!s)return null;
   const d=s.map((x,i)=>i?x.padStart(2,'0'):x).join('-');const o=new Date(d+'T12:00Z');return !isNaN(o)&&o.toISOString().startsWith(d)?d:null}
+// Refuse tout point situé hors de Rabat : une erreur de saisie enverrait les familles ailleurs.
+export function gps(v){const m=String(v).match(/^(\d{2}\.\d{4,})\s*,\s*(-\d\.\d{4,})$/);return m&&m[1]>33.95&&m[1]<34.05&&m[2]<-6.78&&m[2]>-6.92?[m[1],m[2]]:null}
 export function convertir(T){
   const deux=(l,k)=>l[k+' FR']&&l[k+' AR']?[l[k+' FR'],l[k+' AR']]:null;
   const garde=(o,l,oblig)=>{const m=oblig.filter(k=>!o[k]);if(m.length){avis(`${o._o} ligne ${l._n} ignorée : ${m.join(', ')} manquant ou incorrect`);return false}delete o._o;return true};
   const infos={};
   for(const l of lignes(T.Infos,['Clé','Texte FR','Texte AR','Statut'],'Infos')){const v=deux(l,'Texte');
-    if(!v||(l['Clé']==='telephone'&&!/^(\+212|0)[\d ]{9,14}$/.test(v[0])))avis(`Infos ligne ${l._n} ignorée`);else infos[l['Clé']]=[...v,/^publi/i.test(l.Statut)]}
+    if(!v||(l['Clé']==='gps_urgences'&&!gps(v[0]))||(l['Clé']==='telephone'&&!/^(\+212|0)[\d ]{9,14}$/.test(v[0])))avis(`Infos ligne ${l._n} ignorée`);else infos[l['Clé']]=[...v,/^publi/i.test(l.Statut)]}
   const C=inv(cats),Q=inv(sujets),vus=new Set();
   const services=lignes(T.Services,['Identifiant','Catégorie','Nom FR','Nom AR','Rôle FR','Rôle AR','Accès FR','Accès AR','À apporter FR','À apporter AR','Horaires FR','Horaires AR','Statut'],'Services').map(l=>[l,{_o:'Services',id:/^[a-z0-9-]+$/.test(l.Identifiant)&&!vus.has(l.Identifiant)&&(vus.add(l.Identifiant),l.Identifiant),cat:C[l['Catégorie'].toLowerCase()],confirme:/^publi/i.test(l.Statut),n:deux(l,'Nom'),r:deux(l,'Rôle'),a:deux(l,'Accès'),d:deux(l,'À apporter'),h:deux(l,'Horaires')}]).filter(([l,o])=>garde(o,l,['id','cat','n','r','a','d'])).map(x=>x[1]);
   const questions=lignes(T.Questions,['Sujet','Question FR','Question AR','Réponse FR','Réponse AR','Statut'],'Questions').map(l=>[l,{_o:'Questions',sujet:Q[l.Sujet.toLowerCase()],q:deux(l,'Question'),r:deux(l,'Réponse')}]).filter(([l,o])=>garde(o,l,['sujet','q','r'])).map(x=>x[1]);
