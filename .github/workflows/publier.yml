@@ -25,7 +25,7 @@ jobs:
           node source/sync.mjs
           node source/build.mjs
           mkdir _site
-          cp -r *.html ar assets source/donnees.json _site/
+          cp -r *.html ar zgh assets source/donnees.json _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

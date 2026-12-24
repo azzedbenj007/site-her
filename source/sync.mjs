@@ -27,8 +27,13 @@ export function convertir(T){
   const services=lignes(T.Services,['Identifiant','Catégorie','Nom FR','Nom AR','Rôle FR','Rôle AR','Accès FR','Accès AR','À apporter FR','À apporter AR','Horaires FR','Horaires AR','Statut'],'Services').map(l=>[l,{_o:'Services',id:/^[a-z0-9-]+$/.test(l.Identifiant)&&!vus.has(l.Identifiant)&&(vus.add(l.Identifiant),l.Identifiant),cat:C[l['Catégorie'].toLowerCase()],confirme:/^publi/i.test(l.Statut),n:deux(l,'Nom'),r:deux(l,'Rôle'),a:deux(l,'Accès'),d:deux(l,'À apporter'),h:deux(l,'Horaires')}]).filter(([l,o])=>garde(o,l,['id','cat','n','r','a','d'])).map(x=>x[1]);
   const questions=lignes(T.Questions,['Sujet','Question FR','Question AR','Réponse FR','Réponse AR','Statut'],'Questions').map(l=>[l,{_o:'Questions',sujet:Q[l.Sujet.toLowerCase()],q:deux(l,'Question'),r:deux(l,'Réponse')}]).filter(([l,o])=>garde(o,l,['sujet','q','r'])).map(x=>x[1]);
   const actualites=lignes(T['Actualités'],['Date','Titre FR','Titre AR','Texte FR','Texte AR','Source','Lien','Statut'],'Actualités').map(l=>[l,{_o:'Actualités',date:dateIso(l.Date),t:deux(l,'Titre'),x:deux(l,'Texte'),source:l.Source,lien:/^https:\/\/[^\s"<>]+$/.test(l.Lien)?l.Lien:''}]).filter(([l,o])=>garde(o,l,['date','t','x'])).map(x=>x[1]).sort((a,b)=>b.date.localeCompare(a.date));
+  // Les lignes « signe_… » servent au traducteur : elles ne sont jamais publiées depuis la feuille (validation médicale d'abord).
+  const amazighe={};
+  for(const l of lignes(T.Amazighe,['Clé','Texte amazighe (tifinagh)','Statut'],'Amazighe')){const v=l['Texte amazighe (tifinagh)'];
+    if(!/^(nom|appeler|itineraire|loin|adresse|telephone)$/.test(l['Clé']))continue;
+    if(!/^[\u2d30-\u2d7f\d\s.,:;!?'’()-]+$/.test(v)||!/[\u2d30-\u2d7f]/.test(v)||(/^(appeler|loin)$/.test(l['Clé'])&&!v.includes('141')))avis(`Amazighe ligne ${l._n} ignorée : texte en tifinagh attendu`);else amazighe[l['Clé']]=[v,/^publi/i.test(l.Statut)]}
   if(!services.length)throw Error('Aucun service publié : la feuille semble vide');
-  return {infos,services,questions,actualites}}
+  return {infos,services,questions,actualites,amazighe}}
 async function principal(){
   let publie=null;try{const r=await fetch(F.site+'donnees.json',{cache:'no-store'});if(r.ok)publie=await r.json()}catch{}
   const sans=o=>JSON.stringify({...o,maj:0},(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort()):v);

@@ -1,6 +1,6 @@
 # Hôpital d’Enfants de Rabat : projet de site public
 
-Prototype **non officiel**, en attente de validation par la direction (GST-RSK). Site statique, français et arabe, sans formulaire, cookie ni collecte de données.
+Prototype **non officiel**, en attente de validation par la direction (GST-RSK). Site statique, français et arabe, avec une page essentielle en amazighe, sans formulaire, cookie ni collecte de données.
 
 - Contenu modifiable : Google Sheet « Contenu du site HER » (identifiant dans `source/feuille.json`). Relu chaque heure par `.github/workflows/publier.yml`.
 - Publier tout de suite : onglet Actions > Publier le site > Run workflow.
@@ -10,4 +10,4 @@ Prototype **non officiel**, en attente de validation par la direction (GST-RSK).
 - Avant toute mise en ligne officielle : faire valider les textes médicaux, confirmer les mentions « À confirmer », puis retirer le bandeau et la balise `noindex`.
 
 Ne jamais ajouter ici de données de patients, de coordonnées personnelles d'agents ou de plans techniques.
-Polices : Baloo Bhaijaan 2 et Readex Pro (licence OFL, dans `assets/fonts`).
+Polices : Baloo Bhaijaan 2, Readex Pro et Noto Sans Tifinagh (licence OFL, dans `assets/fonts`).

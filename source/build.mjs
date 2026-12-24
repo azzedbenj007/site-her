@@ -93,9 +93,33 @@ W(new URL((l?'ar/':'')+p+'.html',R),`<!doctype html>
 <link rel="icon" href="${A}icone.png" type="image/png"><link rel="alternate" hreflang="${t('ar','fr')}" href="${l?'../':'ar/'}${p}.html"><link rel="stylesheet" href="${A}style.css"><script src="${A}site.js" defer></script></head>
 <body><a class="saut" href="#contenu">${t('Aller au contenu','الانتقال إلى المحتوى')}</a>
 <div class="projet"><div class="w"><strong>${t('Projet de site, non officiel.','مشروع موقع غير رسمي.')}</strong> ${t('Contenu en attente de validation par la direction de l’hôpital.','المحتوى في انتظار مصادقة إدارة المستشفى.')}</div></div>
-<header><div class="w barre"><a class="nom" href="index.html">${logo(A,'embleme')}<span>${nomH}</span></a><nav id="nav" aria-label="${t('Menu principal','القائمة الرئيسية')}"><ul>${pages.slice(1).map(k=>`<li><a href="${k}.html"${k===p?' aria-current="page"':''}>${nav[k]}</a></li>`).join('')}</ul></nav><a class="lang" lang="${t('ar','fr')}" href="${l?'../':'ar/'}${p}.html">${t('العربية','Français')}</a><button class="menu" aria-expanded="false" aria-controls="nav">${t('Menu','القائمة')}</button></div></header>
+<header><div class="w barre"><a class="nom" href="index.html">${logo(A,'embleme')}<span>${nomH}</span></a><nav id="nav" aria-label="${t('Menu principal','القائمة الرئيسية')}"><ul>${pages.slice(1).map(k=>`<li><a href="${k}.html"${k===p?' aria-current="page"':''}>${nav[k]}</a></li>`).join('')}</ul></nav><a class="lang" lang="${t('ar','fr')}" href="${l?'../':'ar/'}${p}.html">${t('العربية','Français')}</a><a class="lang zgh" lang="zgh" href="${l?'../':''}zgh/index.html" aria-label="ⵜⴰⵎⴰⵣⵉⵖⵜ"><span class="long">ⵜⴰⵎⴰⵣⵉⵖⵜ</span><span class="court">ⵣ</span></a><button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${t('Menu','القائمة')}"><span class="long">${t('Menu','القائمة')}</span><span class="court">☰</span></button></div></header>
 <main id="contenu">${corps}</main>${frise}
 <footer><div class="w">${logo(A,'sceau')}<div><strong>${nomH}</strong><br>${t('Groupement Sanitaire Territorial Rabat-Salé-Kénitra','المجموعة الصحية الترابية الرباط-سلا-القنيطرة')}<br>${adr}<br>${telH}</div><div>${t('Ce site ne collecte aucune donnée et n’utilise pas de cookies. Il ne remplace pas un avis médical.','لا يجمع هذا الموقع أي بيانات ولا يستعمل ملفات تعريف الارتباط، ولا يعوض الرأي الطبي.')}<br>${t('Mis à jour le ','آخر تحديث: ')}${jour(D.maj)}</div></div></footer>
 <div class="mob"><a href="tel:141">${t('Urgence : 141','مستعجلات: 141')}</a><a href="${google}" rel="noopener">${t('Itinéraire','الطريق')}</a></div></body></html>
 `);}
 }
+
+// Page amazighe : textes courts en tifinagh, toujours doublés en arabe et en français.
+{mkdirSync(new URL('zgh/',R),{recursive:true});
+const Z=k=>D.amazighe?.[k]?.[0]||'',tout=Object.values(D.amazighe||{}).every(v=>v[1]);
+const [la,lo]=gps(infos.gps_urgences?.[0])||S.gps,go=`https://www.google.com/maps/dir/?api=1&amp;destination=${la}%2C${lo}&amp;travelmode=driving`;
+const bi=(ar,fr)=>`<small class="bi"><span lang="ar" dir="rtl">${ar}</span><span lang="fr">${fr}</span></small>`;
+const tf=infos.telephone?.[0]||'',tl='+212'+tf.replace(/\D/g,'').replace(/^(212|0)/,''),ad=infos.adresse||['Avenue Ibn Rochd, Rabat','شارع ابن رشد، الرباط'];
+const num=(n,a,f)=>`<div><a class="num" href="tel:${n.replace(/ /g,'')}">${n}</a>${bi(a,f)}</div>`;
+W(new URL('zgh/index.html',R),`<!doctype html>
+<html lang="zgh" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${Z('nom')} (projet)</title><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data:;form-action 'none';base-uri 'none'"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="../assets/icone.png" type="image/png"><link rel="stylesheet" href="../assets/style.css"></head>
+<body class="pz"><div class="projet"><div class="w"><span lang="fr"><strong>Projet de site, non officiel.</strong>${tout?'':' Traduction amazighe à relire.'}</span> <span lang="ar" dir="rtl"><strong>مشروع موقع غير رسمي.</strong>${tout?'':' الترجمة الأمازيغية في انتظار المراجعة.'}</span></div></div>
+<header><div class="w barre"><a class="nom" href="index.html">${logo('../assets/','embleme')}<span>${Z('nom')}</span></a><a class="lang" lang="ar" href="../ar/index.html">العربية</a><a class="lang" lang="fr" href="../index.html">Français</a></div></header>
+<main><div class="heros"><div class="w une"><h1>${Z('nom')}</h1><p>${bi('مستشفى الأطفال بالرباط','Hôpital d’Enfants de Rabat')}</p>
+<div class="vite"><a class="btn grand r" href="tel:141">${I.tel}<span>${Z('appeler')}${bi('اتصلوا بالرقم 141','Appelez le 141')}</span></a><a class="btn grand v" href="${go}" rel="noopener">${I.pin}<span>${Z('itineraire')}${bi('الطريق إلى المستشفى','Itinéraire vers l’hôpital')}</span></a></div></div></div>
+<div class="w"><div class="loin"><h2>${Z('loin')}</h2>${bi('إذا كنتم بعيدين والحالة خطيرة، اتصلوا بالرقم 141 أو توجهوا إلى أقرب مستعجلات.','Si vous êtes loin et que c’est grave, appelez le 141 ou allez aux urgences les plus proches.')}</div>
+<div class="appels">${num('141','المساعدة الطبية المستعجلة','SAMU, urgence médicale')}${num('15','الوقاية المدنية','Protection civile')}${num('0801 000 180','مركز محاربة التسمم','Centre antipoison')}</div>
+<table><tbody><tr><th scope="row">${Z('adresse')}${bi('العنوان','Adresse')}</th><td><span lang="ar" dir="rtl">${ad[1]}</span><br><span lang="fr">${ad[0]}</span></td></tr>${tf?`<tr><th scope="row">${Z('telephone')}${bi('الهاتف','Téléphone')}</th><td><a class="num" href="tel:${tl}">${tf}</a></td></tr>`:''}</tbody></table></div>
+<section class="w deux"><div lang="ar" dir="rtl"><h2>علامات الخطر</h2><p>اتصلوا أو تعالوا فوراً إذا ظهرت على طفلكم إحدى هذه العلامات.</p><ul class="cl">${signes.flatMap(g=>g[1]).map(i=>`<li>${i[1]}</li>`).join('')}</ul><p>هذه اللائحة غير كاملة. عند الشك، استشيروا الطبيب.</p></div>
+<div lang="fr"><h2>Signes d’alerte</h2><p>Appelez ou venez tout de suite si votre enfant a un de ces signes.</p><ul class="cl">${signes.flatMap(g=>g[1]).map(i=>`<li>${i[0]}</li>`).join('')}</ul><p>Cette liste n’est pas complète. Dans le doute, consultez.</p></div></section></main>${frise}
+<footer><div class="w">${logo('../assets/','sceau')}<div><strong>${Z('nom')}</strong><br><span lang="fr">Groupement Sanitaire Territorial Rabat-Salé-Kénitra</span></div><div><a lang="ar" href="../ar/index.html">الموقع الكامل بالعربية</a><br><a lang="fr" href="../index.html">Site complet en français</a></div></div></footer>
+<div class="mob"><a href="tel:141">141</a><a href="${go}" rel="noopener">${Z('itineraire')}</a></div></body></html>
+`);}

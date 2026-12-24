@@ -492,5 +492,31 @@
    "source": "Le360",
    "lien": "https://fr.le360.ma/societe/lhopital-des-enfants-ibn-sina-de-rabat-se-dote-dune-nouvelle-unite-de-prelevements-et-danalyses-268228/"
   }
- ]
+ ],
+ "amazighe": {
+  "nom": [
+   "ⴰⵙⴳⵏⴰⴼ ⵏ ⵉⵎⵥⵢⴰⵏⵏ ⵏ ⵕⵕⴱⴰⵟ",
+   false
+  ],
+  "appeler": [
+   "ⵖⵔⴰⵜ ⵉ 141",
+   false
+  ],
+  "itineraire": [
+   "ⴰⴱⵔⵉⴷ ⵙ ⵓⵙⴳⵏⴰⴼ",
+   false
+  ],
+  "loin": [
+   "ⵉⴳ ⵜⴰⴳⴳⵯⴳⵎ, ⵖⵔⴰⵜ ⵉ 141",
+   false
+  ],
+  "adresse": [
+   "ⵜⴰⵏⵙⴰ",
+   false
+  ],
+  "telephone": [
+   "ⵜⵉⵍⵉⴼⵓⵏ",
+   false
+  ]
+ }
 }
