@@ -1,4 +1,4 @@
-# Hôpital des Enfants de Rabat : projet de site public
+# Hôpital d’Enfants de Rabat : projet de site public
 
 Prototype **non officiel**, en attente de validation par la direction (GST-RSK). Site statique, français et arabe, sans formulaire, cookie ni collecte de données.
 
