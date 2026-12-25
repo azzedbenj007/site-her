@@ -12,3 +12,9 @@ Prototype **non officiel**, en attente de validation par la direction (GST-RSK).
 
 Ne jamais ajouter ici de données de patients, de coordonnées personnelles d'agents ou de plans techniques.
 Polices : Baloo Bhaijaan 2, Readex Pro et Noto Sans Tifinagh (licence OFL, dans `assets/fonts`).
+
+## Choix de la langue et premiers gestes
+
+- À la première visite de l'accueil, un écran propose العربية, ⵜⴰⵎⴰⵣⵉⵖⵜ ou Français (`assets/langue.js`). Le choix reste dans le navigateur ; les liens de l'en-tête le changent.
+- `source/gestes.mjs` contient les premiers gestes (étouffement, brûlure, saignement). Textes hors du Google Sheet, **à faire valider par un pédiatre**.
+- L'ancienne page `hospitalisation.html` redirige vers `demarches.html#admission`.
