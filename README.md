@@ -18,3 +18,11 @@ Polices : Baloo Bhaijaan 2, Readex Pro et Noto Sans Tifinagh (licence OFL, dans 
 - À la première visite de l'accueil, un écran propose العربية, ⵜⴰⵎⴰⵣⵉⵖⵜ ou Français (`assets/langue.js`). Le choix reste dans le navigateur ; les liens de l'en-tête le changent.
 - `source/gestes.mjs` contient les premiers gestes (étouffement, brûlure, saignement). Textes hors du Google Sheet, **à faire valider par un pédiatre**.
 - L'ancienne page `hospitalisation.html` redirige vers `demarches.html#admission`.
+
+## Messages audio en amazighe
+
+Déposer les enregistrements dans `assets/audio/` avec un nom de la forme `parler-message.mp3` (ou `.m4a`), puis publier. Le bouton apparaît tout seul sur la page amazighe.
+
+- Parlers : `tachelhit`, `tamazight`, `tarifit`. Messages : `urgence`, `loin`, `signes`, `route`, `papiers`, `arrivee`.
+- `signes` ne doit être enregistré qu'après validation du texte par un pédiatre.
+- Ce dépôt est public : retirer les métadonnées (lieu, appareil) des fichiers avant de les déposer, et obtenir l'accord écrit de la personne qui parle.
