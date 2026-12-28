@@ -18,7 +18,3 @@ Polices : Baloo Bhaijaan 2 et Readex Pro (licence OFL, dans `assets/fonts`).
 - À la première visite de l'accueil, un écran propose العربية ou Français (`assets/langue.js`). Le choix reste dans le navigateur ; les liens de l'en-tête le changent.
 - `source/gestes.mjs` contient les premiers gestes (étouffement, brûlure, saignement). Textes hors du Google Sheet, **à faire valider par un pédiatre**.
 - L'ancienne page `hospitalisation.html` redirige vers `demarches.html#admission`.
-
-## Vidéos
-
-`assets/videos/` : une vidéo par page (urgences, démarches, services) en français et en arabe, avec son image d'attente. Les textes viennent du site. Si un signe d'alerte ou une étape change sur le site, **la vidéo doit être refaite**. Sources de fabrication : `source/videos/`. Voix de synthèse libres : Piper siwis (français, CC-BY 4.0) et kareem (arabe ; licence des données à vérifier avant un usage officiel).
