@@ -30,7 +30,7 @@ export function convertir(T){
   // Les lignes « signe_… » servent au traducteur : elles ne sont jamais publiées depuis la feuille (validation médicale d'abord).
   const amazighe={};
   for(const l of lignes(T.Amazighe,['Clé','Texte amazighe (tifinagh)','Statut'],'Amazighe')){const v=l['Texte amazighe (tifinagh)'];
-    if(!/^(nom|appeler|itineraire|loin|adresse|telephone)$/.test(l['Clé']))continue;
+    if(!/^(nom|appeler|itineraire|loin|adresse|telephone|signes|gestes|papiers|venir)$/.test(l['Clé']))continue;
     if(!/^[\u2d30-\u2d7f\d\s.,:;!?'’()-]+$/.test(v)||!/[\u2d30-\u2d7f]/.test(v)||(/^(appeler|loin)$/.test(l['Clé'])&&!v.includes('141')))avis(`Amazighe ligne ${l._n} ignorée : texte en tifinagh attendu`);else amazighe[l['Clé']]=[v,/^publi/i.test(l.Statut)]}
   if(!services.length)throw Error('Aucun service publié : la feuille semble vide');
   return {infos,services,questions,actualites,amazighe}}
