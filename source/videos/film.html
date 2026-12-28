@@ -1,0 +1,109 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="assets/style.css"><style>
+body{margin:0;width:1080px;height:1080px;overflow:hidden;background:#eaf5f0}svg{display:block}
+#txt{position:absolute;left:56px;right:56px;top:34px;height:262px;display:flex;align-items:center;justify-content:center;text-align:center}
+#txt div{font:700 56px/1.22 Baloo;color:#113d52;text-wrap:balance}
+#txt.ar div{line-height:1.42;font-size:58px}
+#bas{position:absolute;left:0;right:0;bottom:0;height:54px;background:#ffd45e;font:400 25px/54px Readex;color:#113d52;text-align:center}
+#fin{position:absolute;inset:0 0 54px;background:#113d52;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center}
+#fin img{width:250px}#fin .n{font:700 54px/1.3 Baloo}#fin .r{font:700 64px/1.2 Baloo;background:#c21f30;border-radius:22px;padding:22px 56px}#fin .p{font:300 33px/1.5 Readex;max-width:860px}
+.et{font:600 34px Baloo;fill:#113d52;text-anchor:middle}
+</style><body><svg id="s" width="1080" height="1026" viewBox="0 0 1080 1026"></svg><div id="txt"><div></div></div><div id="bas"></div><div id="fin"></div>
+<script src="data.js"></script><script>
+const N='#113d52',G='#187a5c',R='#c21f30',Y='#ffd45e',B='#0f6684',C='#eaf5f0',K='#e3ab7d',M='#6a4a9c',W='#fff',k=new URLSearchParams(location.search).get('v')||'urgences-fr',F=P[k],ar=F.l==='ar',L=ar?1:0;
+const p=(d,f='none',s='none',w=0,x='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`,c=(x,y,r,f,s='none',w=0)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,r=(x,y,w,h,q,f,s='none',z=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" stroke="${s}" stroke-width="${z}"/>`,l=(d,s=N,w=8)=>p(d,'none',s,w);
+const g=(t,h)=>`<g transform="${t}">${h}</g>`,txt=(x,y,z,f,h,a='')=>`<text x="${x}" y="${y}" font-family="Baloo" font-weight="800" font-size="${z}" fill="${f}" text-anchor="middle" ${a}>${h}</text>`;
+const tete=(y=0,levre='#a8523f',yeux=1,ferme=0)=>c(100,100+y,62,K)+p(`M40 ${88+y}a62 62 0 0 1 120 0q-30-24-60-22t-60 22z`,'#3b2a22')+(ferme?l(`M68 ${106+y}q10 8 20 0M112 ${106+y}q10 8 20 0`,N,6):c(78,104+y,7,N)+c(122,104+y,7,N));
+const feuille=(f=W,s=N)=>r(44,20,112,160,10,f,s,7),carte=(f)=>r(18,48,164,108,14,f,N,7),lig=(a,s='#9db8b0')=>a.map(([y,w])=>l(`M64 ${y}h${w}`,s,7)).join('');
+const croix=(x,y,z,f)=>r(x-z/2,y-z/6,z,z/3,2,f)+r(x-z/6,y-z/2,z/3,z,2,f),non=l('M30 30L170 170',R,13),os=(t='')=>g(t,p('M66 146L146 66','none',N,40)+c(52,144,19,W,N,7)+c(66,160,19,W,N,7)+c(134,52,19,W,N,7)+c(150,66,19,W,N,7)+p('M66 146L146 66','none',W,26));
+// dessins 200 x 200, u = temps local
+const I={
+tel141:u=>{const a=Math.sin(u*22)*(u%1.6<.7?5:0);return g(`rotate(${a} 100 100)`,r(48,6,104,188,20,N)+r(58,26,84,136,6,R)+txt(100,108,44,W,'141')+c(100,178,8,W))+[0,1].map(i=>l(`M${22-i*12} ${66-i*10}q-12 34 0 68${i?'q0 6 0 20':''}M${178+i*12} ${66-i*10}q12 34 0 68${i?'q0 6 0 20':''}`,R,u%1.6<.7?7:0)).join('')},
+souffle:u=>{const e=1+.07*Math.sin(u*15);return tete(-34)+l('M88 98q12-9 24 0',N,6)+g(`translate(100 152) scale(${e}) translate(-100 -152)`,p('M44 190q0-52 40-52h32q40 0 40 52z',G))+[0,1,2].map(i=>l(`M${150+i*13} ${78-i*4+((u*30)%10)}q10 8 0 18`,B,5)).join('')},
+levres:u=>tete()+p('M74 134q13-13 26-5 13-8 26 5-13 13-26 13t-26-13z','#3f6fd1','#27498f',4),
+convulsion:u=>g(`translate(${Math.sin(u*38)*4} ${Math.cos(u*33)*3})`,tete(-8,'',1,1)+l('M82 126h36',N,6))+[[24,50],[176,50],[20,130],[180,130]].map(([x,y],i)=>l(`M${x} ${y-18}l${i%2?-10:10} 12 ${i%2?14:-14} 6 ${i%2?-10:10} 14`,R,7)).join(''),
+sommeil:u=>g('translate(-14 22) scale(.94)',tete(0,'',1,1)+l('M88 134h24',N,6))+['z','z','Z'].map((z,i)=>txt(142+i*18,62-i*20-((u*8)%8),30+i*8,B,z)).join(''),
+fievre:u=>r(84,10,32,130,16,W,N,7)+c(100,156,30,R,N,7)+r(93,140-Math.min(1,u/1.2)*96,14,Math.min(1,u/1.2)*96+10,7,R)+[34,60,86,112].map(y=>l(`M126 ${y}h18`,N,6)).join('')+txt(48,84,38,R,'38°'),
+biberon:()=>g('rotate(18 100 100)',r(70,66,60,116,14,W,N,7)+r(74,112,52,66,10,Y)+r(64,50,72,20,6,B)+p('M84 50q-2-30 16-38 18 8 16 38z',K,N,6))+non,
+produit:()=>r(60,64,80,120,14,G,N,7)+r(80,30,40,36,6,Y,N,7)+p('M100 88l30 54h-60z',Y,N,6)+l('M100 106v16',N,7)+c(100,132,4,N),
+sang:u=>p('M100 18q52 66 52 102a52 52 0 0 1-104 0q0-36 52-102z',R)+l('M74 122q2 26 26 28','#ffffffaa',8)+g(`translate(0 ${(u*30)%16})`,p('M168 26q14 18 14 28a14 14 0 0 1-28 0q0-10 14-28z',R)),
+feu:u=>g(`translate(100 184) scale(${1+.03*Math.sin(u*9)} ${1+.05*Math.sin(u*11)}) translate(-100 -184)`,p('M100 14q10 40 38 64 26 24 22 58-6 48-60 48t-60-48q-2-30 22-50 4 14 14 18 2-52 24-90z','#ec7a2b')+p('M102 92q6 24 22 38 10 12 6 28-6 22-30 22t-30-22q-2-18 14-32 4 8 8 10 0-24 10-44z',Y)),
+proche:()=>p('M20 180V84l58-40 58 40v96z',W,N,7)+croix(78,108,46,R)+r(62,146,32,34,3,N)+g('translate(96 -4) scale(.95)',p('M60 96s34-32 34-58a34 34 0 0 0-68 0c0 26 34 58 34 58z',G,W,6)+c(60,38,12,W)),
+age:()=>r(28,104,144,72,12,Y,N,7)+p('M28 128q18 18 36 0t36 0 36 0 36 0v-14q0-10-10-10H38q-10 0-10 10z',W,N,6)+[64,100,136].map(x=>r(x-5,66,10,38,3,B)+p(`M${x} 38q12 14 0 24-12-10 0-24z`,'#ec7a2b')).join(''),
+allergie:()=>l('M100 108v80M100 160q-26 0-34-22M100 172q26 0 34-22',G,9)+[0,60,120,180,240,300].map(a=>g(`rotate(${a} 100 70)`,p('M100 60q-22-20 0-46 22 26 0 46z','#e46a9b',N,5))).join('')+c(100,70,18,Y,N,5)+[[30,40],[166,34],[24,88],[176,90]].map(([x,y])=>c(x,y,6,Y)).join(''),
+medicament:()=>g('rotate(-38 80 90)',r(12,64,136,54,27,W,N,7)+p('M80 64h41a27 27 0 0 1 0 54h-41z',R,N,7))+c(144,146,34,W,N,7)+l('M122 146h44',N,6),
+papiers:()=>g('translate(-28 4) scale(.8)',feuille()+lig([[58,72],[84,72],[110,50]]))+`<rect x="112" y="40" width="74" height="120" rx="8" fill="none" stroke="${R}" stroke-width="6" stroke-dasharray="13 12"/>`+txt(149,120,58,R,'?')+c(100,164,30,G)+l('M86 164l10 11 19-22',W,8),
+lettre:()=>r(16,44,168,116,10,W,N,7)+l('M20 52l80 62 80-62',N,7)+croix(150,136,28,R),
+rdv:()=>r(22,34,156,146,14,W,N,7)+p('M22 76V48q0-14 14-14h128q14 0 14 14v28z',G,N,7)+l('M62 18v30M138 18v30',N,9)+[[56,104],[100,104],[144,104],[56,144],[100,144]].map(([x,y])=>c(x,y,9,'#cde0d9')).join('')+c(144,144,18,R)+l('M136 144l6 7 11-13',W,5),
+carnet:()=>r(38,18,126,164,10,'#e46a9b',N,7)+r(38,18,24,164,8,'#b94476',N,7)+c(114,76,26,K)+p('M89 70a26 26 0 0 1 50 0q-25-14-50 0z','#3b2a22')+croix(114,140,36,W),
+identite:()=>carte('#d9ecf5')+c(62,92,20,K)+p('M34 142q4-28 28-28t28 28z',B)+[[82,56],[104,56],[126,36]].map(([y,w])=>l(`M108 ${y}h${w}`,N,7)).join(''),
+assurance:()=>carte(G)+p('M62 74q28 0 34-10 6 10 34 10 0 50-34 66-34-16-34-66z',W,'none',0)+croix(96,102,36,G),
+admission:()=>feuille()+croix(100,56,34,R)+lig([[90,72],[112,72]])+l('M66 152q12-24 20-6t18-4 26 2',B,6),
+billet:()=>p('M14 58h172v28a16 16 0 0 0 0 30v28H14v-28a16 16 0 0 0 0-30z',Y,N,7)+croix(58,101,38,R)+l('M94 86h60M94 112h40',N,7),
+pyjama:()=>p('M62 26h24q14 14 28 0h24l42 34-22 28-18-12v98H60V76L42 88 20 60z','#8cc3e0',N,7)+l('M100 40v128',N,5)+[64,96,128].map(y=>c(112,y,5,N)).join('')+[[76,90],[80,140],[130,110],[126,150]].map(([x,y])=>c(x,y,7,Y)).join(''),
+brosse:()=>g('rotate(-35 100 100)',r(8,96,184,22,11,B,N,6)+r(132,66,52,32,5,W,N,6)+l('M145 70v22M158 70v22M171 70v22','#9db8b0',4)+p('M130 66q14-20 28-8t28 8z','#8fe0c4')),
+jouet:()=>[[58,46],[142,46]].map(([x,y])=>c(x,y,23,'#b98050',N,6)).join('')+p('M50 188q-6-62 50-62t50 62z','#b98050',N,6)+c(100,80,54,'#c99263',N,6)+c(100,98,22,'#f0d3ae')+c(80,72,6,N)+c(120,72,6,N)+c(100,90,8,N)+l('M100 98v8M90 110q10 8 20 0',N,5),
+jeune:()=>c(100,104,60,W,N,7)+c(100,104,38,C)+l('M22 48v36q0 12 8 12v72M178 48q-14 20-12 52h12v68',N,8)+non,
+rapport:()=>feuille()+r(78,8,44,26,6,Y,N,6)+l('M60 100h18l10-28 16 52 12-24h22',R,7)+lig([[56,72],[150,72]]),
+ordonnance:()=>feuille()+lig([[52,72],[76,50]])+g('translate(46 74) scale(.56)',I.medicament()),
+autorisation:()=>feuille()+lig([[52,72],[76,72],[100,44]])+l('M62 152q12-24 20-6t18-4 16 2',B,6)+g('rotate(38 150 120)',r(142,62,18,84,4,Y,N,5)+p('M142 146h18l-9 20z',N)),
+imprimer:u=>r(50,14,100,60,6,W,N,7)+r(16,66,168,78,14,B,N,7)+c(158,88,6,Y)+g(`translate(0 ${Math.min(0,-34+u*30)})`,r(50,118,100,68,4,W,N,7)+l('M68 146h64M68 164h40','#9db8b0',6))+r(40,112,120,12,4,N),
+urgence:()=>p('M20 184V58h160v126z',W,N,7)+r(50,20,100,58,10,R)+croix(100,49,40,W)+r(68,110,64,74,4,C,N,7)+l('M100 110v74',N,6),
+blessure:()=>l('M60 188V120q0-20 20-26l60-40',K,52)+g('rotate(-34 112 72)',r(66,54,88,36,16,'#f3d5b5',N,6)+r(94,56,32,32,3,W))+p('M58 140l14 10-4 20-16-6z',R),
+os:()=>os(),
+fracture:()=>os()+l('M84 92l14 10-4 12 16 6',R,7),
+pediatrie:()=>tete(-20)+l('M84 110q16 14 32 0',N,6)+l('M52 142q0 40 48 40t48-40',B,9)+c(148,136,14,Y,N,6),
+bebe:()=>p('M100 190q-66-10-62-84 4-50 62-54 58 4 62 54 4 74-62 84z','#8cc3e0',N,7)+c(100,84,40,K)+l('M80 86q7 6 14 0M106 86q7 6 14 0M92 102q8 6 16 0',N,5)+l('M58 140q42 30 84 0',N,5)+p('M94 46q8-14 14 0','none','#3b2a22',6),
+globules:()=>[[66,68,38],[136,96,42],[74,144,34]].map(([x,y,z])=>c(x,y,z,R,'#8f1422',6)+c(x,y,z*.45,'#d9505e')).join(''),
+ventre:()=>p('M56 16q-6 60 2 90t-4 80h92q-12-50-4-80t2-90q-20 18-44 18T56 16z',K,N,7)+l('M100 126v8',N,8)+`<circle cx="100" cy="96" r="42" fill="none" stroke="${R}" stroke-width="7" stroke-dasharray="14 12"/>`,
+oreille:()=>p('M62 150q-20-30-20-66 0-62 58-62t58 58q0 32-24 50-14 10-16 30-2 26-26 26-22 0-30-36z',K,N,7)+l('M74 92q0-40 30-40 26 0 26 28 0 22-22 30-12 6-8 24',N,7),
+tube:u=>r(76,14,48,168,24,W,N,7)+p('M80 104h40v54a20 20 0 0 1-40 0z',R)+r(66,8,68,22,6,B,N,6)+c(94,128-((u*18)%20),5,'#ffffff99')+c(108,146-((u*14)%24),4,'#ffffff99'),
+radio:()=>r(24,14,152,172,12,N)+l('M100 36v124',W,9)+[52,76,100,124].map((y,i)=>l(`M100 ${y}q-${44+i*3} -6-${46+i*3} 20M100 ${y}q${44+i*3} -6 ${46+i*3} 20`,'#cfe6f2',7)).join(''),
+reeducation:u=>{const a=Math.sin(u*3)*14;return l('M14 150h172M14 116h172',B,9)+l('M30 116v70M170 116v70',B,9)+c(100,38,24,K)+p('M76 30a24 24 0 0 1 48 0q-24-12-48 0z','#3b2a22')+l('M100 70v44',G,34)+l(`M100 122l${-10-a} 58M100 122l${10+a} 58`,N,14)+l('M92 76l-34 38M108 76l34 38',K,11)}
+};
+const sol=872,PAS=1080;
+function perso(x,m,u,q){// marche m 0..1
+ const a=Math.sin(u*9)*24*m,b=Math.abs(Math.sin(u*9))*7*m,E=(x,h)=>g(`translate(${x} ${sol-b*h})`,'');
+ const j=(x,y,L,w,a,f)=>g(`translate(${x} ${y}) rotate(${a})`,l(`M0 0V${L}`,f,w)+l(`M0 ${L}h12`,N,w*.8));
+ const robe={urgences:B,demarches:M,services:G}[F.v],voile={urgences:0,demarches:'#f0c36a',services:0}[F.v];
+ return g(`translate(${x} ${sol-b})`,
+  j(-14,-96,84,24,a,N)+j(16,-96,84,24,-a,N)
+  +(voile?p('M-52 -92q-2-150 52-164 54 14 52 164z',robe):p('M-46 -92q-4-130 46-134 50 4 46 134z',robe))
+  +l(`M34 -196Q66 -160 78 ${-118+a*.2}`,robe,24)+c(80,-112+a*.2,11,K)
+  +(voile?p('M-46 -262a46 50 0 0 1 92 0q8 40 0 62-46 26-92 0-8-22 0-62z',voile)+c(6,-262,33,K)+p('M-30 -276q36-26 72 0l2-16q-38-30-76 0z',voile):c(0,-268,42,K)+p('M-43 -270a43 43 0 0 1 86-6q-24-22-50-14-24 4-30 34z','#3b2a22')+(F.v==='urgences'?p('M-28 -254q28 40 58 4 4 30-26 34-30-2-32-38z','#3b2a22'):p('M-43 -276q-14 50 4 76 14-4 12-40z','#3b2a22')))
+  +c(16,-268,4.5,N)+c(34,-268,4,N)+(q?l('M17 -243q8-6 16 0',N,4.5):l('M15 -246q9 8 19 0',N,4.5)))
+ +g(`translate(${x+118} ${sol-b*.7})`,j(-9,-56,46,17,-a*1.2,N)+j(10,-56,46,17,a*1.2,N)+p('M-32 -52q0-76 32-78 32 2 32 78z',Y)+l(`M-20 -112L-36 ${-114+a*.2}`,Y,15)+l('M20 -110q14 16 16 34',Y,15)+c(0,-160,36,K)+p('M-37 -160a37 37 0 0 1 74-4q-24-20-44-12-20 2-30 16z','#3b2a22')+c(12,-160,4,N)+c(27,-160,4,N)+(q?l('M13 -139q7-5 13 0',N,4):l('M11 -142q8 7 17 0',N,4)));
+}
+const medecin=(x,u)=>g(`translate(${x} ${sol})`,l('M-16 -90V-8h-12M18 -90V-8h-12',N,25)+p('M-60 -66q-6-160 60-164 66 4 60 164z',W,N,6)+l('M0 -224v150','#cde0d9',5)+l('M-26 -224q-4 46 26 50 30-4 26-50',G,8)+c(0,-170,11,G)+l('M-48 -190q-34 30-46 62',W,28)+l(`M-60 -194Q-108 -170 ${-128} ${-206+Math.sin(u*4)*8}`,N,34)+l(`M-60 -194Q-108 -170 ${-128} ${-206+Math.sin(u*4)*8}`,W,23)+c(-130,-218+Math.sin(u*4)*8,14,K)+c(0,-274,45,K)+p('M-46 -272a46 46 0 0 1 92 0q-20-28-46-24-30 0-46 24z','#2a1f1a')+p('M40 -290q26 30 8 60l-12-4z','#2a1f1a')+c(-30,-272,4.5,N)+c(-10,-272,4.5,N)+l('M-32 -248q12 9 24 0',N,5));
+const ombre=(x,w)=>`<ellipse cx="${x}" cy="${sol+4}" rx="${w}" ry="11" fill="#0d3040" opacity=".22"/>`;
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x),pop=x=>x<=0?0:x>=1?1:1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2);
+const hopital=(x)=>g(`translate(${x} ${sol})`,r(-250,-420,500,420,10,W,N,8)+r(-250,-420,500,62,8,G)+r(-250,-376,500,18,0,G)+[-190,-90,90,190].flatMap(a=>[-320,-210].map(y=>r(a-34,y,68,72,6,'#bfe0ee',N,6))).join('')+r(-52,-330,104,104,18,R)+croix(0,-278,66,W)+r(-66,-176,132,176,6,N)+r(-56,-166,54,166,3,'#bfe0ee')+r(2,-166,54,166,3,'#bfe0ee')+r(-110,-206,220,34,8,R)+`<text y="-180" text-anchor="middle" fill="#fff" font-family="Baloo" font-weight="700" font-size="27">${ar?'المستعجلات':'URGENCES'}</text>`);
+const maison=(x)=>g(`translate(${x} ${sol})`,r(-190,-250,380,250,6,'#fff6df',N,8)+p('M-230 -240L0 -420 230 -240z','#c96a45',N,8)+r(-40,-150,86,150,6,B,N,7)+c(28,-74,6,Y)+[-122,118].map(a=>r(a-38,-190,76,76,6,'#bfe0ee',N,6)+l(`M${a} -190v76M${a-38} -152h76`,N,5)).join(''));
+const palm=(x,h)=>g(`translate(${x} ${sol})`,l(`M0 0Q14 ${-h/2} 0 ${-h}`,'#8a6a45',16)+[-160,-125,-90,-55,-20].map(a=>g(`translate(0 ${-h}) rotate(${a+90})`,p('M0 0Q-40 -30 -70 24 -34 -4 0 0M0 0Q40 -30 70 24 34 -4 0 0',G))).slice(1,4).join(''));
+function panneau(S,X,u){const n=S.i.length,z=n===1?250:n===2?200:176,W0=n===1?390:n*(z+34)+44,H=z+116;
+ const cx=X+(n===1?690:n===2?690:680)+(n===3?40:0),y0=sol-172-H;const w2=Math.min(W0,n===3?700:W0),q=pop(u/.45);
+ const xc=n===3?X+690:cx;
+ return ombre(xc,120)+r(xc-13,y0+H-20,26,sol-y0-H+20,4,N)+r(xc-w2/2,y0,w2,H,26,N)+r(xc-w2/2+12,y0+12,w2-24,H-24,18,W)
+ +S.i.map((id,j)=>{const w=S.d/(n+.35),t0=n===1?.15:.1+j*w*.92,e=pop((u-t0)/.4),i=ar?n-1-j:j;const x=xc+(i-(n-1)/2)*((w2-50)/n);if(e<=0)return '';
+  return g(`translate(${x} ${y0+30+z/2}) scale(${e*z/200}) translate(-100 -100)`,I[id](Math.max(0,u-t0)))+`<text class="et" x="${x}" y="${y0+H-34}" opacity="${Math.min(1,e)}" style="font-size:${E[id][L].length>14?27:33}px">${E[id][L]}</text>`}).join('');}
+function bulle(S,X,u){const n=S.i.length;if(!n)return g(`translate(${X+600} 400) scale(${pop(u/.4)})`,p('M-110 -76h220q26 0 26 26v90q0 26-26 26H20l10 50-60-50h-80q-26 0-26-26v-90q0-26 26-26z',W,N,8)+croix(0,-4,84,R));
+ const z=n===1?230:148,w=n*z+(n-1)*24+56,x0=X+560;return g(`translate(${x0} 440) scale(${pop(u/.4)})`,r(-w/2,-z/2-34,w,z+116,28,W,N,8)+p(`M${w/2-96} ${z/2+80}l70 56-14-56z`,W,N,8)+r(w/2-98,z/2+60,62,20,0,W))+S.i.map((id,j)=>{const e=pop((u-.5-j*S.d/(n+1.2))/.4),i=ar?n-1-j:j;if(e<=0)return'';const x=x0+(i-(n-1)/2)*(z+24);return g(`translate(${x} 436) scale(${e*z/200}) translate(-100 -100)`,I[id](u))+`<text class="et" x="${x}" y="${440+z/2+52}" style="font-size:27px">${E[id][L]}</text>`}).join('');}
+const T=document.querySelector('#txt'),TD=T.firstChild,FN=document.querySelector('#fin'),SV=document.querySelector('#s');
+if(ar){T.className='ar';T.dir='rtl';FN.dir='rtl';document.querySelector('#bas').dir='rtl'}
+document.querySelector('#bas').textContent=ar?'مشروع موقع غير رسمي · المحتوى في انتظار المصادقة':'Projet de site, non officiel · contenu à valider';
+FN.innerHTML=`<img src="assets/logo.webp"><div class="n">${ar?'مستشفى الأطفال بالرباط':'Hôpital d’Enfants de Rabat'}</div><div class="r">${ar?'حالة خطيرة: 141':'En danger : 141'}</div><div class="p">${ar?'هذا الفيديو لا يعوض الرأي الطبي.':'Cette vidéo ne remplace pas un avis médical.'}</div>`;
+window.seek=t=>{const S=F.S;let i=0;while(i<S.length-1&&t>=S[i+1].t-.75)i++;
+ const m0=i?ease((t-(S[i].t-.75))/1.0):1,cam=(i-1+m0)*PAS,marche=i&&m0<1?Math.sin(Math.PI*Math.min(1,(t-(S[i].t-.75))/1.0)):0,u=t-S[i].t+.35;
+ const xp=cam+(150);let h='';
+ // fond : ciel, collines, frise au sol
+ h+=`<rect width="1080" height="1026" fill="#eaf5f0"/>`+c(128,372,44,'#ffe08a');
+ h+=g(`translate(${-(cam*.25)%1080} 0)`,[0,1080,2160].map(o=>p(`M${o} 872V720q180-120 360-20 200-150 400-10 170-90 320 30v152z`,'#cfe5db')).join(''));
+ h+=g(`translate(${-(cam*.55)%720} 0)`,[0,720,1440].map(o=>palm(o+60,190)+palm(o+610,150)).join(''));
+ h+=`<rect y="${sol}" width="1080" height="160" fill="${N}"/>`;for(let x=-(cam%72);x<1100;x+=72)h+=p(`M${x} ${sol+68}l22-22 22 22-22 22z`,Math.round((x+cam)/72)%2?Y:'#5fb99a');
+ let w='';for(const a of[i-1,i]){if(a<0||a<i-1)continue;const q=S[a],X=a*PAS,v=a===i?Math.max(0,m0>=.45||!i?u-(i?0:0):0):99;
+  if(q.s==='maison')w+=maison(X+720);else if(q.s==='hopital')w+=hopital(X+700);else if(q.s==='medecin')w+=ombre(X+860,80)+medecin(X+860,t)+bulle(q,X,v);else w+=panneau(q,X,v)}
+ h+=g(`translate(${-cam} 0)`,w+ombre(xp+50,130)+perso(xp,marche,t,F.v==='urgences'&&i<8));
+ const f=ease((t-F.fin)/.6);
+ SV.innerHTML=h;TD.textContent=S[i].x.replace(/ ([?:!])/g,'\u00a0$1').replace(/(\d) (°C|mois)/g,'$1\u00a0$2');TD.style.fontSize=S[i].x.length>78?(ar?'50px':'47px'):'';const o=i?ease((t-(S[i].t-.4))/.35):ease((t-.1)/.4);T.style.opacity=o;TD.style.transform=`translateY(${(1-o)*16}px)`;
+ FN.style.display=f?'flex':'none';FN.style.opacity=f;};
+seek(+(new URLSearchParams(location.search).get('t')||0));
+</script>
