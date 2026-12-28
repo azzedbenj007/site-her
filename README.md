@@ -26,3 +26,7 @@ Déposer les enregistrements dans `assets/audio/` avec un nom de la forme `parle
 - Parlers : `tachelhit`, `tamazight`, `tarifit`. Messages : `urgence`, `loin`, `signes`, `route`, `papiers`, `arrivee`.
 - `signes` ne doit être enregistré qu'après validation du texte par un pédiatre.
 - Ce dépôt est public : retirer les métadonnées (lieu, appareil) des fichiers avant de les déposer, et obtenir l'accord écrit de la personne qui parle.
+
+## Titres de la page amazighe
+
+La page `zgh/` affiche ses titres en arabe et en français. Pour ajouter le tifinagh, créer dans l'onglet « Amazighe » une ligne avec l'une de ces clés : `signes`, `gestes`, `papiers`, `venir`. Les lignes `signe_01`, `signe_02`… ne sont jamais publiées depuis la feuille : elles attendent une relecture par un traducteur et un pédiatre.
