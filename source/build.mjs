@@ -8,7 +8,7 @@ const esc=v=>typeof v==='string'?v.replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`)
 const D=esc(JSON.parse(readFileSync(new URL('donnees.json',import.meta.url),'utf8')));
 const {services,questions,actualites:actus,infos}=D;
 const R=new URL('../',import.meta.url);mkdirSync(new URL('ar/',R),{recursive:true});
-const pages=['index','services','urgences','demarches','venir','droits','actualites','faq','contact'];
+const pages=['index','urgences','services','demarches','venir','droits','actualites','faq','contact'];
 const svg=(p,c='')=>`<svg class="${c}" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 const I={urg:svg('<path d="M16 5v22M5 16h22" stroke-width="7" stroke-linecap="butt"/>'),cal:svg('<rect x="4" y="7" width="24" height="21" rx="2"/><path d="M4 14h24M11 3v7M21 3v7"/>'),lit:svg('<path d="M3 7v19M3 21h26v5M29 21v-4a4 4 0 0 0-4-4H13v8"/><circle cx="8" cy="15" r="2"/>'),tel:svg('<path d="M10 4l4 7-3 3c1 3 4 6 7 7l3-3 7 4c0 4-3 6-6 6C13 27 5 19 4 10c0-3 2-6 6-6z"/>'),doc:svg('<path d="M7 3h12l6 6v20H7z"/><path d="M12 15h8M12 21h8"/>'),pin:svg('<path d="M16 29s10-9 10-16a10 10 0 0 0-20 0c0 7 10 16 10 16z"/><circle cx="16" cy="13" r="3"/>'),fl:svg('<path d="M5 16h21M17 7l9 9-9 9"/>','fl')};
 const etoile='<path d="M16 1l4.4 4.4h6.2v6.2L31 16l-4.4 4.4v6.2h-6.2L16 31l-4.4-4.4H5.4v-6.2L1 16l4.4-4.4V5.4h6.2z" fill="currentColor"/>';
