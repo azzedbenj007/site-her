@@ -18,3 +18,7 @@ Polices : Baloo Bhaijaan 2 et Readex Pro (licence OFL, dans `assets/fonts`).
 - À la première visite de l'accueil, un écran propose العربية ou Français (`assets/langue.js`). Le choix reste dans le navigateur ; les liens de l'en-tête le changent.
 - `source/gestes.mjs` contient les premiers gestes (étouffement, brûlure, saignement). Textes hors du Google Sheet, **à faire valider par un pédiatre**.
 - L'ancienne page `hospitalisation.html` redirige vers `demarches.html#admission`.
+
+## Signes d'alerte et premiers gestes
+
+`source/contenu.mjs` (44 signes) et `source/gestes.mjs` (25 gestes) portent, pour chaque texte, sa source et la spécialité qui doit le valider. Ces textes ne sont **pas encore validés**. Après la relecture des pédiatres, reporter leurs corrections dans ces deux fichiers.
