@@ -22,3 +22,7 @@ Polices : Baloo Bhaijaan 2 et Readex Pro (licence OFL, dans `assets/fonts`).
 ## Signes d'alerte et premiers gestes
 
 `source/contenu.mjs` (44 signes) et `source/gestes.mjs` (25 gestes) portent, pour chaque texte, sa source et la spécialité qui doit le valider. Ces textes ne sont **pas encore validés**. Après la relecture des pédiatres, reporter leurs corrections dans ces deux fichiers.
+
+## Plan patient
+
+`source/plan.mjs` dessine le plan du site. `python3 source/plan-pdf.py` refait la version à imprimer, `documents/plan-patient.pdf` (A3, lisible en A4).

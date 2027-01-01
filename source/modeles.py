@@ -108,7 +108,8 @@ table{width:100%;border-collapse:collapse;margin:5px 0;table-layout:fixed}th{fon
 if __name__=='__main__':
     from playwright.sync_api import sync_playwright
     (R/'source/modeles.json').write_text(json.dumps({k:[v[0],v[1]] for k,v in D.items()},ensure_ascii=False,indent=1),encoding='utf8')
-    for o in (R/'documents').glob('*.pdf'):o.unlink()
+    for o in (R/'documents').glob('*.pdf'):
+        if o.stem!='plan-patient':o.unlink()
     with sync_playwright() as p:
         g=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
         for k,v in D.items():
