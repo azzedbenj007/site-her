@@ -40,7 +40,8 @@ fiche(P.dr,'droits',['Droits et devoirs','الحقوق والواجبات'],'dro
 fiche(P.dr,'reclamation',['Déposer une réclamation','تقديم شكاية'],'contact.html#reclamation',[[null,[...bloc('contact','Déposer une réclamation')[1].filter((_,i)=>i!==1),liens.chikaya.slice(0,2).map(x=>`${x} : ${liens.chikaya[2]}`)]]]);
 fiche(P.doc,'modeles',['Modèles à imprimer','نماذج للطباعة'],'demarches.html#documents',[[['Modèles d’aide, pas des formulaires officiels','نماذج للمساعدة وليست مطبوعات رسمية'],[...Object.entries(modeles).map(([k,v])=>v.map(x=>`${x} : ${U}documents/${k}.pdf`)),['Plan de l’hôpital','تصميم المستشفى'].map(x=>`${x} : ${U}documents/plan-patient.pdf`)]]]);
 // Version mise en page pour le Google Doc.
-const e=s=>s.replace(/[&<>]/g,c=>`&#${c.charCodeAt()};`),url=s=>e(s).replace(/https:\/\/[^\s<]+/g,u=>`<a href="${u}">${u}</a>`);
+const e=s=>s.replace(/[&<>]/g,c=>`&#${c.charCodeAt()};`),// Les numéros sont isolés (\u2066…\u2069), sinon leurs groupes s'inversent dans un texte arabe.
+url=s=>e(s).replace(/\b0\d{1,3}(?: \d{2,3})+\b/g,n=>`\u2066${n}\u2069`).replace(/https:\/\/[^\s<]+/g,u=>`<a href="${u}">${u}</a>`);
 const corps=(f,i)=>f.blocs.map(([t,l,n])=>(t?`<p${i?' dir="rtl"':''}><b>${e(t[i])}</b></p>`:'')+(l.length>1?`<${n?'ol':'ul'}${i?' dir="rtl"':''}>${l.map(x=>`<li${i?' dir="rtl"':''}>${url(x[i])}</li>`).join('')}</${n?'ol':'ul'}>`:`<p${i?' dir="rtl"':''}>${url(l[0][i])}</p>`)).join('');
 let partie='';
 const html=`<html><head><meta charset="utf-8"></head><body><h1>Assistant HER : base de connaissances</h1><p>Document créé automatiquement à partir du site. Ne le modifiez pas ici : vos changements seraient effacés. Modifiez Pages CMS ou le Sheet du contenu.</p><p>${F.length} fiches, en français et en arabe. Aucune information confidentielle.</p>${F.map(f=>{const h=f.partie!==partie?`<h1>${e(partie=f.partie)}</h1>`:'';
