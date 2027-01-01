@@ -120,7 +120,7 @@ MOTS.push(
 ['كيكح كحة الكحة يسعل سعال تنفس يتنفس كيتنفس نفس ضيقة كيصفر زرق زراق زرقين مخنوق صدرو يلهث كينهج nhej bronchiolite koh koha lkoha kouha kou7 tousse toux respire bleu poitrine','u-signes-1 u-asthme'],
 ['ضيقة ربو rabo rabou كينهج ينهج تنهج وكتنهج nhej لاسم بومبة الرذاذ di9a asme','u-asthme'],
 ['كيترعد يترعد كيتنفض يتنفض رعدة صرع الصرع تشنج ليكريز رعشة tremblement crise','u-convulsions u-signes-2'],
-['سخف غيبوبة فاق كيفيق مافاقش يفيق داخ دايخ كيدوخ دوخة كيجاوب يجاوب ناعس وعي الوعي فقدان ghayeb غايب يجاوبش ماكيجاوبنيش dakh dayekh reveille vertige evanouie','u-inconscient u-signes-2 u-arret'],
+['سخف غيبوبة فاق كيفيق مافاقش يفيق داخ دايخ كيدوخ دوخة كيجاوب يجاوب ناعس وعي الوعي فقدان ghayeb غايب يجاوبش ماكيجاوبنيش dakh dayekh reveille vertige evanouie كيتحرك كتحرك يتحرك تتحرك كتجاوب تجاوب جاوب كيهضر مستجيب حركة bouge bougent repond reagit reaction immobile kayt7rek kayt7arak kat7arek katjawb kayjawb tfi9 yfi9 kayfi9 katfi9','u-inconscient u-signes-2 u-arret'],
 ['شرق بلع حصل لقمة حلقو تخنق اختنق يختنق كيتخنق مخنوق bla3 chre9 avale gorge','u-etouffement-bebe u-etouffement-enfant'],
 ['جافيل شرب شربات كلا كلات يشرب الماعن الدوا دواء سم القاطع لاسيد الفار الصابون ليسانس الماء_القاطع بلع kla chreb bla3 bu avale medicament detergent','u-intoxication'],
 ['الحجرة حجرة ماكانة مكانة بيل لابيل بيلة بطارية مغناطيس بلع ابتلع magana lapile pila pile','u-pile'],

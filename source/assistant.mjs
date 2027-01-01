@@ -31,7 +31,9 @@ fiche(P.venir,'ville',['Venir d’une autre ville','القدوم من مدينة
 fiche(P.venir,'sur-place',['Où se présenter','أين تتوجهون'],'venir.html',[[null,bloc('venir','Une fois sur place')[1]]]);
 fiche(P.venir,'plan',['Trouver un lieu dans l’hôpital','إيجاد مكان داخل المستشفى'],'venir.html#plan',[[null,lieux.map(o=>[`${o.nom[0]} : ${o.d[0]}${o.ac?` (${AC[0]})`:''}`,`${o.nom[1]}: ${o.d[1]}${o.ac?` (${AC[1]})`:''}`])]]);
 fiche(P.venir,'acces',['Fauteuil ou brancard','كرسي متحرك أو نقالة'],'venir.html',[[null,bloc('venir','Accès facilité')[1]]]);
-for(const s of services)fiche(P.serv,'service-'+s.id,s.n,'services.html#'+s.id,[[['Rôle','الدور'],[s.r]],[['Comment y accéder','كيفية الولوج'],[s.a]],[['À apporter','ما يجب إحضاره'],[s.d]],[['Horaires','الأوقات'],[s.h&&s.h[0]?s.h:AC]]],s.confirme?ATT:'À confirmer par l’hôpital');
+// Services dont la place est connue sur le plan : numéro du lieu.
+const OU={urgences:'1','hemato-oncologie':'8',prelevements:'7',radiologie:'5'};
+for(const s of services)fiche(P.serv,'service-'+s.id,s.n,'services.html#'+s.id,[[['Où c’est','المكان'],OU[s.id]?[lieux.find(o=>o.n===OU[s.id]).d]:[]],[['Rôle','الدور'],[s.r]],[['Comment y accéder','كيفية الولوج'],[s.a]],[['À apporter','ما يجب إحضاره'],[s.d]],[['Horaires','الأوقات'],[s.h&&s.h[0]?s.h:AC]]],s.confirme?ATT:'À confirmer par l’hôpital');
 for(const d of demarches)fiche(P.dem,'demarche-'+d.id,d.n,'demarches.html#'+d.id,[[['Étapes','الخطوات'],d.e,!d.puces],...d.s,[['À apporter','ما يجب إحضاره'],d.p],
  [['Modèles à imprimer','نماذج للطباعة'],d.m.map(k=>modeles[k].map(x=>`${x} : ${U}documents/${k}.pdf`))],[['Liens officiels','روابط رسمية'],d.l.map(k=>[0,1].map(i=>`${liens[k][i]} : ${liens[k][2]}`))],
  [['À confirmer par l’hôpital','في انتظار تأكيد المستشفى'],d.c]],d.val?`Validé le ${d.val.date} (${d.val.service})`:ATT);
