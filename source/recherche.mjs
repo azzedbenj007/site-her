@@ -85,7 +85,68 @@ const MOTS=[
 ['allergie allergique gonfle bouton plaque abeille حساسية منفوخ نحلة حبوب 7asasiya','u-allergie'],
 ['bouton boutons tache peau rougeur eruption jaune jaunisse حبوب بقع الجلد بوصفير صفر','u-signes-3 u-signes-5'],
 ];
-const F=[],add=(id,type,t,u,x,corps='')=>F.push({id,k:type,t,u,x:x.filter(a=>a&&a[0]&&a[1]),b:corps,m:'',p:''});
+// Darija et français parlé, écrits en lettres arabes ou latines. Inutile d'écrire toutes les formes : le moteur rapproche
+// lui-même les sons (سخانة = skhana = s5ana), les préfixes (كي، غا، ما…ش) et les suffixes (ـو، ـها، ـني). Les mots très courts sont à écrire dans les deux écritures.
+MOTS.push(
+['رونديفو دكتور ندوز رانديفو روندفو مواعيد فيزيتا نكشف كشف فحص مزروب rdv','q-comment-prendre-un-rendez-vous d-consultation'],
+['فاتني نقرب نقربو rate نسيت تأخرت نأخر تأجيل نأجل نبدل بدلو نلغي إلغاء ماقدرتش مانقدرش تعطلت معطل fatni nsit annulation decaler retard','d-changer-rdv q-je-ne-peux-pas-venir-au-rendez-vous-que-faire'],
+['وراق ورقة الدفتر كارطة لاكارط ناسيونال بطاقة وطنية وثيقة وثائق نجيب نجيبو جيب اللازمة wraq papiers','q-quels-papiers-apporter d-preparer'],['njib njibo jib njibou','q-quels-papiers-apporter'],['نشوف nchouf nchof tbib الطبيب طبيبة','q-comment-prendre-un-rendez-vous d-consultation s-pediatrie'],['ورقة رسالة طبيب wer9a wra9a tbib','q-faut-il-une-lettre-d-un-medecin'],
+['نسيت ناقص ناقصين كاملين ماعنديش الوراق oublie manque carte laisse','q-et-si-je-n-ai-pas-tous-les-papiers-en-urgence'],
+['نزور نزورو يزور زيارة ziara wa9tach وقتاش فوقاش ندخل نشوفو نشوفها voir','q-quelles-sont-les-heures-de-visite'],
+['ماكلة ماكلا ياكل الحلوى حلوة العشا الغدا الفطور العصير الفاكية حلاوي طعام hlawi halwa ramener biscuit chocolat gateaux bonbon jus','q-puis-je-apporter-a-manger'],
+['تحليلة تحاليل تحليل سكانير راديو الإيكو ليرم البول نتيجة خرجات النتائج analyse irm urine','d-examens q-comment-recuperer-des-resultats s-prelevements s-radiologie'],
+['شحال بشحال ثمن تكلفة نخلص يخلص تخلص خلاص ندفع فلوس فابور بلاش مجانا فاتورة فاكتورة الصندوق ch7al chhal fabor coute couter facture caisse gratuit','d-couverture q-mon-assurance-prend-elle-en-charge-les-soins d-aide-sociale'],
+['لامو amo كنوبس السكورتي سوسيال لاسيكورتي لاسيرونس التغطية الصحية كنوبص mutuelle','d-couverture q-mon-assurance-prend-elle-en-charge-les-soins'],
+['فقير فقراء محتاج ماعنديش ماعندناش معنديش تضامن راميد معاونة تعاون تخفيض الدرويش نخلص فلوس pauvre','d-aide-sociale'],
+['الاستشفاء ينعس ندخلو يتعالج تنعس نعسوه غاينعس ليت n3ess يدخلوه دخلوه valise hospitalise','d-admission d-sejour'],
+['نبات يبات تبات nbat tbat ybat n3ess nen3es نبقى يبقى تبقى ننعس مرافق ماماه باباه الأم الأب المبيت معاه معاها nuit','d-accompagnant q-un-parent-peut-il-rester-avec-l-enfant'],
+['عملية العملية يفتحو فتحو يتفتح نختن ختانة الختان طهارة يطهر البنج صايم opere','d-operation s-chirurgie-viscerale'],
+['يخرج نخرج نخرجو خرجو خروج الخروج يرجع نرجعو الرجوع الدار rentrer sortent','d-sortie d-maison'],
+['نديه نخرجو بلا موافقة ضد رأي مسؤولية','d-contre-avis'],
+['شهادة شواهد دوسي دوسيي ميديكال الملف تقرير طبية طبي نسخة dossier','d-dossier q-comment-demander-le-dossier-medical'],
+['مدرسة المدرسة ليكول الخدمة خدمة كونجي الغياب غايب presence employeur conge','d-ecole'],
+['نتشكى نشكي شكاية شكوى ماعجبنيش التعامل معاملة خايبة خايب ظلم حكرة هضرات رشوة اكتئاب mechant mechante malpoli agressif عاملونا mal recu accueil contester insulte corruption plaindre','d-reclamation c-reclamation q-comment-deposer-une-reclamation'],
+['ضاع ضاعت تسرق سرقو سرقة البزطام تيليفون ذهب perdu vole','d-objets'],
+['نلقح يلقح تلقيح جلبة جلابي جلابة فاكسان vaccine vacciner','d-vaccins'],
+['نتبرع متبرع تبرع نعطي الدم','d-don-sang'],
+['نسجل تسجيل السمية الحالة المدنية تزاد ازداد عقد الازدياد','d-naissance'],
+['نوصل نمشي نجي العنوان عنوان طوبيس الحافلة الطرام طرامواي طاكسي الطريق جا بلاصتكم يوجد onwan tobis taxi venir arriver 3onwan 3nwan','v-itineraire'],
+['نبلاصي بلاصي باركينغ باركين طوموبيل سيارة طواليط مرحاض الجامع مسجد الباب blassi parking garer stationner','v-plan'],
+['نمرة النمرة نعيط نتصل تيليفون رقم تواصل nemra numero','c-contact'],
+['جايين جاي بعاد بعيد البلاد jayin jay b3ad b3id','d-loin v-ville'],
+['فاس مكناس طنجة وجدة أكادير ورزازات مراكش الناظور العيون الراشيدية خنيفرة القنيطرة الحسيمة تطوان الداخلة آسفي تازة fes meknes tanger oujda agadir ouarzazate marrakech nador laayoune errachidia khenifra kenitra hoceima tetouan dakhla safi taza settat casa casablanca','d-loin v-ville','nom'],
+['سخون سخونة سخانة سخن حرارة حمى حمة الحمى عرقان كيعرق 7omma homma skhoun temperature 37 38 39 40 41','u-fievre u-signes-3'],
+['كيرد يرد رد تقيا كيتقيا يتقيأ قيء القيا إسهال ishal lishal كرش كرشو كرشها جارية حلات مصارن مغص البطن بطنه بطني فشفان يشرب ياكل ماكياكلش yakoul yakol kayakoulch makayakoulch إمساك قبض constipe constipation red rad kayred kerch ventre vomit mange boit','u-diarrhee u-signes-4'],
+['كيكح كحة الكحة يسعل سعال تنفس يتنفس كيتنفس نفس ضيقة كيصفر زرق زراق زرقين مخنوق صدرو يلهث كينهج nhej bronchiolite koh koha lkoha kouha kou7 tousse toux respire bleu poitrine','u-signes-1 u-asthme'],
+['ضيقة ربو rabo rabou كينهج ينهج تنهج وكتنهج nhej لاسم بومبة الرذاذ di9a asme','u-asthme'],
+['كيترعد يترعد كيتنفض يتنفض رعدة صرع الصرع تشنج ليكريز رعشة tremblement crise','u-convulsions u-signes-2'],
+['سخف غيبوبة فاق كيفيق مافاقش يفيق داخ دايخ كيدوخ دوخة كيجاوب يجاوب ناعس وعي الوعي فقدان ghayeb غايب يجاوبش ماكيجاوبنيش dakh dayekh reveille vertige evanouie','u-inconscient u-signes-2 u-arret'],
+['شرق بلع حصل لقمة حلقو تخنق اختنق يختنق كيتخنق مخنوق bla3 chre9 avale gorge','u-etouffement-bebe u-etouffement-enfant'],
+['جافيل شرب شربات كلا كلات يشرب الماعن الدوا دواء سم القاطع لاسيد الفار الصابون ليسانس الماء_القاطع بلع kla chreb bla3 bu avale medicament detergent','u-intoxication'],
+['الحجرة حجرة ماكانة مكانة بيل لابيل بيلة بطارية مغناطيس بلع ابتلع magana lapile pila pile','u-pile'],
+['عقرب عقربة لسعاتو لدغاتو لدغ لدغة','u-scorpion'],
+['حنش لفعة أفعى ثعبان حية عضو عضاتو لدغة hnech','u-serpent'],
+['كلب الكلاب قط قطة مش مشة موش طوبة فار حمار قرد حيوان عضو عضاتو عض خبشاتو خبش السعار سعار 3ado 3ed kelb mecha mouch','u-animal'],
+['7tre9 7ter9 7ere9 7re9 تحرق حرق حروق محروق تكوا كواه tkwa kwa لحروق كب سخون المقلة الزيت الطنجرة العافية الفران أتاي القهوة cafe huile','u-brulure'],
+['الضو ضو البريز تريسيتي السلك كهرباء صعق do daw dow','u-electricite'],
+['طاح طاحت طايح سقط راس راسو راسها كرو الدروج الناموسية السرير الحيط ضربو دقة tah ta7 taht ta7et rasso lit velo escalier tombee','u-tete u-signes-6 u-fracture'],
+['تهرس تهرسات مهرس يدو يديه رجلو رجليه تلوات تفكات معوج عظم كوع casser poignet pied cheville doigt','u-fracture'],
+['رعف رعاف الرعاف نيف نيفو نيفها خشم الأنف ra3af nif nifo','u-nez'],
+['دم الدم كينزف يحبس ينزف نزيف كيسيل تجرح جرح مجروح تقطع قطع موس الجاج dem damm coupe coupee couteau verre','u-saignement s-urgences-chirurgicales'],
+['عين عينو عينيه عينيها عيني عماص حمرين 3ayn 3in 3inih 3ino','u-oeil'],
+['نفخ نفخات منفوخ تنفخ تورم لسعو قرصاتو بوزنزل زنبور نحلة حساسية حكة كيحك abeille guepe pique gratte','u-allergie'],
+['غرق غريق غرقات البحر بيسين لابيسين مسبح الواد السطل البانيو البير bain','u-noyade'],
+['بوطا بوطة غاز شوفو شوفاج مجمر فاخر دخان تخنقنا ريحة chofo chouffou riht riha gaz bota fuite odeur','u-gaz'],
+['الشمش شمس الصهد صهد صهدان','u-chaleur'],
+['سكر السكر سكري أنسولين داخ كيعرق soukar sokar','u-hypoglycemie s-education-diabete'],
+['صفاير صفير بوصفير صفر أصفر اصفار رضيع يرضع كيرضع رضاعة يرضع rda3 reda3 ترضع الصرة سرة tete jaunisse jaune','u-signes-5'],
+['حبوب الحبوب طفح نقط بقع بوقع bou9a3 حمر جلد بوحمرون varicelle بوشويكة boutons rougeurs','u-signes-3 u-allergie'],
+['ودن ودنو ودنيه ودنين حلاقم الحلاقم لوزتين حلق لوزات يسمع السمع wden wedno wednih wdnih wdino oreilles amygdales halqem','s-orl'],
+['خدج تزاد قبل الوقت سبع شهور كوفوز كوفيز','s-neonatologie'],
+['ترويض كيني يتمشى المشي','s-reeducation'],['عظام l3dam الركبة جبيرة جبص رجلين','s-orthopedie'],['سرطان لوسيمي شيميو كانسير cancereux','s-hemato-oncologie'],
+['لامبيلانس لامبيلونس إسعاف ambulans','d-transfert u-page'],['مستعجل ليزيرجونس ليرجونس مزروب عتقوني عاونوني خطر urgences secours aide','u-page d-urgence s-urgences'],
+['كفالة مكفول يتيم متكفل','d-autre-adulte'],['medicin docteur changer','d-consultation']);
+const F=[],add=(id,type,t,u,x,corps='')=>F.push({id,k:type,t,u,x:x.filter(a=>a&&a[0]&&a[1]),b:corps,m:'',p:'',e:''});
 const mots=(...l)=>l.flat(9).filter(s=>typeof s==='string').join(' ');
 for(const d of demarches)add('d-'+d.id,'d',d.n,'demarches.html#'+d.id,d.e.slice(0,3),mots(d.e,d.p,d.s,d.m.map(k=>modeles[k])));
 for(const s of D.services)add('s-'+s.id,'s',s.n,'services.html#'+s.id,[s.r,s.a],mots(s.r,s.a,s.d));
@@ -104,6 +165,6 @@ add('c-droits','c',['Droits et devoirs','الحقوق والواجبات'],'droi
 for(const [k,n] of Object.entries(modeles))add('p-'+k,'p',n,`documents/${k}.pdf`,[['PDF en français et en arabe.','ملف PDF بالعربية والفرنسية.']]);
 const par=Object.fromEntries(F.map(f=>[f.id,f]));
 // La première fiche de chaque ligne est la réponse principale : elle passe devant les autres.
-for(const [m,ids] of MOTS)for(const [k,i] of ids.split(' ').entries()){if(par[i])par[i][k?'m':'p']+=' '+m;else console.log(`::warning::recherche : fiche « ${i} » absente, ses mots-clés sont ignorés`);}
+for(const [m,ids,nom] of MOTS)for(const [k,i] of ids.split(' ').entries()){if(par[i])par[i][nom?'e':k?'m':'p']+=' '+m;else console.log(`::warning::recherche : fiche « ${i} » absente, ses mots-clés sont ignorés`);}
 writeFileSync(new URL('assets/recherche.json',R),JSON.stringify({types:T,fiches:F}));
 console.log(`recherche : ${F.length} fiches`);

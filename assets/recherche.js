@@ -13,8 +13,8 @@ function carte(f,un){const a=el('a','carte carte-'+f.k),li=el('li');a.href=new U
  a.append(el('em','',f.k==='p'?t('Ouvrir le PDF','فتح الملف'):f.k==='u'?t('Ouvrir la page','فتح الصفحة'):t('Ouvrir la fiche','فتح البطاقة')));li.append(a);return li}
 function montrer(){const q=champ.value.trim();clearTimeout(minuteur);idees.hidden=q.length>1;danger.hidden=true;liste.replaceChildren();etat.textContent='';etat.hidden=q.length<2;if(q.length<2)return;
  if(!moteur){etat.textContent=t('Chargement…','جارٍ التحميل…');charger().then(montrer,()=>{etat.textContent=t('La recherche ne répond pas. Vérifiez votre connexion ou utilisez le menu.','البحث لا يستجيب. تحققوا من الاتصال أو استعملوا القائمة.')});return}
- const r=moteur.chercher(q);danger.hidden=!r.slice(0,3).some(f=>f.k==='u');
- if(!r.length){etat.textContent=t('Aucune fiche trouvée. Essayez un seul mot, par exemple « papiers » ou « visite ».','لم نجد أي بطاقة. جربوا كلمة واحدة، مثل «وثائق» أو «زيارة».');d.querySelector('.rien').hidden=false}
+ const r=moteur.chercher(q);danger.hidden=r.length>0&&!r.slice(0,3).some(f=>f.k==='u');
+ if(!r.length){etat.textContent=t('Aucune fiche trouvée. Essayez un seul mot, par exemple « papiers » ou « visite ».','لم نجد أي بطاقة. جربوا كلمة واحدة، مثل «وثائق» أو «زيارة».');d.querySelector('.rien').hidden=false;idees.hidden=false}
  else{etat.textContent=r.length===1?t('1 résultat','نتيجة واحدة'):t(r.length+' résultats','عدد النتائج: '+r.length);d.querySelector('.rien').hidden=true;liste.append(...r.map((f,i)=>carte(f,!i)))}
  minuteur=setTimeout(()=>mesure(r.length?'recherche':'recherche-vide'),1500)}
 const fermer=()=>d.close();
