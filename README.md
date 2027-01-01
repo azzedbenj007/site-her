@@ -1,6 +1,6 @@
 # Hôpital d’Enfants de Rabat : projet de site public
 
-Prototype **non officiel**, en attente de validation par la direction (GST-RSK). Site statique, français et arabe, sans formulaire, cookie ni collecte de données.
+Prototype **non officiel**, en attente de validation par la direction (GST-RSK). Site statique, français et arabe, sans formulaire ni cookie. Seule une mesure d'audience anonyme est envoyée (voir plus bas).
 
 - Contenu modifiable : Google Sheet « Contenu du site HER » (identifiant dans `source/feuille.json`). Relu chaque heure par `.github/workflows/publier.yml`.
 - Publier tout de suite : onglet Actions > Publier le site > Run workflow.
@@ -26,3 +26,7 @@ Polices : Baloo Bhaijaan 2 et Readex Pro (licence OFL, dans `assets/fonts`).
 ## Plan patient
 
 `source/plan.mjs` dessine le plan du site. `python3 source/plan-pdf.py` refait la version à imprimer, `documents/plan-patient.pdf` (A3, lisible en A4).
+
+## Statistiques
+
+Fin de `assets/site.js` : envoi anonyme vers le workflow n8n « Statistiques site HER » (adresse dans `source/build.mjs`, constante `STATS`). Les libellés viennent de `assets/libelles.json`, écrit par la construction. Ne jamais envoyer de texte libre, d'adresse IP ou d'identifiant.
