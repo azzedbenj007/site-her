@@ -1,0 +1,50 @@
+{
+ "fiche-enfant": [
+  "Fiche de l’enfant pour les urgences",
+  "بطاقة معلومات الطفل للمستعجلات"
+ ],
+ "questions-consultation": [
+  "Préparer la consultation",
+  "التحضير للاستشارة"
+ ],
+ "suivi-symptomes": [
+  "Carnet de surveillance à la maison",
+  "دفتر المراقبة في البيت"
+ ],
+ "tableau-medicaments": [
+  "Tableau des médicaments",
+  "جدول الأدوية"
+ ],
+ "fiche-maladie": [
+  "Fiche d’urgence d’un enfant malade chronique",
+  "بطاقة استعجال لطفل مصاب بمرض مزمن"
+ ],
+ "liste-hospitalisation": [
+  "Liste pour préparer l’hospitalisation",
+  "لائحة التحضير للاستشفاء"
+ ],
+ "autorisation-accompagner": [
+  "Autorisation d’accompagner l’enfant",
+  "ترخيص بمرافقة الطفل"
+ ],
+ "autorisation-sortie": [
+  "Autorisation de venir chercher l’enfant",
+  "ترخيص لشخص آخر بأخذ الطفل"
+ ],
+ "retour-maison": [
+  "Fiche de retour à la maison",
+  "بطاقة العودة إلى البيت"
+ ],
+ "demande-dossier": [
+  "Demande de dossier médical ou de certificat",
+  "طلب الملف الطبي أو شهادة"
+ ],
+ "suivi-frais": [
+  "Suivi des papiers et des frais",
+  "تتبع الوثائق والمصاريف"
+ ],
+ "preparer-reclamation": [
+  "Préparer une réclamation ou une suggestion",
+  "تحضير شكاية أو اقتراح"
+ ]
+}

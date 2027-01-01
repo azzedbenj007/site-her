@@ -2,13 +2,16 @@
 // Base : règlement intérieur des hôpitaux (arrêté du ministère de la Santé n° 456-11). [français, arabe]
 // e = étapes, p = à apporter, m = modèles à imprimer, l = liens officiels, c = points propres à l'hôpital, à confirmer
 // Ordre et regroupement sur la page. s = rubriques en plus des étapes.
+import {plus} from './demarches-plus.mjs';
 export const groupes = [
- [['Urgence','حالة مستعجلة'],['urgence']],
- [['Consultation et examens','الاستشارة والفحوص'],['consultation','examens']],
- [['Hospitalisation','الاستشفاء'],['admission','operation','sejour','transfert','sortie','contre-avis']],
- [['Papiers et frais','الوثائق والمصاريف'],['couverture','dossier','reclamation']],
+ [['Urgence','حالة مستعجلة'],['urgence','autre-adulte','loin','accident']],
+ [['Consultation et examens','الاستشارة والفحوص'],['consultation','preparer','changer-rdv','examens','hopital-jour','chronique','vaccins','don-sang']],
+ [['Hospitalisation','الاستشفاء'],['admission','accompagnant','operation','sejour','permission','objets','transfert']],
+ [['Sortie et retour à la maison','الخروج والعودة إلى البيت'],['sortie','maison','contre-avis']],
+ [['Assurance et frais','التأمين والمصاريف'],['couverture','ald','aide-sociale','etranger']],
+ [['Papiers et réclamations','الوثائق والشكايات'],['dossier','ecole','naissance','reclamation']],
 ];
-export const demarches = [
+const base = [
 {id:'urgence',cat:'urg',n:['Mon enfant a besoin de soins en urgence','طفلي يحتاج إلى علاج مستعجل'],
  e:[['En danger immédiat, appelez le 141. Sinon, venez directement aux urgences, sans rendez-vous.','في حالة خطر فوري اتصلوا بالرقم 141. وإلا توجهوا مباشرة إلى المستعجلات دون موعد.'],
  ['Dès l’accueil, dites ce qui vous inquiète le plus, l’âge de l’enfant, ses allergies et ses médicaments.','عند الوصول، قولوا ما يقلقكم أكثر، وعمر الطفل، وحساسيته، وأدويته.'],
@@ -19,7 +22,7 @@ export const demarches = [
  p:[['Pièce d’identité du parent','بطاقة هوية أحد الوالدين'],['Carnet de santé et médicaments en cours','الدفتر الصحي والأدوية الحالية'],['Carte ou numéro d’assurance maladie','بطاقة أو رقم التأمين الصحي'],['S’il manque un papier, venez quand même','إذا نقصت وثيقة، تعالوا رغم ذلك']],m:['fiche-enfant'],l:[],c:[]},
 {id:'consultation',cat:'med',n:['Obtenir une consultation','الحصول على استشارة طبية'],
  e:[['Demandez une lettre d’orientation à votre médecin ou au centre de santé.','اطلبوا رسالة توجيه من طبيبكم أو من المركز الصحي.'],['Prenez rendez-vous auprès du bureau des rendez-vous ou du standard.','خذوا موعداً لدى مكتب المواعيد أو عبر الهاتف.'],['Le jour même, présentez-vous à l’accueil avec le rendez-vous et vos papiers.','في يوم الموعد، توجهوا إلى الاستقبال مع الموعد والوثائق.'],['En sortant, gardez l’ordonnance et prenez le rendez-vous suivant si le médecin le demande.','عند الخروج، احتفظوا بالوصفة وخذوا الموعد التالي إذا طلبه الطبيب.']],
- p:[['Lettre du médecin','رسالة الطبيب'],['Carnet de santé, analyses et radios','الدفتر الصحي والتحاليل وصور الأشعة'],['Pièce d’identité et assurance maladie','بطاقة الهوية والتأمين الصحي']],m:['fiche-enfant'],l:[],c:[['Horaires et mode de prise de rendez-vous','أوقات وطريقة أخذ المواعيد']]},
+ p:[['Lettre du médecin','رسالة الطبيب'],['Carnet de santé, analyses et radios','الدفتر الصحي والتحاليل وصور الأشعة'],['Pièce d’identité et assurance maladie','بطاقة الهوية والتأمين الصحي']],m:['fiche-enfant','questions-consultation'],l:[],c:[['Horaires et mode de prise de rendez-vous','أوقات وطريقة أخذ المواعيد']]},
 {id:'admission',cat:'med',n:['Faire hospitaliser mon enfant (séjour prévu)','إدخال طفلي إلى المستشفى (إقامة مبرمجة)'],
  e:[['Un médecin de l’hôpital examine l’enfant et signe une ordonnance d’admission.','يفحص طبيب من المستشفى الطفل ويوقع وصفة القبول.'],['Le père, la mère ou le représentant légal se présente au service d’accueil et d’admission avec cette ordonnance.','يتوجه الأب أو الأم أو الممثل القانوني إلى مصلحة الاستقبال والقبول مع هذه الوصفة.'],['L’hôpital vérifie votre identité et votre couverture médicale, puis vous remet un billet d’entrée.','يتحقق المستشفى من هويتكم وتغطيتكم الصحية ثم يسلمكم ورقة الدخول.'],['Allez au service avec le billet. Signalez les allergies, les traitements et les maladies récentes.','توجهوا إلى المصلحة مع ورقة الدخول. أخبروا عن الحساسية والعلاجات والأمراض الأخيرة.'],['La mère peut rester avec un enfant de moins de 5 ans. Pour un enfant plus âgé, demandez l’avis du médecin : cela dépend de son état et de la place.','يمكن للأم البقاء مع طفل عمره أقل من 5 سنوات. بالنسبة للأكبر سناً اسألوا الطبيب: يتوقف ذلك على حالته وعلى توفر المكان.']],
  s:[[['Avant de venir','قبل المجيء'],[['Relisez la convocation : date, heure et consignes de jeûne.','راجعوا الاستدعاء: التاريخ والساعة وتعليمات الصيام.'],['Prévenez le service si l’enfant a de la fièvre, tousse ou a été en contact avec une maladie contagieuse.','أخبروا المصلحة إذا كان الطفل مصاباً بالحمى أو السعال أو خالط مريضاً بمرض معدٍ.'],['Expliquez à l’enfant, avec des mots simples, ce qui va se passer.','اشرحوا للطفل بكلمات بسيطة ما سيحدث.']]],
@@ -33,7 +36,7 @@ export const demarches = [
  puces:1,p:[],m:[],l:[],c:[['Heures de visite','أوقات الزيارة']]},
 {id:'sortie',cat:'med',n:['Préparer la sortie','التحضير للخروج من المستشفى'],
  e:[['Le médecin décide de la sortie. Elle a lieu en principe avant midi, un jour ouvrable.','يقرر الطبيب الخروج، ويتم مبدئياً قبل الزوال في يوم عمل.'],['Réglez la partie administrative au service d’accueil et d’admission, selon votre couverture médicale.','أتموا الإجراءات الإدارية بمصلحة الاستقبال والقبول حسب تغطيتكم الصحية.'],['Demandez le compte rendu, l’ordonnance, les certificats utiles, les conseils pour la maison et le prochain rendez-vous.','اطلبوا تقرير الاستشفاء والوصفة والشواهد اللازمة ونصائح المتابعة بالبيت والموعد القادم.'],['Faites-vous expliquer les médicaments (dose, heure, durée) et notez les signes qui doivent vous faire revenir.','اطلبوا شرح الأدوية (الجرعة والوقت والمدة) وسجلوا العلامات التي تستوجب العودة.'],['L’enfant est remis au père, à la mère ou au représentant légal. Une autre personne doit avoir leur autorisation et ses justificatifs.','يُسلم الطفل إلى الأب أو الأم أو الممثل القانوني. أي شخص آخر يجب أن يتوفر على ترخيص منهم وعلى الوثائق اللازمة.'],['Récupérez vos affaires et le billet de sortie.','استرجعوا أغراضكم وورقة الخروج.']],
- p:[['Pièce d’identité de la personne qui vient chercher l’enfant','بطاقة هوية الشخص الذي سيأخذ الطفل'],['Autorisation écrite si ce n’est pas un parent','ترخيص كتابي إذا لم يكن أحد الوالدين']],m:['autorisation-sortie'],l:[],c:[['Si la signature de l’autorisation doit être légalisée','هل يجب المصادقة على توقيع الترخيص']]},
+ p:[['Pièce d’identité de la personne qui vient chercher l’enfant','بطاقة هوية الشخص الذي سيأخذ الطفل'],['Autorisation écrite si ce n’est pas un parent','ترخيص كتابي إذا لم يكن أحد الوالدين']],m:['autorisation-sortie','retour-maison','tableau-medicaments'],l:[],c:[['Si la signature de l’autorisation doit être légalisée','هل يجب المصادقة على توقيع الترخيص']]},
 {id:'contre-avis',cat:'urg',n:['Je veux faire sortir mon enfant contre l’avis du médecin','أريد إخراج طفلي ضد رأي الطبيب'],
  e:[['Parlez d’abord au médecin : dites ce qui pose problème et demandez ce que risque votre enfant.','تحدثوا أولاً مع الطبيب: اشرحوا المشكل واسألوا عن المخاطر على طفلكم.'],['Si vous maintenez votre décision, un procès-verbal est signé devant témoins.','إذا تمسكتم بقراركم، يُوقع محضر بحضور شهود.'],['La mention « sortie contre avis médical » est portée sur le bulletin de sortie.','تُكتب عبارة «خروج ضد الرأي الطبي» على ورقة الخروج.'],['Demandez l’ordonnance et les signes de danger. Si l’état de l’enfant s’aggrave, revenez tout de suite.','اطلبوا الوصفة وعلامات الخطر. إذا ساءت حالة الطفل، عودوا فوراً.']],p:[],m:[],l:[],c:[]},
 {id:'transfert',cat:'urg',n:['Mon enfant est transféré vers un autre hôpital','سيُنقل طفلي إلى مستشفى آخر'],
@@ -45,22 +48,23 @@ export const demarches = [
  e:[['Remplissez et signez une demande écrite. Seuls le représentant légal ou le médecin traitant peuvent la faire pour un enfant.','املؤوا ووقعوا طلباً كتابياً. لا يمكن تقديمه عن طفل إلا من طرف الممثل القانوني أو الطبيب المعالج.'],['Déposez-la à l’hôpital avec les justificatifs et gardez une copie.','ضعوه بالمستشفى مع الوثائق المثبتة واحتفظوا بنسخة.'],['L’hôpital peut remettre un résumé ou une copie du dossier.','يمكن للمستشفى تسليم ملخص أو نسخة من الملف.']],
  p:[['Demande écrite signée','طلب كتابي موقع'],['Copie de la pièce d’identité','نسخة من بطاقة الهوية'],['Document prouvant le lien avec l’enfant','وثيقة تثبت العلاقة بالطفل']],m:['demande-dossier'],l:[],c:[['Lieu de dépôt, délai et frais éventuels','مكان الإيداع والأجل والمصاريف المحتملة']]},
 {id:'couverture',cat:'med',n:['Faire prendre en charge les frais','التكفل بمصاريف العلاج'],
- e:[['AMO Tadamon : les soins dans les établissements publics sont gratuits. Présentez votre carte d’identité et votre numéro d’assuré.','أمو تضامن: العلاج في المؤسسات العمومية مجاني. قدموا بطاقة الهوية ورقم التأمين.'],['CNSS : pour une hospitalisation, c’est l’hôpital qui envoie la demande de prise en charge. Donnez votre pièce d’identité et votre numéro.','الصندوق الوطني للضمان الاجتماعي: عند الاستشفاء، المستشفى هو الذي يرسل طلب التكفل. قدموا بطاقة الهوية ورقم التسجيل.'],['CNOPS : aucune demande préalable n’est exigée dans le secteur public, sauf exceptions comme la greffe de moelle osseuse.','كنوبس: لا يُشترط أي طلب مسبق في القطاع العمومي، باستثناء حالات مثل زرع النخاع العظمي.'],['Sans couverture : demandez le tarif avant un soin non urgent, et comment vous inscrire à l’AMO.','دون تغطية: اسألوا عن التعريفة قبل أي علاج غير مستعجل، وعن كيفية التسجيل في التأمين الإجباري.'],['Pour un remboursement, gardez les ordonnances, les reçus et la feuille de soins signée.','لاسترجاع المصاريف، احتفظوا بالوصفات والوصولات وورقة العلاج الموقعة.']],
- p:[['Pièce d’identité','بطاقة الهوية'],['Carte, attestation ou numéro d’assuré','بطاقة أو شهادة أو رقم التأمين'],['Preuve que l’enfant est déclaré à votre charge','ما يثبت أن الطفل مصرح به تحت كفالتكم']],m:[],l:['cnss-soins','cnss-pec','cnops','anam','rsu'],c:[]},
+ e:[['AMO Tadamon : les soins dans les établissements publics sont gratuits. Présentez votre carte d’identité et votre numéro d’assuré.','أمو تضامن: العلاج في المؤسسات العمومية مجاني. قدموا بطاقة الهوية ورقم التأمين.'],['CNSS : pour une hospitalisation, c’est l’hôpital qui envoie la demande de prise en charge. Donnez votre pièce d’identité et votre numéro.','الصندوق الوطني للضمان الاجتماعي: عند الاستشفاء، المستشفى هو الذي يرسل طلب التكفل. قدموا بطاقة الهوية ورقم التسجيل.'],['CNOPS : aucune demande préalable n’est exigée dans le secteur public, sauf exceptions comme la greffe de moelle osseuse.','كنوبس: لا يُشترط أي طلب مسبق في القطاع العمومي، باستثناء حالات مثل زرع النخاع العظمي.'],['À partir du 1er février 2027, la CNSS gère aussi l’assurance des assurés de la CNOPS. Les droits restent les mêmes.','ابتداءً من فاتح فبراير 2027، يتولى الضمان الاجتماعي أيضاً تدبير تأمين المؤمنين لدى كنوبس. تبقى الحقوق كما هي.'],['Sans couverture : demandez le tarif avant un soin non urgent, et comment vous inscrire à l’AMO.','دون تغطية: اسألوا عن التعريفة قبل أي علاج غير مستعجل، وعن كيفية التسجيل في التأمين الإجباري.'],['Pour un remboursement, gardez les ordonnances, les reçus et la feuille de soins signée.','لاسترجاع المصاريف، احتفظوا بالوصفات والوصولات وورقة العلاج الموقعة.']],
+ p:[['Pièce d’identité','بطاقة الهوية'],['Carte, attestation ou numéro d’assuré','بطاقة أو شهادة أو رقم التأمين'],['Preuve que l’enfant est déclaré à votre charge','ما يثبت أن الطفل مصرح به تحت كفالتكم']],m:['suivi-frais'],l:['cnss-soins','cnss-pec','cnops','anam','rsu'],c:[]},
 {id:'reclamation',cat:'exam',n:['Déposer une réclamation','تقديم شكاية'],
- e:[['Parlez-en au responsable du service si c’est possible.','تحدثوا مع مسؤول المصلحة إن أمكن.'],['Notez la date, le service et les faits.','سجلوا التاريخ والمصلحة والوقائع.'],['Déposez la réclamation sur Chikaya Santé et gardez le numéro de suivi.','قدموا الشكاية عبر «شكاية الصحة» واحتفظوا برقم التتبع.']],p:[],m:[],l:['chikaya'],c:[]},
+ e:[['Parlez-en au responsable du service si c’est possible.','تحدثوا مع مسؤول المصلحة إن أمكن.'],['Notez la date, le service et les faits.','سجلوا التاريخ والمصلحة والوقائع.'],['Déposez la réclamation sur Chikaya Santé et gardez le numéro de suivi.','قدموا الشكاية عبر «شكاية الصحة» واحتفظوا برقم التتبع.']],p:[],m:['preparer-reclamation'],l:['chikaya'],c:[]},
 ];
-export const modeles = {
- 'fiche-enfant':['Fiche de l’enfant pour les urgences','بطاقة معلومات الطفل للمستعجلات'],
- 'liste-hospitalisation':['Liste pour préparer l’hospitalisation','لائحة التحضير للاستشفاء'],
- 'autorisation-sortie':['Autorisation de venir chercher l’enfant','ترخيص لشخص آخر بأخذ الطفل'],
- 'demande-dossier':['Demande de dossier médical ou de certificat','طلب الملف الطبي أو شهادة'],
-};
+export const toutes=[...base,...plus];
+export const demarches=toutes.filter(d=>!d.prive);
+// Titres des modèles : source/modeles.json, écrit par source/modeles.py
+import fs from 'node:fs';
+export const modeles=JSON.parse(fs.readFileSync(new URL('./modeles.json',import.meta.url),'utf8'));
 export const liens = {
  'cnss-soins':['CNSS : formulaires, dont la feuille de soins','الضمان الاجتماعي: المطبوعات وورقة العلاج','https://www.cnss.ma/fr/content/t%C3%A9l%C3%A9chargement'],
  'cnss-pec':['CNSS : comment obtenir une prise en charge','الضمان الاجتماعي: كيفية الحصول على التكفل','https://www.cnss.ma/fr/content/modalit%C3%A9s-pour-b%C3%A9n%C3%A9ficier-dune-prise-en-charge'],
  cnops:['CNOPS : hospitalisation et chirurgie','كنوبس: الاستشفاء والجراحة','https://www.cnops.org.ma/fr/hospitalisation-et-chirurgie'],
- anam:['ANAM : formulaires CNSS et CNOPS','الوكالة الوطنية للتأمين الصحي: مطبوعات الصندوقين','https://anam.ma/anam/espace-de-telechargements/'],
+ anam:['Agence nationale de l’assurance maladie','الوكالة الوطنية للتأمين الصحي','https://anam.ma/'],
+ 'cnss-ald':['CNSS : déclarer une maladie de longue durée','الضمان الاجتماعي: التصريح بمرض طويل الأمد','https://www.cnss.ma/fr/assure/salarie/amo/affections-ald-alc'],
+ 'cnops-ald':['CNOPS : dossier des maladies de longue durée','كنوبس: ملف الأمراض الطويلة الأمد','https://www.cnops.org.ma/fr/node/282'],
  rsu:['Registre social unifié, pour l’AMO Tadamon','السجل الاجتماعي الموحد، من أجل أمو تضامن','https://www.rsu.ma'],
  chikaya:['Chikaya Santé','شكاية الصحة','https://www.chikayasante.ma'],
  reglement:['Règlement intérieur des hôpitaux, arrêté n° 456-11 (copie PDF)','النظام الداخلي للمستشفيات، القرار رقم 456-11 (نسخة PDF)','https://pharmacie.ma/uploads/pdfs/reglement_int_des_hop.pdf'],
