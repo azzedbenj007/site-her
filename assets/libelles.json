@@ -144,6 +144,8 @@
   "itineraire-waze": "Itinéraire Waze",
   "itineraire-osm": "Itinéraire OpenStreetMap",
   "partage-whatsapp": "Partage par WhatsApp",
-  "lien-officiel": "Lien vers un site officiel"
+  "lien-officiel": "Lien vers un site officiel",
+  "recherche": "Utilise la recherche",
+  "recherche-vide": "Recherche sans résultat"
  }
 }

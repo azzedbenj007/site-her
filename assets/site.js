@@ -4,7 +4,7 @@ m.onclick=()=>m.setAttribute('aria-expanded',n.classList.toggle('ouv'));
 for(const g of document.querySelectorAll('.filtres')){g.hidden=false;g.onclick=e=>{const b=e.target.closest('button');if(!b)return;
   for(const x of g.children)x.setAttribute('aria-pressed',x===b);
   for(const d of document.querySelectorAll('[data-cat]'))d.hidden=b.value!=='tout'&&d.dataset.cat!==b.value;}}
-const ouvre=()=>{const d=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}};
+const ouvre=()=>{const d=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(d&&d.tagName==='DETAILS'){d.hidden=false;d.open=true;d.scrollIntoView();}};
 addEventListener('hashchange',ouvre);ouvre();
 // Mesure d'audience anonyme : ni cookie, ni identifiant, ni adresse IP. Rien n'est envoyé si le navigateur demande de ne pas être suivi.
 // Pour ne pas compter votre propre appareil : ouvrir une fois la page avec ?stats=non (?stats=oui pour revenir).
@@ -19,7 +19,8 @@ let nouvelle=true;try{nouvelle=!sessionStorage.getItem('visite');sessionStorage.
 if(nouvelle){note('visite','visite');const w=innerWidth;note('appareil',w<700?'telephone':w<1100?'tablette':'ordinateur');
  let o='direct';try{const h=new URL(document.referrer).hostname;o=/google\./.test(h)?'google':/facebook|fb\./.test(h)?'facebook':/instagram/.test(h)?'instagram':/whatsapp|wa\.me/.test(h)?'whatsapp':/bing|duckduckgo|yahoo|ecosia/.test(h)?'autre-moteur':h===location.hostname?'direct':'autre-site'}catch{}note('origine',o);}
 const genre={urgences:'geste',demarches:'demarche',services:'service',faq:'question'}[page];
-const fiche=d=>{if(genre&&d)note(genre,d.id||d.dataset.q)};
+const fiche=d=>{if(genre&&d)note(genre,d.dataset.q||d.id)};
+document.addEventListener('mesure',e=>note('action',e.detail));
 const h=()=>{const d=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(d?.tagName==='DETAILS')fiche(d)};h();addEventListener('hashchange',h);
 document.addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&!s.parentElement.open)fiche(s.parentElement);
  const a=e.target.closest('a[href]');if(!a)return;const l=a.href;
