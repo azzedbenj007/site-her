@@ -1,7 +1,7 @@
 // Document de connaissances de l'assistant : assets/assistant.json. Lancé à la fin de build.mjs, à partir des mêmes textes que les pages.
 // n8n copie ce contenu dans un Google Doc privé. Les gestes et les signes d'alerte n'y sont pas : l'assistant donne seulement leur lien.
 import {writeFileSync,readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
-import {demarches,modeles,liens} from './demarches.mjs';import {gestes} from './gestes.mjs';import {lieux} from './plan.mjs';
+import {cle} from './cle.mjs';import {demarches,modeles,liens} from './demarches.mjs';import {gestes} from './gestes.mjs';import {lieux} from './plan.mjs';
 const R=new URL('../',import.meta.url),U='https://azzedbenj007.github.io/site-her/';
 const D=JSON.parse(readFileSync(new URL('donnees.json',import.meta.url),'utf8')),{infos,services,questions}=D;
 const AC=['À confirmer par l’hôpital','في انتظار تأكيد المستشفى'],ATT='Affiché sur le site, pas encore validé par l’hôpital';
@@ -35,7 +35,7 @@ for(const s of services)fiche(P.serv,'service-'+s.id,s.n,'services.html#'+s.id,[
 for(const d of demarches)fiche(P.dem,'demarche-'+d.id,d.n,'demarches.html#'+d.id,[[['Étapes','الخطوات'],d.e,!d.puces],...d.s,[['À apporter','ما يجب إحضاره'],d.p],
  [['Modèles à imprimer','نماذج للطباعة'],d.m.map(k=>modeles[k].map(x=>`${x} : ${U}documents/${k}.pdf`))],[['Liens officiels','روابط رسمية'],d.l.map(k=>[0,1].map(i=>`${liens[k][i]} : ${liens[k][2]}`))],
  [['À confirmer par l’hôpital','في انتظار تأكيد المستشفى'],d.c]],d.val?`Validé le ${d.val.date} (${d.val.service})`:ATT);
-questions.forEach((q,i)=>fiche(P.q,'question-'+(i+1),q.q,'faq.html',[[null,[q.r]]]));
+questions.forEach((q,i)=>fiche(P.q,'question-'+(i+1),q.q,'faq.html#'+cle(q.q[0]),[[null,[q.r]]]));
 fiche(P.dr,'droits',['Droits et devoirs','الحقوق والواجبات'],'droits.html',[bloc('droits','Vous pouvez demander'),bloc('droits','Nous vous demandons')]);
 fiche(P.dr,'reclamation',['Déposer une réclamation','تقديم شكاية'],'contact.html#reclamation',[[null,[...bloc('contact','Déposer une réclamation')[1].filter((_,i)=>i!==1),liens.chikaya.slice(0,2).map(x=>`${x} : ${liens.chikaya[2]}`)]]]);
 fiche(P.doc,'modeles',['Modèles à imprimer','نماذج للطباعة'],'demarches.html#documents',[[['Modèles d’aide, pas des formulaires officiels','نماذج للمساعدة وليست مطبوعات رسمية'],[...Object.entries(modeles).map(([k,v])=>v.map(x=>`${x} : ${U}documents/${k}.pdf`)),['Plan de l’hôpital','تصميم المستشفى'].map(x=>`${x} : ${U}documents/plan-patient.pdf`)]]]);

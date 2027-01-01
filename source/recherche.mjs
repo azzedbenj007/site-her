@@ -3,7 +3,7 @@
 import {writeFileSync,readFileSync} from 'node:fs';
 import {demarches,modeles} from './demarches.mjs';import {gestes} from './gestes.mjs';import {signes} from './textes.mjs';import {lieux} from './plan.mjs';
 const R=new URL('../',import.meta.url),D=JSON.parse(readFileSync(new URL('donnees.json',import.meta.url),'utf8'));
-export const cle=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50).replace(/-$/,'');
+import {cle} from './cle.mjs';
 const T={d:['Démarche','إجراء'],s:['Service','مصلحة'],q:['Question','سؤال'],u:['Urgence','حالة مستعجلة'],v:['Venir','الوصول'],p:['Document à imprimer','وثيقة للطباعة'],c:['Contact et droits','اتصال وحقوق']};
 // Mots que les familles emploient, en français, en arabe et en darija (lettres arabes ou latines) → fiches concernées.
 // Pour ajouter un mot : l'écrire dans la bonne ligne, puis lancer node source/recherche-essais.mjs
