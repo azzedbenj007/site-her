@@ -1,0 +1,52 @@
+{
+  "titre": "Morsure ou griffure d’animal",
+  "titre_ar": "عضة أو خدش حيوان",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 200,
+  "bouton": false,
+  "repere": "G20",
+  "a_savoir": {
+    "fr": "La rage est mortelle, mais on peut l’éviter en agissant le jour même.",
+    "ar": "داء السعار قاتل، لكن يمكن تفاديه بالتدخل في نفس اليوم."
+  },
+  "etapes": [
+    {
+      "fr": "Lavez la plaie à l’eau et au savon pendant 15 minutes, même si elle est petite.",
+      "ar": "اغسلوا الجرح بالماء والصابون لمدة 15 دقيقة، حتى لو كان صغيراً."
+    },
+    {
+      "fr": "S’il saigne beaucoup, appuyez avec un linge propre.",
+      "ar": "إذا كان ينزف كثيراً، اضغطوا بقماش نظيف."
+    },
+    {
+      "fr": "Couvrez avec un linge propre.",
+      "ar": "غطوا الجرح بقماش نظيف."
+    },
+    {
+      "fr": "Consultez le jour même pour savoir si un vaccin est nécessaire.",
+      "ar": "استشيروا الطبيب في نفس اليوم لمعرفة هل يلزم التلقيح."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "N’attendez pas de voir si l’animal est malade.",
+      "ar": "لا تنتظروا لمعرفة هل الحيوان مريض."
+    },
+    {
+      "fr": "Ne mettez ni épices, ni café, ni remède traditionnel.",
+      "ar": "لا تضعوا توابل ولا قهوة ولا وصفات تقليدية."
+    }
+  ],
+  "ensuite": {
+    "fr": "Allez aux urgences si la plaie est profonde, au visage, au cou ou à la main. Notez à qui est l’animal et s’il est vacciné.",
+    "ar": "توجهوا إلى المستعجلات إذا كان الجرح عميقاً أو في الوجه أو العنق أو اليد. سجلوا مالك الحيوان وهل هو ملقح."
+  },
+  "source": "OMS (rage)",
+  "specialite": "Urgences, infectiologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

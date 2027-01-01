@@ -1,0 +1,60 @@
+{
+  "titre": "Accident à l’école, au sport ou sur la route : les papiers",
+  "titre_ar": "حادثة في المدرسة أو الرياضة أو الطريق: الوثائق",
+  "publie": true,
+  "groupe": "urgence",
+  "ordre": 40,
+  "icone": "urg",
+  "repere": "D15",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Faites d’abord soigner l’enfant. Les papiers viennent après.",
+      "ar": "عالجوا الطفل أولاً. الوثائق تأتي بعد ذلك."
+    },
+    {
+      "fr": "Notez la date, l’heure, le lieu et les témoins.",
+      "ar": "سجلوا التاريخ والساعة والمكان والشهود."
+    },
+    {
+      "fr": "Demandez au médecin un certificat qui décrit les blessures.",
+      "ar": "اطلبوا من الطبيب شهادة تصف الإصابات."
+    },
+    {
+      "fr": "Prévenez vite l’école, le club ou l’assurance, et demandez-leur le délai à respecter.",
+      "ar": "أخبروا بسرعة المدرسة أو النادي أو شركة التأمين واسألوهم عن الأجل الواجب احترامه."
+    },
+    {
+      "fr": "Gardez l’original du certificat, les ordonnances et les reçus. Donnez des copies.",
+      "ar": "احتفظوا بأصل الشهادة والوصفات والوصولات، وقدموا نسخاً منها."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité du parent",
+      "ar": "بطاقة هوية أحد الوالدين"
+    },
+    {
+      "fr": "Nom et contrat de l’assurance, si vous les avez",
+      "ar": "اسم التأمين ورقم العقد إن وُجدا"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "suivi-frais"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Service qui délivre le certificat et délai",
+      "ar": "المصلحة التي تسلم الشهادة والأجل"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Urgences chirurgicales, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

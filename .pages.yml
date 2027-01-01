@@ -1,0 +1,430 @@
+# Formulaires de Pages CMS (app.pagescms.org). Les textes sont dans contenu/. Le contrôle avant publication est dans source/textes.mjs.
+settings:
+  content:
+    merge: true
+  config: false
+components:
+  phrase:
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+      required: true
+    - name: ar
+      label: Arabe
+      type: text
+      required: true
+  validation:
+    type: object
+    label: Validation
+    description: 'Si vous changez un texte déjà validé, remettez « À valider ». N’écrivez aucun nom de personne : ce dépôt est public.'
+    fields:
+    - name: statut
+      label: État
+      type: select
+      default: a-valider
+      options:
+        values:
+        - value: a-valider
+          label: À valider
+        - value: a-corriger
+          label: À corriger
+        - value: valide
+          label: Validé
+    - name: service
+      label: Spécialité ou service qui a validé
+      type: string
+    - name: date
+      label: Date de validation
+      type: date
+content:
+- name: signes
+  label: Signes d’alerte
+  type: collection
+  path: contenu/signes
+  format: json
+  subfolders: false
+  icon: Alert02
+  operations:
+    create: false
+    rename: false
+    delete: false
+  view:
+    fields:
+    - titre
+    - ordre
+    primary: titre
+    sort:
+    - ordre
+    - titre
+    search:
+    - titre
+    default:
+      sort: ordre
+      order: asc
+  fields:
+  - name: titre
+    label: Titre (français)
+    type: string
+    required: true
+  - name: titre_ar
+    label: Titre (arabe)
+    type: string
+    required: true
+  - name: ordre
+    label: Ordre sur la page
+    type: number
+    required: true
+  - name: signes
+    label: Signes
+    type: object
+    list:
+      min: 1
+      collapsible:
+        collapsed: true
+        summary: '{repere} {fr}'
+    fields:
+    - name: fr
+      label: Français
+      type: text
+      required: true
+    - name: ar
+      label: Arabe
+      type: text
+      required: true
+    - name: conduite
+      label: Conduite proposée
+      type: select
+      required: true
+      default: '141'
+      options:
+        values:
+        - value: '141'
+          label: Appeler le 141
+        - value: urg
+          label: Venir aux urgences
+    - name: source
+      label: Source
+      type: string
+    - name: specialite
+      label: Spécialité à consulter
+      type: string
+    - name: statut
+      label: État
+      type: select
+      default: a-valider
+      options:
+        values:
+        - value: a-valider
+          label: À valider
+        - value: a-corriger
+          label: À corriger
+        - value: valide
+          label: Validé
+    - name: date
+      label: Date de validation
+      type: date
+    - &id001
+      name: repere
+      label: Repère du Sheet de validation
+      type: string
+      readonly: true
+      description: Numéro imprimé sur le document de validation. Vide pour une nouvelle fiche.
+- name: gestes
+  label: Premiers gestes
+  type: collection
+  path: contenu/gestes
+  format: json
+  subfolders: false
+  icon: FirstAidKit
+  operations:
+    create: true
+    rename: false
+    delete: false
+  view:
+    fields:
+    - titre
+    - groupe
+    - publie
+    - validation.statut
+    - repere
+    primary: titre
+    sort:
+    - ordre
+    - titre
+    - groupe
+    - repere
+    search:
+    - titre
+    - titre_ar
+    default:
+      sort: ordre
+      order: asc
+  fields:
+  - name: titre
+    label: Titre (français)
+    type: string
+    required: true
+  - name: titre_ar
+    label: Titre (arabe)
+    type: string
+    required: true
+  - &id002
+    name: publie
+    label: Afficher sur le site
+    type: boolean
+    default: true
+  - name: groupe
+    label: Groupe
+    type: select
+    required: true
+    options:
+      values:
+      - value: danger
+        label: Danger immédiat
+      - value: accident
+        label: Accidents
+      - value: maladie
+        label: Maladie
+  - name: ordre
+    label: Ordre dans le groupe
+    type: number
+    default: 500
+  - name: bouton
+    label: Bouton en haut de la page Urgences
+    type: boolean
+    default: false
+  - name: a_savoir
+    label: À savoir
+    component: phrase
+    required: true
+  - name: etapes
+    label: Étapes
+    component: phrase
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {fr}'
+      min: 2
+    required: true
+  - name: ne_pas_faire
+    label: À ne pas faire
+    component: phrase
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {fr}'
+      min: 1
+    required: true
+  - name: ensuite
+    label: Ensuite
+    component: phrase
+    required: true
+    description: Quand consulter ou appeler.
+  - name: source
+    label: Source
+    type: string
+  - name: specialite
+    label: Spécialité à consulter
+    type: string
+  - name: validation
+    component: validation
+  - *id001
+  filename: &id003
+    template: '{titre}.json'
+    field: create
+- name: demarches
+  label: Démarches
+  type: collection
+  path: contenu/demarches
+  format: json
+  subfolders: false
+  icon: FileEdit
+  operations:
+    create: true
+    rename: false
+    delete: false
+  view:
+    fields:
+    - titre
+    - groupe
+    - publie
+    - validation.statut
+    - repere
+    primary: titre
+    sort:
+    - ordre
+    - titre
+    - groupe
+    - repere
+    search:
+    - titre
+    - titre_ar
+    default:
+      sort: repere
+      order: asc
+  fields:
+  - name: titre
+    label: Titre (français)
+    type: string
+    required: true
+  - name: titre_ar
+    label: Titre (arabe)
+    type: string
+    required: true
+  - *id002
+  - name: groupe
+    label: Groupe
+    type: select
+    required: true
+    options:
+      values:
+      - value: urgence
+        label: Urgence
+      - value: examens
+        label: Consultation et examens
+      - value: hospitalisation
+        label: Hospitalisation
+      - value: sortie
+        label: Sortie et retour à la maison
+      - value: assurance
+        label: Assurance et frais
+      - value: papiers
+        label: Papiers et réclamations
+  - name: ordre
+    label: Ordre dans le groupe
+    type: number
+    default: 500
+  - name: icone
+    label: Icône
+    type: select
+    required: true
+    default: med
+    options:
+      values:
+      - value: urg
+        label: Croix (urgence)
+      - value: med
+        label: Rond (soins)
+      - value: chir
+        label: Losange (chirurgie)
+      - value: exam
+        label: Triangle (examens, papiers)
+  - name: numeroter
+    label: Numéroter les étapes
+    type: boolean
+    default: true
+  - name: etapes
+    label: Étapes
+    component: phrase
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {fr}'
+      min: 1
+    required: true
+  - name: apporter
+    label: À apporter
+    component: phrase
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {fr}'
+  - name: rubriques
+    label: Rubriques en plus
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{titre}'
+    fields:
+    - name: titre
+      label: Titre (français)
+      type: string
+      required: true
+    - name: titre_ar
+      label: Titre (arabe)
+      type: string
+      required: true
+    - name: points
+      label: Points
+      component: phrase
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{index}. {fr}'
+        min: 1
+      required: true
+  - name: modeles
+    label: Modèles à imprimer
+    type: select
+    options:
+      values:
+      - value: fiche-enfant
+        label: Fiche de l’enfant pour les urgences
+      - value: questions-consultation
+        label: Préparer la consultation
+      - value: suivi-symptomes
+        label: Carnet de surveillance à la maison
+      - value: tableau-medicaments
+        label: Tableau des médicaments
+      - value: fiche-maladie
+        label: Fiche d’urgence d’un enfant malade chronique
+      - value: liste-hospitalisation
+        label: Liste pour préparer l’hospitalisation
+      - value: autorisation-accompagner
+        label: Autorisation d’accompagner l’enfant
+      - value: autorisation-sortie
+        label: Autorisation de venir chercher l’enfant
+      - value: retour-maison
+        label: Fiche de retour à la maison
+      - value: demande-dossier
+        label: Demande de dossier médical ou de certificat
+      - value: suivi-frais
+        label: Suivi des papiers et des frais
+      - value: preparer-reclamation
+        label: Préparer une réclamation ou une suggestion
+      multiple: true
+  - name: liens
+    label: Liens officiels
+    type: select
+    options:
+      values:
+      - value: cnss-soins
+        label: 'CNSS : formulaires, dont la feuille de soins'
+      - value: cnss-pec
+        label: 'CNSS : comment obtenir une prise en charge'
+      - value: cnops
+        label: 'CNOPS : hospitalisation et chirurgie'
+      - value: anam
+        label: Agence nationale de l’assurance maladie
+      - value: cnss-ald
+        label: 'CNSS : déclarer une maladie de longue durée'
+      - value: cnops-ald
+        label: 'CNOPS : dossier des maladies de longue durée'
+      - value: rsu
+        label: Registre social unifié, pour l’AMO Tadamon
+      - value: chikaya
+        label: Chikaya Santé
+      - value: reglement
+        label: Règlement intérieur des hôpitaux, arrêté n° 456-11 (copie PDF)
+      multiple: true
+  - name: a_confirmer
+    label: Informations à confirmer
+    component: phrase
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {fr}'
+    description: Affichées avec la mention « À confirmer ». Retirez la ligne quand l’information est connue.
+  - name: source
+    label: Source
+    type: string
+  - name: relecteurs
+    label: À relire par
+    type: string
+  - name: validation
+    component: validation
+  - *id001
+  filename: *id003

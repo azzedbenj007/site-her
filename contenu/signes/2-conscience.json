@@ -1,0 +1,87 @@
+{
+  "titre": "Conscience et cerveau",
+  "titre_ar": "الوعي والدماغ",
+  "ordre": 2,
+  "signes": [
+    {
+      "repere": "S09",
+      "fr": "Il fait ou vient de faire des convulsions",
+      "ar": "يعاني أو عانى للتو من تشنجات",
+      "conduite": "141",
+      "source": "OMS, NHS",
+      "specialite": "Urgences, neurologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S10",
+      "fr": "Il est inconscient, très endormi ou difficile à réveiller",
+      "ar": "فاقد الوعي أو شديد النعاس أو يصعب إيقاظه",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Urgences, réanimation",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S11",
+      "fr": "Il a reçu un coup à la tête, puis vomit, somnole ou a perdu connaissance",
+      "ar": "تلقى ضربة على الرأس ثم تقيأ أو نعس أو فقد الوعي",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences chirurgicales",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S12",
+      "fr": "Il est tout mou, confus ou ne réagit pas comme d’habitude",
+      "ar": "جسمه رخو أو هو مشوش أو لا يتفاعل كعادته",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences, neurologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S13",
+      "fr": "Il pleure sans arrêt ou avec un cri inhabituel, et rien ne le calme",
+      "ar": "يبكي دون توقف أو بصراخ غير معتاد ولا شيء يهدئه",
+      "conduite": "urg",
+      "source": "NHS",
+      "specialite": "Urgences",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S14",
+      "fr": "Il a la nuque raide, un mal de tête très fort ou ne supporte pas la lumière",
+      "ar": "رقبته متصلبة أو لديه صداع شديد أو لا يتحمل الضوء",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences, neurologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S15",
+      "fr": "Chez un bébé, la partie molle du dessus de la tête (fontanelle) est bombée",
+      "ar": "لدى الرضيع، المنطقة اللينة أعلى الرأس (اليافوخ) منتفخة",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Urgences, neurologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S16",
+      "fr": "Tout à coup, un côté du visage ou du corps devient faible, ou il parle ou marche mal",
+      "ar": "فجأة يضعف جانب من وجهه أو جسمه، أو يتكلم أو يمشي بصعوبة",
+      "conduite": "141",
+      "source": "ERC 2025, NHS",
+      "specialite": "Urgences, neurologie",
+      "statut": "a-valider",
+      "date": ""
+    }
+  ]
+}

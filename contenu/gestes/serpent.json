@@ -1,0 +1,56 @@
+{
+  "titre": "Morsure de serpent",
+  "titre_ar": "عضة أفعى",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 190,
+  "bouton": false,
+  "repere": "G19",
+  "a_savoir": {
+    "fr": "Éloignez-vous du serpent. Toute morsure est une urgence.",
+    "ar": "ابتعدوا عن الأفعى. كل عضة حالة مستعجلة."
+  },
+  "etapes": [
+    {
+      "fr": "Appelez le 141.",
+      "ar": "اتصلوا بالرقم 141."
+    },
+    {
+      "fr": "Allongez-le, calmez-le et gardez le membre immobile.",
+      "ar": "مددوه وهدئوه وأبقوا الطرف ثابتاً."
+    },
+    {
+      "fr": "Enlevez les bagues, les bracelets et les chaussures avant que le membre gonfle.",
+      "ar": "انزعوا الخواتم والأساور والأحذية قبل أن يتورم الطرف."
+    },
+    {
+      "fr": "Notez l’heure et l’aspect du serpent, sans vous approcher.",
+      "ar": "سجلوا الساعة وشكل الأفعى دون الاقتراب منها."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne posez pas de garrot. N’incisez pas et n’aspirez pas la plaie.",
+      "ar": "لا تربطوا الطرف. لا تشرطوا الجرح ولا تمصوا السم."
+    },
+    {
+      "fr": "Ne mettez pas de glace.",
+      "ar": "لا تضعوا الثلج."
+    },
+    {
+      "fr": "N’essayez pas d’attraper ou de tuer le serpent.",
+      "ar": "لا تحاولوا إمساك الأفعى أو قتلها."
+    }
+  ],
+  "ensuite": {
+    "fr": "Il doit être surveillé à l’hôpital, même sans douleur ni gonflement.",
+    "ar": "يجب مراقبته بالمستشفى، حتى دون ألم أو تورم."
+  },
+  "source": "CAPM",
+  "specialite": "Urgences, toxicologie, réanimation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

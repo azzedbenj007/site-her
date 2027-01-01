@@ -1,0 +1,67 @@
+{
+  "titre": "Bébé de moins de 2 mois",
+  "titre_ar": "رضيع أقل من شهرين",
+  "ordre": 5,
+  "signes": [
+    {
+      "repere": "S29",
+      "fr": "Il tète mal ou ne se réveille pas pour téter",
+      "ar": "يرضع بصعوبة أو لا يستيقظ للرضاعة",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S30",
+      "fr": "Sa température est de 35,5 °C ou moins",
+      "ar": "حرارته 35,5 درجة أو أقل",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S31",
+      "fr": "Il ne bouge presque plus, ou seulement quand on le stimule",
+      "ar": "يكاد لا يتحرك، أو لا يتحرك إلا عند تنبيهه",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S32",
+      "fr": "Il devient jaune le premier jour, ou jaune jusqu’aux mains et aux pieds",
+      "ar": "يصفرّ لونه في اليوم الأول، أو يمتد الاصفرار إلى اليدين والقدمين",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S33",
+      "fr": "Son nombril coule, ou la peau autour devient rouge",
+      "ar": "يخرج قيح من سرته أو يحمرّ الجلد حولها",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S34",
+      "fr": "Ses paupières sont gonflées avec beaucoup de pus",
+      "ar": "جفونه متورمة مع قيح كثير",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Néonatologie, ophtalmologie",
+      "statut": "a-valider",
+      "date": ""
+    }
+  ]
+}

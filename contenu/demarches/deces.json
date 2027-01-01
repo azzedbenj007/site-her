@@ -1,0 +1,53 @@
+{
+  "titre": "En cas de décès d’un enfant",
+  "titre_ar": "في حالة وفاة طفل",
+  "publie": false,
+  "groupe": "hospitalisation",
+  "ordre": 900,
+  "icone": "med",
+  "repere": "D31",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Un médecin reçoit la famille dans un lieu calme et répond à ses questions.",
+      "ar": "يستقبل طبيب الأسرة في مكان هادئ ويجيب عن أسئلتها."
+    },
+    {
+      "fr": "La famille peut rester auprès de l’enfant et prévenir ses proches.",
+      "ar": "يمكن للأسرة البقاء بجانب الطفل وإخبار الأقارب."
+    },
+    {
+      "fr": "Une personne de l’hôpital aide pour les papiers et le transport.",
+      "ar": "يساعد أحد موظفي المستشفى في الوثائق والنقل."
+    },
+    {
+      "fr": "Le décès est déclaré au bureau d’état civil avec le document remis par l’hôpital.",
+      "ar": "يُصرح بالوفاة لدى مكتب الحالة المدنية بالوثيقة التي يسلمها المستشفى."
+    },
+    {
+      "fr": "La famille peut demander plus tard un entretien avec le médecin.",
+      "ar": "يمكن للأسرة طلب لقاء مع الطبيب لاحقاً."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Personne à contacter, lieu, délais et papiers exacts",
+      "ar": "الشخص الواجب الاتصال به والمكان والآجال والوثائق"
+    },
+    {
+      "fr": "Faut-il publier cette page, ou remettre une fiche en main propre ?",
+      "ar": "هل تُنشر هذه الصفحة أم تُسلم ورقة باليد؟"
+    }
+  ],
+  "source": "À préciser",
+  "relecteurs": "Direction, réanimation, assistance sociale",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

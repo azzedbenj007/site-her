@@ -1,0 +1,67 @@
+{
+  "titre": "Mon enfant a besoin de soins en urgence",
+  "titre_ar": "طفلي يحتاج إلى علاج مستعجل",
+  "publie": true,
+  "groupe": "urgence",
+  "ordre": 10,
+  "icone": "urg",
+  "repere": "D01",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "En danger immédiat, appelez le 141. Sinon, venez directement aux urgences, sans rendez-vous.",
+      "ar": "في حالة خطر فوري اتصلوا بالرقم 141. وإلا توجهوا مباشرة إلى المستعجلات دون موعد."
+    },
+    {
+      "fr": "Dès l’accueil, dites ce qui vous inquiète le plus, l’âge de l’enfant, ses allergies et ses médicaments.",
+      "ar": "عند الوصول، قولوا ما يقلقكم أكثر، وعمر الطفل، وحساسيته، وأدويته."
+    },
+    {
+      "fr": "L’enfant est examiné selon la gravité. Les soins urgents sont donnés sans paiement d’avance.",
+      "ar": "يُفحص الطفل حسب خطورة حالته. تُقدم العلاجات المستعجلة دون أداء مسبق."
+    },
+    {
+      "fr": "Un proche peut s’occuper des papiers pendant les soins. Ils peuvent aussi être faits après.",
+      "ar": "يمكن لأحد الأقارب القيام بالإجراءات أثناء العلاج، ويمكن إتمامها لاحقاً."
+    },
+    {
+      "fr": "Le médecin décide ensuite : retour à la maison, hospitalisation ou transfert vers un autre hôpital.",
+      "ar": "يقرر الطبيب بعد ذلك: العودة إلى البيت أو الاستشفاء أو النقل إلى مستشفى آخر."
+    },
+    {
+      "fr": "Avant de partir, faites-vous expliquer l’ordonnance et les signes qui doivent vous faire revenir. Passez au service d’accueil et d’admission.",
+      "ar": "قبل المغادرة، اطلبوا شرح الوصفة والعلامات التي تستوجب العودة، ومروا بمصلحة الاستقبال والقبول."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité du parent",
+      "ar": "بطاقة هوية أحد الوالدين"
+    },
+    {
+      "fr": "Carnet de santé et médicaments en cours",
+      "ar": "الدفتر الصحي والأدوية الحالية"
+    },
+    {
+      "fr": "Carte ou numéro d’assurance maladie",
+      "ar": "بطاقة أو رقم التأمين الصحي"
+    },
+    {
+      "fr": "S’il manque un papier, venez quand même",
+      "ar": "إذا نقصت وثيقة، تعالوا رغم ذلك"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "fiche-enfant"
+  ],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Urgences, admissions",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

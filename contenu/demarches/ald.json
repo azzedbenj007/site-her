@@ -1,0 +1,60 @@
+{
+  "titre": "Faire reconnaître une maladie de longue durée (ALD)",
+  "titre_ar": "الاعتراف بمرض طويل الأمد",
+  "publie": true,
+  "groupe": "assurance",
+  "ordre": 20,
+  "icone": "med",
+  "repere": "D26",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez au médecin qui suit l’enfant si sa maladie est sur la liste de votre caisse.",
+      "ar": "اسألوا الطبيب المتابع للطفل هل يوجد مرضه في لائحة صندوقكم."
+    },
+    {
+      "fr": "CNSS : le médecin remplit, signe et cachette le formulaire 610-1-01. Joignez les examens demandés.",
+      "ar": "الضمان الاجتماعي: يملأ الطبيب المطبوع ⁦610-1-01⁩ ويوقعه ويختمه. أرفقوا الفحوص المطلوبة."
+    },
+    {
+      "fr": "Déposez le dossier dans l’agence CNSS de votre choix et gardez une copie et le reçu.",
+      "ar": "ضعوا الملف في وكالة الضمان الاجتماعي التي تختارونها واحتفظوا بنسخة وبالوصل."
+    },
+    {
+      "fr": "CNOPS : utilisez le dossier ALD-ALC de la caisse, avec une copie de la carte d’immatriculation.",
+      "ar": "كنوبس: استعملوا ملف الأمراض الطويلة الأمد الخاص بالصندوق مع نسخة من بطاقة التسجيل."
+    },
+    {
+      "fr": "Si la demande est acceptée, les soins liés à la maladie sont mieux remboursés. Le taux dépend de la maladie.",
+      "ar": "عند قبول الطلب، تتحسن نسبة استرجاع مصاريف العلاج المرتبط بالمرض. تختلف النسبة حسب المرض."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Formulaire de la caisse rempli par le médecin",
+      "ar": "مطبوع الصندوق معبأ من طرف الطبيب"
+    },
+    {
+      "fr": "Examens et comptes rendus",
+      "ar": "الفحوص والتقارير"
+    },
+    {
+      "fr": "Carte, attestation ou numéro d’assuré",
+      "ar": "بطاقة أو شهادة أو رقم التأمين"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [
+    "cnss-ald",
+    "cnops-ald"
+  ],
+  "a_confirmer": [],
+  "source": "CNSS, CNOPS",
+  "relecteurs": "Admissions, spécialistes",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

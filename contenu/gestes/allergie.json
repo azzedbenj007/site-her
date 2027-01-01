@@ -1,0 +1,52 @@
+{
+  "titre": "Allergie grave",
+  "titre_ar": "حساسية خطيرة",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 70,
+  "bouton": false,
+  "repere": "G07",
+  "a_savoir": {
+    "fr": "Après un aliment, une piqûre ou un médicament, son visage ou sa langue gonfle, il respire mal ou fait un malaise.",
+    "ar": "بعد طعام أو لسعة أو دواء، يتورم وجهه أو لسانه، أو يتنفس بصعوبة، أو يصاب بإغماء."
+  },
+  "etapes": [
+    {
+      "fr": "Si un médecin lui a prescrit un stylo d’adrénaline, utilisez-le tout de suite.",
+      "ar": "إذا وصف له الطبيب قلم الأدرينالين، استعملوه فوراً."
+    },
+    {
+      "fr": "Appelez le 141.",
+      "ar": "اتصلوا بالرقم 141."
+    },
+    {
+      "fr": "S’il respire mal, laissez-le assis. S’il est pâle ou faible, allongez-le.",
+      "ar": "إذا كان يتنفس بصعوبة، اتركوه جالساً. إذا كان شاحباً أو ضعيفاً، مددوه."
+    },
+    {
+      "fr": "S’il ne va pas mieux et qu’un deuxième stylo est prescrit, suivez l’ordonnance ou le 141.",
+      "ar": "إذا لم يتحسن وكان له قلم ثانٍ موصوف، اتبعوا الوصفة أو تعليمات 141."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le faites pas marcher.",
+      "ar": "لا تجعلوه يمشي."
+    },
+    {
+      "fr": "N’attendez pas de voir si cela passe.",
+      "ar": "لا تنتظروا زوال الأعراض."
+    }
+  ],
+  "ensuite": {
+    "fr": "Il doit aller à l’hôpital même s’il va mieux : la réaction peut revenir.",
+    "ar": "يجب نقله إلى المستشفى حتى لو تحسن: قد تعود الأعراض."
+  },
+  "source": "ERC 2025",
+  "specialite": "Urgences, allergologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

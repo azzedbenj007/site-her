@@ -1,0 +1,60 @@
+{
+  "titre": "Nous ne sommes pas marocains",
+  "titre_ar": "لسنا مغاربة",
+  "publie": true,
+  "groupe": "assurance",
+  "ordre": 40,
+  "icone": "med",
+  "repere": "D29",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Votre enfant est reçu dans les mêmes conditions que les autres.",
+      "ar": "يُستقبل طفلكم بالشروط نفسها كباقي الأطفال."
+    },
+    {
+      "fr": "Présentez un passeport, une carte de séjour ou un document de demandeur d’asile. En urgence, venez même sans papiers.",
+      "ar": "قدموا جواز سفر أو بطاقة إقامة أو وثيقة طالب لجوء. في الحالات المستعجلة تعالوا حتى دون وثائق."
+    },
+    {
+      "fr": "Les frais dépendent des accords entre le Maroc et votre pays. Demandez avant un soin non urgent.",
+      "ar": "تتوقف المصاريف على الاتفاقيات بين المغرب وبلدكم. اسألوا قبل أي علاج غير مستعجل."
+    },
+    {
+      "fr": "Si vous ne parlez ni arabe ni français, venez avec un adulte qui peut traduire, ou dites-le à l’accueil.",
+      "ar": "إذا كنتم لا تتحدثون العربية أو الفرنسية، احضروا مع شخص بالغ يترجم أو أخبروا الاستقبال."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Document d’identité ou de séjour",
+      "ar": "وثيقة الهوية أو الإقامة"
+    },
+    {
+      "fr": "Assurance voyage ou santé, si vous en avez une",
+      "ar": "تأمين السفر أو الصحة إن وُجد"
+    },
+    {
+      "fr": "Carnet de santé",
+      "ar": "الدفتر الصحي"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "fiche-enfant"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Aide à la traduction",
+      "ar": "المساعدة في الترجمة"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 57",
+  "relecteurs": "Admissions, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

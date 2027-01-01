@@ -1,0 +1,60 @@
+{
+  "titre": "Il ne réagit pas et ne respire pas normalement",
+  "titre_ar": "لا يستجيب ولا يتنفس بشكل طبيعي",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 10,
+  "bouton": true,
+  "repere": "G01",
+  "a_savoir": {
+    "fr": "Appelez-le et touchez-le. S’il ne réagit pas et ne respire pas normalement, commencez tout de suite.",
+    "ar": "نادوه والمسوه. إذا لم يستجب ولم يتنفس بشكل طبيعي، ابدؤوا فوراً."
+  },
+  "etapes": [
+    {
+      "fr": "Faites appeler le 141. Si vous êtes seul, appelez en haut-parleur et commencez tout de suite.",
+      "ar": "اطلبوا من شخص الاتصال بالرقم 141. إذا كنتم وحدكم، اتصلوا بمكبر الصوت وابدؤوا فوراً."
+    },
+    {
+      "fr": "Couchez-le sur le dos, sur une surface dure. Soulevez son menton et basculez un peu sa tête en arrière. Chez un bébé, gardez la tête droite.",
+      "ar": "ضعوه على ظهره فوق سطح صلب. ارفعوا ذقنه وأميلوا رأسه قليلاً إلى الخلف. لدى الرضيع، أبقوا الرأس مستقيماً."
+    },
+    {
+      "fr": "Soufflez 5 fois doucement, en regardant sa poitrine se soulever. Bébé : couvrez sa bouche et son nez avec votre bouche. Enfant : pincez son nez et soufflez dans sa bouche.",
+      "ar": "انفخوا 5 مرات بلطف وراقبوا ارتفاع صدره. الرضيع: غطوا فمه وأنفه بفمكم. الطفل: أغلقوا أنفه وانفخوا في فمه."
+    },
+    {
+      "fr": "Appuyez 30 fois au milieu de la poitrine, sur le bas du sternum, d’au moins un tiers de son épaisseur, environ 2 fois par seconde. Bébé : avec les deux pouces, mains autour de la poitrine. Enfant : avec une ou deux mains.",
+      "ar": "اضغطوا 30 مرة وسط الصدر، على أسفل عظم القص، بعمق ثلث الصدر على الأقل، بمعدل مرتين تقريباً في الثانية. الرضيع: بالإبهامين مع إحاطة الصدر باليدين. الطفل: بيد واحدة أو بيدين."
+    },
+    {
+      "fr": "Continuez : 2 souffles, puis 30 pressions, jusqu’à l’arrivée des secours ou jusqu’à ce qu’il respire.",
+      "ar": "واصلوا: نفختان ثم 30 ضغطة، حتى وصول الإسعاف أو عودة التنفس."
+    },
+    {
+      "fr": "Si vous ne pouvez pas souffler, appuyez sans vous arrêter.",
+      "ar": "إذا لم تتمكنوا من النفخ، واصلوا الضغط دون توقف."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le secouez pas.",
+      "ar": "لا تهزوه."
+    },
+    {
+      "fr": "Ne perdez pas de temps à chercher son pouls.",
+      "ar": "لا تضيعوا الوقت في البحث عن النبض."
+    }
+  ],
+  "ensuite": {
+    "fr": "Même s’il respire à nouveau, il doit être emmené à l’hôpital par les secours.",
+    "ar": "حتى لو عاد إلى التنفس، يجب أن ينقله الإسعاف إلى المستشفى."
+  },
+  "source": "ERC et RCUK 2025",
+  "specialite": "Urgences, réanimation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

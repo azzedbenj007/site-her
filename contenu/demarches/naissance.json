@@ -1,0 +1,58 @@
+{
+  "titre": "Mon nouveau-né est hospitalisé : déclarer la naissance",
+  "titre_ar": "رضيعي في المستشفى: التصريح بالولادة",
+  "publie": true,
+  "groupe": "papiers",
+  "ordre": 30,
+  "icone": "med",
+  "repere": "D28",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez l’avis de naissance à la maternité où le bébé est né.",
+      "ar": "اطلبوا إعلان الولادة من المستشفى الذي وُلد فيه الرضيع."
+    },
+    {
+      "fr": "Déclarez la naissance au bureau d’état civil du lieu de naissance, dans les 30 jours.",
+      "ar": "صرحوا بالولادة لدى مكتب الحالة المدنية لمكان الولادة داخل أجل 30 يوماً."
+    },
+    {
+      "fr": "N’attendez pas la sortie du bébé. Après 30 jours, il faut passer par le tribunal.",
+      "ar": "لا تنتظروا خروج الرضيع. بعد 30 يوماً يجب اللجوء إلى المحكمة."
+    },
+    {
+      "fr": "Donnez ensuite une copie de l’acte aux admissions et à votre caisse d’assurance.",
+      "ar": "سلموا بعد ذلك نسخة من رسم الولادة لمكتب القبول ولصندوق التأمين."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Avis de naissance",
+      "ar": "إعلان الولادة"
+    },
+    {
+      "fr": "Pièces d’identité des parents",
+      "ar": "بطاقتا هوية الوالدين"
+    },
+    {
+      "fr": "Livret de famille, si vous l’avez",
+      "ar": "الدفتر العائلي إن وُجد"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Aide possible pour une mère encore hospitalisée ailleurs",
+      "ar": "المساعدة الممكنة إذا كانت الأم لا تزال في مستشفى آخر"
+    }
+  ],
+  "source": "HCR Maroc et CCME (loi sur l’état civil)",
+  "relecteurs": "Néonatologie, admissions",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

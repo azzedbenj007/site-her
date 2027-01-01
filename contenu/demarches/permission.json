@@ -1,0 +1,40 @@
+{
+  "titre": "Sortir quelques heures pendant l’hospitalisation",
+  "titre_ar": "الخروج لبضع ساعات أثناء الاستشفاء",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 50,
+  "icone": "med",
+  "repere": "D22",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez-le au médecin. Il décide selon l’état de l’enfant et la durée du séjour.",
+      "ar": "اطلبوا ذلك من الطبيب. يقرر حسب حالة الطفل ومدة الإقامة."
+    },
+    {
+      "fr": "Attendez la permission écrite, signée par le médecin et enregistrée aux admissions.",
+      "ar": "انتظروا الرخصة الكتابية الموقعة من الطبيب والمسجلة بمكتب القبول."
+    },
+    {
+      "fr": "Notez l’heure de retour, les médicaments à donner et le numéro du service.",
+      "ar": "سجلوا ساعة العودة والأدوية الواجب إعطاؤها ورقم المصلحة."
+    },
+    {
+      "fr": "Revenez à l’heure : en cas de retard, le lit peut être donné à un autre enfant.",
+      "ar": "عودوا في الوقت المحدد: عند التأخر قد يُعطى السرير لطفل آخر."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 81",
+  "relecteurs": "Admissions, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

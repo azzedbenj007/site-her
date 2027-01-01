@@ -1,0 +1,48 @@
+{
+  "titre": "Décharge électrique",
+  "titre_ar": "صعقة كهربائية",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 110,
+  "bouton": false,
+  "repere": "G11",
+  "a_savoir": {
+    "fr": "Ne le touchez pas tant que le courant passe.",
+    "ar": "لا تلمسوه ما دام التيار متصلاً."
+  },
+  "etapes": [
+    {
+      "fr": "Coupez le courant au disjoncteur.",
+      "ar": "اقطعوا التيار من القاطع الرئيسي."
+    },
+    {
+      "fr": "Si c’est une ligne ou une installation à haute tension, restez loin et appelez le 15.",
+      "ar": "إذا كان خطاً أو منشأة عالية التوتر، ابقوا بعيدين واتصلوا بالرقم 15."
+    },
+    {
+      "fr": "Quand le danger est écarté, appelez le 141. S’il ne respire pas, commencez la réanimation.",
+      "ar": "بعد زوال الخطر، اتصلوا بالرقم 141. إذا لم يتنفس، ابدؤوا الإنعاش."
+    },
+    {
+      "fr": "Refroidissez les brûlures 20 minutes sous l’eau fraîche, loin de l’électricité.",
+      "ar": "بردوا الحروق 20 دقيقة تحت ماء بارد غير مثلج، بعيداً عن الكهرباء."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "N’utilisez pas d’objet mouillé ou en métal pour l’éloigner.",
+      "ar": "لا تستعملوا شيئاً مبللاً أو معدنياً لإبعاده."
+    }
+  ],
+  "ensuite": {
+    "fr": "Faites-le toujours examiner : la peau peut paraître normale alors que le cœur est touché.",
+    "ar": "اعرضوه دائماً على الطبيب: قد يبدو الجلد سليماً والقلب متضرراً."
+  },
+  "source": "NHS",
+  "specialite": "Urgences",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

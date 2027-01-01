@@ -1,0 +1,66 @@
+{
+  "titre": "Préparer la sortie",
+  "titre_ar": "التحضير للخروج من المستشفى",
+  "publie": true,
+  "groupe": "sortie",
+  "ordre": 10,
+  "icone": "med",
+  "repere": "D08",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Le médecin décide de la sortie. Elle a lieu en principe avant midi, un jour ouvrable.",
+      "ar": "يقرر الطبيب الخروج، ويتم مبدئياً قبل الزوال في يوم عمل."
+    },
+    {
+      "fr": "Réglez la partie administrative au service d’accueil et d’admission, selon votre couverture médicale.",
+      "ar": "أتموا الإجراءات الإدارية بمصلحة الاستقبال والقبول حسب تغطيتكم الصحية."
+    },
+    {
+      "fr": "Demandez le compte rendu, l’ordonnance, les certificats utiles, les conseils pour la maison et le prochain rendez-vous.",
+      "ar": "اطلبوا تقرير الاستشفاء والوصفة والشواهد اللازمة ونصائح المتابعة بالبيت والموعد القادم."
+    },
+    {
+      "fr": "Faites-vous expliquer les médicaments (dose, heure, durée) et notez les signes qui doivent vous faire revenir.",
+      "ar": "اطلبوا شرح الأدوية (الجرعة والوقت والمدة) وسجلوا العلامات التي تستوجب العودة."
+    },
+    {
+      "fr": "L’enfant est remis au père, à la mère ou au représentant légal. Une autre personne doit avoir leur autorisation et ses justificatifs.",
+      "ar": "يُسلم الطفل إلى الأب أو الأم أو الممثل القانوني. أي شخص آخر يجب أن يتوفر على ترخيص منهم وعلى الوثائق اللازمة."
+    },
+    {
+      "fr": "Récupérez vos affaires et le billet de sortie.",
+      "ar": "استرجعوا أغراضكم وورقة الخروج."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité de la personne qui vient chercher l’enfant",
+      "ar": "بطاقة هوية الشخص الذي سيأخذ الطفل"
+    },
+    {
+      "fr": "Autorisation écrite si ce n’est pas un parent",
+      "ar": "ترخيص كتابي إذا لم يكن أحد الوالدين"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "autorisation-sortie",
+    "retour-maison",
+    "tableau-medicaments"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Si la signature de l’autorisation doit être légalisée",
+      "ar": "هل يجب المصادقة على توقيع الترخيص"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Admissions, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "titre": "Mon enfant est transféré vers un autre hôpital",
+  "titre_ar": "سيُنقل طفلي إلى مستشفى آخر",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 70,
+  "icone": "urg",
+  "repere": "D07",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Le médecin vous explique pourquoi et où. Votre accord est demandé, sauf urgence extrême.",
+      "ar": "يشرح لكم الطبيب السبب والوجهة. تُطلب موافقتكم إلا في حالة الاستعجال القصوى."
+    },
+    {
+      "fr": "L’hôpital organise le transport et prépare un résumé médical pour l’équipe suivante.",
+      "ar": "ينظم المستشفى النقل ويعد ملخصاً طبياً للفريق المستقبل."
+    },
+    {
+      "fr": "Demandez qui paie le transport : il peut être à la charge de la famille.",
+      "ar": "اسألوا عمن يؤدي مصاريف النقل: قد تكون على عاتق الأسرة."
+    },
+    {
+      "fr": "Notez le nom de l’hôpital, du service et un numéro de téléphone.",
+      "ar": "سجلوا اسم المستشفى والمصلحة ورقم الهاتف."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Urgences, réanimation, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

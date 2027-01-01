@@ -1,0 +1,69 @@
+{
+  "titre": "Nous venons d’une autre région",
+  "titre_ar": "نأتي من جهة أخرى",
+  "publie": true,
+  "groupe": "urgence",
+  "ordre": 30,
+  "icone": "urg",
+  "repere": "D14",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Si l’état de l’enfant est grave, appelez le 141 ou allez aux urgences les plus proches. Ne prenez pas la route seuls.",
+      "ar": "إذا كانت حالة الطفل خطيرة، اتصلوا بالرقم 141 أو توجهوا إلى أقرب مستعجلات. لا تسافروا وحدكم."
+    },
+    {
+      "fr": "Si ce n’est pas urgent, demandez une lettre à votre médecin et appelez avant de partir pour confirmer le rendez-vous.",
+      "ar": "إذا لم تكن الحالة مستعجلة، اطلبوا رسالة من طبيبكم واتصلوا قبل السفر لتأكيد الموعد."
+    },
+    {
+      "fr": "Demandez si les analyses et la consultation peuvent se faire le même jour.",
+      "ar": "اسألوا هل يمكن إجراء التحاليل والاستشارة في اليوم نفسه."
+    },
+    {
+      "fr": "Prévoyez les médicaments de l’enfant et de l’argent pour plusieurs jours.",
+      "ar": "احملوا أدوية الطفل وما يكفي من المال لعدة أيام."
+    },
+    {
+      "fr": "Avant de repartir, demandez quel hôpital près de chez vous peut assurer le suivi.",
+      "ar": "قبل العودة، اسألوا أي مستشفى قريب منكم يمكنه متابعة الطفل."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Lettre du médecin et rendez-vous",
+      "ar": "رسالة الطبيب والموعد"
+    },
+    {
+      "fr": "Tous les examens déjà faits",
+      "ar": "كل الفحوص السابقة"
+    },
+    {
+      "fr": "Pièce d’identité du parent",
+      "ar": "بطاقة هوية أحد الوالدين"
+    },
+    {
+      "fr": "Carte, attestation ou numéro d’assuré",
+      "ar": "بطاقة أو شهادة أو رقم التأمين"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "questions-consultation",
+    "liste-hospitalisation"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Hébergements et associations proches, avec leur accord",
+      "ar": "أماكن الإيواء والجمعيات القريبة بعد موافقتها"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Urgences, assistance sociale",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

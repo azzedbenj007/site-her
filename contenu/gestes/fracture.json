@@ -1,0 +1,52 @@
+{
+  "titre": "Fracture ou membre déformé",
+  "titre_ar": "كسر أو طرف مشوه",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 130,
+  "bouton": false,
+  "repere": "G13",
+  "a_savoir": {
+    "fr": "Il a très mal, ne peut plus bouger le membre, ou celui-ci est déformé.",
+    "ar": "يشعر بألم شديد، أو لا يستطيع تحريك الطرف، أو تغير شكله."
+  },
+  "etapes": [
+    {
+      "fr": "Ne bougez pas le membre. Soutenez-le dans la position où il est.",
+      "ar": "لا تحركوا الطرف. ادعموه في الوضعية التي هو عليها."
+    },
+    {
+      "fr": "Appelez le 141 si l’os se voit, si le membre est froid ou insensible, ou si la cuisse, le dos ou le cou est touché.",
+      "ar": "اتصلوا بالرقم 141 إذا ظهر العظم، أو كان الطرف بارداً أو بدون إحساس، أو أصيب الفخذ أو الظهر أو الرقبة."
+    },
+    {
+      "fr": "Couvrez une plaie avec un linge propre.",
+      "ar": "غطوا الجرح بقماش نظيف."
+    },
+    {
+      "fr": "Posez du froid entouré d’un linge à côté de la blessure.",
+      "ar": "ضعوا شيئاً بارداً ملفوفاً بقماش بجانب الإصابة."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "N’essayez pas de redresser le membre et évitez les massages traditionnels.",
+      "ar": "لا تحاولوا تقويم الطرف وتجنبوا التدليك التقليدي."
+    },
+    {
+      "fr": "Ne lui donnez rien à manger ni à boire avant l’avis du médecin.",
+      "ar": "لا تعطوه طعاماً أو شراباً قبل رأي الطبيب."
+    }
+  ],
+  "ensuite": {
+    "fr": "Allez aux urgences chirurgicales, sans rendez-vous.",
+    "ar": "توجهوا إلى المستعجلات الجراحية دون موعد."
+  },
+  "source": "ERC 2025, NHS",
+  "specialite": "Orthopédie et traumatologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "titre": "Saignement abondant",
+  "titre_ar": "نزيف قوي",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 60,
+  "bouton": true,
+  "repere": "G06",
+  "a_savoir": {
+    "fr": "Le sang coule beaucoup ou ne s’arrête pas : agissez tout de suite.",
+    "ar": "الدم يسيل بكثرة أو لا يتوقف: تدخلوا فوراً."
+  },
+  "etapes": [
+    {
+      "fr": "Appuyez fort sur la plaie avec un linge propre, ou avec la main si vous n’avez rien.",
+      "ar": "اضغطوا بقوة على الجرح بقماش نظيف، أو باليد إذا لم يتوفر شيء."
+    },
+    {
+      "fr": "Faites appeler le 141, ou appelez en haut-parleur sans arrêter d’appuyer.",
+      "ar": "اطلبوا من شخص الاتصال بالرقم 141، أو اتصلوا بمكبر الصوت دون التوقف عن الضغط."
+    },
+    {
+      "fr": "Allongez l’enfant et couvrez-le.",
+      "ar": "مددوا الطفل وغطوه."
+    },
+    {
+      "fr": "Si le linge est plein de sang, ajoutez-en un autre par-dessus et continuez.",
+      "ar": "إذا امتلأ القماش بالدم، أضيفوا قماشاً آخر فوقه وواصلوا الضغط."
+    },
+    {
+      "fr": "Si un bras ou une jambe saigne toujours malgré l’appui, dites-le au 141 : un garrot peut être nécessaire.",
+      "ar": "إذا استمر نزيف الذراع أو الساق رغم الضغط، أخبروا 141: قد يلزم وضع رباط ضاغط (عاصبة)."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "N’enlevez pas le premier linge pour regarder.",
+      "ar": "لا تنزعوا القماش الأول للنظر إلى الجرح."
+    },
+    {
+      "fr": "N’enlevez pas un objet planté : appuyez autour, pas dessus.",
+      "ar": "لا تنزعوا جسماً مغروساً: اضغطوا حوله لا عليه."
+    }
+  ],
+  "ensuite": {
+    "fr": "Une plaie profonde, ouverte ou qui ressaigne doit être vue aux urgences.",
+    "ar": "الجرح العميق أو المفتوح أو الذي يعود للنزيف يجب فحصه بالمستعجلات."
+  },
+  "source": "ERC 2025, NHS",
+  "specialite": "Urgences chirurgicales",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -20,14 +20,20 @@ jobs:
       url: ${{ steps.pages.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+      - name: Contrôler les textes
+        id: controle
+        run: node source/controle.mjs
       - name: Lire le Google Sheet et construire les pages
+        if: steps.controle.outputs.ok == 'true'
         run: |
           node source/sync.mjs
           node source/build.mjs
           mkdir _site
           cp -r *.html ar assets documents source/donnees.json _site/
       - uses: actions/upload-pages-artifact@v5
+        if: steps.controle.outputs.ok == 'true'
         with:
           path: _site
       - id: pages
+        if: steps.controle.outputs.ok == 'true'
         uses: actions/deploy-pages@v5

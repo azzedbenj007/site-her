@@ -1,0 +1,50 @@
+{
+  "titre": "Vacciner mon enfant ou rattraper un retard",
+  "titre_ar": "تلقيح طفلي أو تدارك التأخر",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 70,
+  "icone": "med",
+  "repere": "D20",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Les vaccins de l’enfant se font en général au centre de santé de votre quartier.",
+      "ar": "تُجرى تلقيحات الطفل عموماً في المركز الصحي القريب منكم."
+    },
+    {
+      "fr": "Montrez le carnet de santé. S’il manque un vaccin, demandez un calendrier de rattrapage.",
+      "ar": "أظهروا الدفتر الصحي. إذا نقص تلقيح، اطلبوا برنامجاً لتداركه."
+    },
+    {
+      "fr": "Signalez une allergie, une fièvre, une réaction passée ou un traitement qui affaiblit les défenses.",
+      "ar": "أخبروا عن أي حساسية أو حمى أو رد فعل سابق أو علاج يضعف المناعة."
+    },
+    {
+      "fr": "Si l’enfant est suivi à l’hôpital, demandez l’avis de son médecin avant le vaccin.",
+      "ar": "إذا كان الطفل يتابع علاجه بالمستشفى، استشيروا طبيبه قبل التلقيح."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Carnet de santé",
+      "ar": "الدفتر الصحي"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Consultation de vaccination à l’hôpital, si elle existe",
+      "ar": "استشارة التلقيح بالمستشفى إن وُجدت"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Pédiatres, infectiologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "titre": "Respiration",
+  "titre_ar": "التنفس",
+  "ordre": 1,
+  "signes": [
+    {
+      "repere": "S01",
+      "fr": "Il respire très vite, difficilement ou avec un bruit inhabituel",
+      "ar": "يتنفس بسرعة كبيرة أو بصعوبة أو بصوت غير معتاد",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Urgences, pneumologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S02",
+      "fr": "Ses lèvres ou son visage deviennent bleus ou gris",
+      "ar": "تزرقّ شفتاه أو وجهه أو يصبح لونه رمادياً",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences, cardiologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S03",
+      "fr": "Il s’étouffe ou a avalé un objet",
+      "ar": "يختنق أو ابتلع جسماً غريباً",
+      "conduite": "141",
+      "source": "ERC 2025",
+      "specialite": "Urgences, ORL",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S04",
+      "fr": "Sa peau se creuse entre les côtes ou au cou, ses narines battent ou il gémit en respirant",
+      "ar": "ينكمش الجلد بين أضلاعه أو في عنقه، أو تتسع فتحتا أنفه، أو يئن أثناء التنفس",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Urgences, pneumologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S05",
+      "fr": "Il s’arrête de respirer par moments",
+      "ar": "يتوقف تنفسه من حين لآخر",
+      "conduite": "141",
+      "source": "OMS, NHS",
+      "specialite": "Urgences, néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S06",
+      "fr": "Il fait un bruit aigu en inspirant, même au repos",
+      "ar": "يصدر صوتاً حاداً عند الشهيق حتى وهو مرتاح",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Urgences, ORL",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S07",
+      "fr": "Il est trop essoufflé pour parler, boire ou téter",
+      "ar": "ضيق تنفسه يمنعه من الكلام أو الشرب أو الرضاعة",
+      "conduite": "141",
+      "source": "OMS",
+      "specialite": "Urgences, pneumologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S08",
+      "fr": "Son visage, ses lèvres ou sa langue gonflent, ou il respire mal avec des plaques sur la peau",
+      "ar": "يتورم وجهه أو شفتاه أو لسانه، أو يتنفس بصعوبة مع ظهور بقع على الجلد",
+      "conduite": "141",
+      "source": "ERC 2025",
+      "specialite": "Urgences, allergologie",
+      "statut": "a-valider",
+      "date": ""
+    }
+  ]
+}

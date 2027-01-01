@@ -1,0 +1,54 @@
+{
+  "titre": "Faire une analyse ou une radio et retirer le résultat",
+  "titre_ar": "إجراء تحليل أو أشعة وسحب النتيجة",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 40,
+  "icone": "exam",
+  "repere": "D03",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Présentez l’ordonnance à l’unité concernée et demandez s’il faut être à jeun.",
+      "ar": "قدموا الوصفة للوحدة المعنية واسألوا هل يجب الصيام."
+    },
+    {
+      "fr": "Gardez le reçu et demandez la date du résultat.",
+      "ar": "احتفظوا بالوصل واسألوا عن تاريخ النتيجة."
+    },
+    {
+      "fr": "Retirez le résultat avec le reçu et votre pièce d’identité.",
+      "ar": "اسحبوا النتيجة بالوصل وبطاقة الهوية."
+    },
+    {
+      "fr": "Montrez-le au médecin qui l’a demandé. Ce site n’affiche aucun résultat.",
+      "ar": "أطلعوا عليها الطبيب الذي طلبها. هذا الموقع لا يعرض أي نتائج."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Ordonnance",
+      "ar": "الوصفة"
+    },
+    {
+      "fr": "Pièce d’identité et assurance maladie",
+      "ar": "بطاقة الهوية والتأمين الصحي"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Horaires de prélèvement et de retrait",
+      "ar": "أوقات أخذ العينات وسحب النتائج"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Laboratoire, radiologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "titre": "Demander la carte de personne en situation de handicap",
+  "titre_ar": "طلب بطاقة شخص في وضعية إعاقة",
+  "publie": false,
+  "groupe": "papiers",
+  "ordre": 900,
+  "icone": "exam",
+  "repere": "D33",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez au médecin un rapport médical récent.",
+      "ar": "اطلبوا من الطبيب تقريراً طبياً حديثاً."
+    },
+    {
+      "fr": "Inscrivez l’enfant au registre national de la population.",
+      "ar": "سجلوا الطفل في السجل الوطني للسكان."
+    },
+    {
+      "fr": "Déposez la demande sur la plateforme nationale quand elle est ouverte dans votre région.",
+      "ar": "قدموا الطلب عبر المنصة الوطنية عند فتحها في جهتكم."
+    },
+    {
+      "fr": "L’évaluation porte sur la santé et sur la situation sociale de l’enfant.",
+      "ar": "يشمل التقييم الحالة الصحية والوضعية الاجتماعية للطفل."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Date d’ouverture au public à Rabat et adresse du site (phase pilote annoncée fin 2026)",
+      "ar": "تاريخ الافتتاح للعموم بالرباط وعنوان الموقع (مرحلة تجريبية أُعلن عنها أواخر 2026)"
+    }
+  ],
+  "source": "Presse, décembre 2026 (décret 2-22-1075)",
+  "relecteurs": "Direction, rééducation, neurologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "titre": "Mon enfant a une maladie de longue durée",
+  "titre_ar": "طفلي مصاب بمرض طويل الأمد",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 60,
+  "icone": "med",
+  "repere": "D19",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Gardez un seul dossier avec les comptes rendus, les ordonnances et les examens.",
+      "ar": "احتفظوا بملف واحد يضم التقارير والوصفات والفحوص."
+    },
+    {
+      "fr": "Demandez au médecin une fiche qui dit quoi faire en cas de crise. Donnez-en une copie à l’école.",
+      "ar": "اطلبوا من الطبيب بطاقة توضح ما يجب فعله عند حدوث أزمة، وسلموا نسخة منها للمدرسة."
+    },
+    {
+      "fr": "Renouvelez l’ordonnance avant la fin du traitement. N’arrêtez jamais un médicament seuls.",
+      "ar": "جددوا الوصفة قبل نهاية العلاج. لا توقفوا أي دواء من تلقاء أنفسكم."
+    },
+    {
+      "fr": "Demandez au médecin si la maladie peut être reconnue comme affection de longue durée.",
+      "ar": "اسألوا الطبيب هل يمكن الاعتراف بالمرض كمرض طويل الأمد."
+    },
+    {
+      "fr": "À l’adolescence, demandez comment se fera le passage vers un service pour adultes.",
+      "ar": "في سن المراهقة، اسألوا كيف سيتم الانتقال إلى مصلحة للكبار."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Dossier médical et dernière ordonnance",
+      "ar": "الملف الطبي وآخر وصفة"
+    },
+    {
+      "fr": "Carnet de santé",
+      "ar": "الدفتر الصحي"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "fiche-maladie",
+    "tableau-medicaments",
+    "suivi-symptomes"
+  ],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Endocrinologie, neurologie, pneumologie, hématologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

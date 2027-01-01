@@ -1,0 +1,53 @@
+{
+  "titre": "Les premiers jours à la maison",
+  "titre_ar": "الأيام الأولى في البيت",
+  "publie": true,
+  "groupe": "sortie",
+  "ordre": 20,
+  "icone": "med",
+  "repere": "D24",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Suivez l’ordonnance : dose, heure et durée. Cochez chaque prise.",
+      "ar": "اتبعوا الوصفة: الجرعة والوقت والمدة. ضعوا علامة بعد كل جرعة."
+    },
+    {
+      "fr": "Respectez les consignes sur les repas, le bain, le pansement et l’école.",
+      "ar": "احترموا التعليمات الخاصة بالأكل والاستحمام والضمادة والمدرسة."
+    },
+    {
+      "fr": "Regardez chaque jour les signes que le médecin vous a donnés.",
+      "ar": "راقبوا كل يوم العلامات التي حددها لكم الطبيب."
+    },
+    {
+      "fr": "Si un signe grave apparaît, appelez le 141 ou venez aux urgences avec le compte rendu.",
+      "ar": "إذا ظهرت علامة خطيرة، اتصلوا بالرقم 141 أو تعالوا إلى المستعجلات مع التقرير الطبي."
+    },
+    {
+      "fr": "Prenez le rendez-vous de contrôle à la date conseillée.",
+      "ar": "خذوا موعد المراقبة في وقته."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [
+    "retour-maison",
+    "tableau-medicaments",
+    "suivi-symptomes"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Numéro du service pour une question après la sortie",
+      "ar": "رقم المصلحة للأسئلة بعد الخروج"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Pédiatres, chirurgie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

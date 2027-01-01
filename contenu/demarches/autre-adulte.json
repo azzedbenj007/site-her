@@ -1,0 +1,56 @@
+{
+  "titre": "J’accompagne un enfant dont je ne suis pas le parent",
+  "titre_ar": "أرافق طفلاً لست والده أو والدته",
+  "publie": true,
+  "groupe": "urgence",
+  "ordre": 20,
+  "icone": "urg",
+  "repere": "D13",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "En urgence, venez sans attendre. L’enfant est soigné même si ses parents sont absents.",
+      "ar": "في الحالات المستعجلة تعالوا دون انتظار. يُعالج الطفل حتى في غياب والديه."
+    },
+    {
+      "fr": "Appelez tout de suite le père, la mère ou le représentant légal.",
+      "ar": "اتصلوا فوراً بالأب أو الأم أو الممثل القانوني."
+    },
+    {
+      "fr": "Dites à l’accueil qui vous êtes et donnez le téléphone des parents. L’hôpital doit les informer.",
+      "ar": "عرّفوا بأنفسكم في الاستقبال وقدموا رقم هاتف الوالدين. على المستشفى إخبارهم."
+    },
+    {
+      "fr": "Pour une consultation prévue, apportez une autorisation écrite des parents. Une opération demande l’accord du parent ou du représentant légal, sauf urgence.",
+      "ar": "للاستشارة المبرمجة أحضروا ترخيصاً كتابياً من الوالدين. تتطلب العملية موافقة أحد الوالدين أو الممثل القانوني، إلا في حالة الاستعجال."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Votre pièce d’identité",
+      "ar": "بطاقة هويتكم"
+    },
+    {
+      "fr": "Autorisation écrite des parents, si vous l’avez",
+      "ar": "ترخيص كتابي من الوالدين إن وُجد"
+    },
+    {
+      "fr": "Carnet de santé",
+      "ar": "الدفتر الصحي"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "autorisation-accompagner",
+    "fiche-enfant"
+  ],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 48, 58, 59",
+  "relecteurs": "Urgences, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

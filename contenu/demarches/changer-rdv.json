@@ -1,0 +1,50 @@
+{
+  "titre": "Changer ou annuler un rendez-vous",
+  "titre_ar": "تغيير موعد أو إلغاؤه",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 30,
+  "icone": "med",
+  "repere": "D17",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Prévenez dès que possible : la place servira à un autre enfant.",
+      "ar": "أخبروا في أقرب وقت: سيستفيد طفل آخر من الموعد."
+    },
+    {
+      "fr": "Donnez le nom de l’enfant, le service et la date prévue.",
+      "ar": "قدموا اسم الطفل والمصلحة والتاريخ المحدد."
+    },
+    {
+      "fr": "Demandez une nouvelle date et notez-la dans le carnet de santé.",
+      "ar": "اطلبوا تاريخاً جديداً وسجلوه في الدفتر الصحي."
+    },
+    {
+      "fr": "Si l’état de l’enfant s’aggrave avant la date, n’attendez pas : venez aux urgences.",
+      "ar": "إذا ساءت حالة الطفل قبل الموعد، لا تنتظروا: تعالوا إلى المستعجلات."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Convocation ou carte de rendez-vous",
+      "ar": "الاستدعاء أو بطاقة الموعد"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Téléphone et horaires du bureau des rendez-vous",
+      "ar": "هاتف وأوقات عمل مكتب المواعيد"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Consultations",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

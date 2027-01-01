@@ -1,0 +1,52 @@
+{
+  "titre": "Il est inconscient mais il respire",
+  "titre_ar": "فاقد الوعي لكنه يتنفس",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 20,
+  "bouton": false,
+  "repere": "G02",
+  "a_savoir": {
+    "fr": "Il ne réagit pas, mais sa poitrine se soulève régulièrement.",
+    "ar": "لا يستجيب، لكن صدره يرتفع بانتظام."
+  },
+  "etapes": [
+    {
+      "fr": "Faites appeler le 141. Si vous êtes seul, appelez en haut-parleur et commencez tout de suite.",
+      "ar": "اطلبوا من شخص الاتصال بالرقم 141. إذا كنتم وحدكم، اتصلوا بمكبر الصوت وابدؤوا فوراً."
+    },
+    {
+      "fr": "Couchez-le sur le côté, la tête un peu en arrière et la bouche vers le sol. Un bébé peut rester sur le côté dans vos bras.",
+      "ar": "ضعوه على جنبه مع إمالة رأسه قليلاً إلى الخلف وفمه نحو الأرض. يمكن إبقاء الرضيع على جنبه بين ذراعيكم."
+    },
+    {
+      "fr": "Desserrez ses vêtements et couvrez-le.",
+      "ar": "أرخوا ملابسه وغطوه."
+    },
+    {
+      "fr": "Vérifiez sans cesse qu’il respire. S’il s’arrête, commencez la réanimation.",
+      "ar": "تأكدوا باستمرار أنه يتنفس. إذا توقف التنفس، ابدؤوا الإنعاش."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne lui donnez rien à boire ni à manger.",
+      "ar": "لا تعطوه أي شراب أو طعام."
+    },
+    {
+      "fr": "Après une chute, ne le bougez pas, sauf s’il est en danger, vomit ou respire mal.",
+      "ar": "بعد السقوط، لا تحركوه إلا إذا كان في خطر أو يتقيأ أو يتنفس بصعوبة."
+    }
+  ],
+  "ensuite": {
+    "fr": "Un enfant qui a perdu connaissance doit toujours être examiné.",
+    "ar": "يجب دائماً فحص الطفل الذي فقد وعيه."
+  },
+  "source": "ERC 2025",
+  "specialite": "Urgences, réanimation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

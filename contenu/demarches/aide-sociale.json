@@ -1,0 +1,62 @@
+{
+  "titre": "Je n’ai pas d’assurance ou pas les moyens de payer",
+  "titre_ar": "ليس لدي تأمين أو لا أستطيع الأداء",
+  "publie": true,
+  "groupe": "assurance",
+  "ordre": 30,
+  "icone": "med",
+  "repere": "D25",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "En urgence, venez : les soins urgents passent avant les papiers.",
+      "ar": "في الحالات المستعجلة تعالوا: العلاج المستعجل يأتي قبل الوثائق."
+    },
+    {
+      "fr": "Demandez l’assistance sociale à l’accueil et expliquez votre situation dès le début.",
+      "ar": "اطلبوا المساعدة الاجتماعية في الاستقبال واشرحوا وضعيتكم منذ البداية."
+    },
+    {
+      "fr": "Pour l’AMO Tadamon, inscrivez-vous au registre national de la population, puis au registre social unifié. Le droit dépend de votre situation.",
+      "ar": "للاستفادة من أمو تضامن، سجلوا في السجل الوطني للسكان ثم في السجل الاجتماعي الموحد. يتوقف الحق على وضعيتكم."
+    },
+    {
+      "fr": "Gardez les ordonnances, les devis et les reçus.",
+      "ar": "احتفظوا بالوصفات وبيانات الأسعار والوصولات."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité du parent",
+      "ar": "بطاقة هوية أحد الوالدين"
+    },
+    {
+      "fr": "Document d’état civil de l’enfant",
+      "ar": "وثيقة الحالة المدنية للطفل"
+    },
+    {
+      "fr": "Ordonnance ou devis",
+      "ar": "الوصفة أو بيان الأسعار"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "suivi-frais"
+  ],
+  "liens": [
+    "rsu"
+  ],
+  "a_confirmer": [
+    {
+      "fr": "Bureau, horaires et téléphone de l’assistance sociale",
+      "ar": "مكتب المساعدة الاجتماعية وأوقاته وهاتفه"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 35 ; loi 54-23",
+  "relecteurs": "Assistance sociale, admissions",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

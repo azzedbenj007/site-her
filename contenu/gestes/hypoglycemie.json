@@ -1,0 +1,52 @@
+{
+  "titre": "Enfant diabétique qui fait un malaise",
+  "titre_ar": "طفل مصاب بالسكري يشعر بوعكة",
+  "publie": true,
+  "groupe": "maladie",
+  "ordre": 250,
+  "bouton": false,
+  "repere": "G25",
+  "a_savoir": {
+    "fr": "Il tremble, transpire, est pâle, a faim ou se comporte bizarrement : il manque peut-être de sucre.",
+    "ar": "يرتجف أو يتعرق أو يشحب أو يجوع أو يتصرف بغرابة: قد يكون السكر منخفضاً."
+  },
+  "etapes": [
+    {
+      "fr": "S’il est réveillé et avale bien, donnez tout de suite du sucre ou un jus sucré, selon la quantité prévue par son équipe.",
+      "ar": "إذا كان مستيقظاً ويبلع جيداً، أعطوه فوراً السكر أو عصيراً محلى حسب الكمية التي حددها فريقه الطبي."
+    },
+    {
+      "fr": "Mesurez sa glycémie si vous avez l’appareil, sans retarder le sucre.",
+      "ar": "قيسوا نسبة السكر إذا توفر الجهاز، دون تأخير إعطاء السكر."
+    },
+    {
+      "fr": "Contrôlez à nouveau après 15 minutes et redonnez du sucre si besoin.",
+      "ar": "أعيدوا القياس بعد 15 دقيقة وأعطوه السكر مجدداً عند الحاجة."
+    },
+    {
+      "fr": "S’il est inconscient ou convulse, couchez-le sur le côté, appelez le 141 et utilisez le glucagon s’il est prescrit.",
+      "ar": "إذا فقد وعيه أو تشنج، ضعوه على جنبه واتصلوا بالرقم 141 واستعملوا الغلوكاغون إذا كان موصوفاً."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne mettez rien dans sa bouche s’il est somnolent ou inconscient.",
+      "ar": "لا تضعوا شيئاً في فمه إذا كان ناعساً أو فاقد الوعي."
+    },
+    {
+      "fr": "Ne lui donnez pas d’insuline pendant le malaise.",
+      "ar": "لا تعطوه الأنسولين أثناء الوعكة."
+    }
+  ],
+  "ensuite": {
+    "fr": "Appelez son équipe après le malaise. Venez aux urgences s’il vomit ou ne va pas mieux.",
+    "ar": "اتصلوا بفريقه الطبي بعد الوعكة. توجهوا إلى المستعجلات إذا تقيأ أو لم يتحسن."
+  },
+  "source": "ERC 2025",
+  "specialite": "Endocrinologie, diabète",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

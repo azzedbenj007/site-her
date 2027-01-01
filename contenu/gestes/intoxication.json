@@ -1,0 +1,52 @@
+{
+  "titre": "Médicament ou produit avalé",
+  "titre_ar": "ابتلاع دواء أو مادة",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 160,
+  "bouton": false,
+  "repere": "G16",
+  "a_savoir": {
+    "fr": "Appelez le 141 s’il somnole, respire mal, convulse ou a la bouche brûlée. Sinon, appelez le centre antipoison au 0801 000 180.",
+    "ar": "اتصلوا بالرقم 141 إذا نعس أو تنفس بصعوبة أو تشنج أو احترق فمه. وإلا اتصلوا بمركز محاربة التسمم: ⁦0801 000 180⁩."
+  },
+  "etapes": [
+    {
+      "fr": "Éloignez le produit et faites-lui cracher ce qui reste.",
+      "ar": "أبعدوا المادة واجعلوه يبصق ما تبقى في فمه."
+    },
+    {
+      "fr": "Gardez l’emballage. Notez la quantité, l’heure et le poids de l’enfant.",
+      "ar": "احتفظوا بالعبوة. سجلوا الكمية والساعة ووزن الطفل."
+    },
+    {
+      "fr": "Produit sur la peau : enlevez les vêtements touchés et rincez au moins 15 minutes.",
+      "ar": "مادة على الجلد: انزعوا الملابس الملوثة واشطفوا 15 دقيقة على الأقل."
+    },
+    {
+      "fr": "Suivez les consignes du centre antipoison et apportez l’emballage.",
+      "ar": "اتبعوا تعليمات مركز محاربة التسمم وأحضروا العبوة."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le faites pas vomir.",
+      "ar": "لا تجعلوه يتقيأ."
+    },
+    {
+      "fr": "Ne lui donnez ni lait, ni eau salée, ni huile, ni remède maison.",
+      "ar": "لا تعطوه حليباً ولا ماءً مالحاً ولا زيتاً ولا علاجاً منزلياً."
+    }
+  ],
+  "ensuite": {
+    "fr": "N’attendez pas les premiers signes : certains produits agissent plus tard.",
+    "ar": "لا تنتظروا ظهور الأعراض: بعض المواد يتأخر مفعولها."
+  },
+  "source": "CAPM, NHS",
+  "specialite": "Urgences, toxicologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

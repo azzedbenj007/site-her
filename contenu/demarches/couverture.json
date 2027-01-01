@@ -1,0 +1,69 @@
+{
+  "titre": "Faire prendre en charge les frais",
+  "titre_ar": "التكفل بمصاريف العلاج",
+  "publie": true,
+  "groupe": "assurance",
+  "ordre": 10,
+  "icone": "med",
+  "repere": "D10",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "AMO Tadamon : les soins dans les établissements publics sont gratuits. Présentez votre carte d’identité et votre numéro d’assuré.",
+      "ar": "أمو تضامن: العلاج في المؤسسات العمومية مجاني. قدموا بطاقة الهوية ورقم التأمين."
+    },
+    {
+      "fr": "CNSS : pour une hospitalisation, c’est l’hôpital qui envoie la demande de prise en charge. Donnez votre pièce d’identité et votre numéro.",
+      "ar": "الصندوق الوطني للضمان الاجتماعي: عند الاستشفاء، المستشفى هو الذي يرسل طلب التكفل. قدموا بطاقة الهوية ورقم التسجيل."
+    },
+    {
+      "fr": "CNOPS : aucune demande préalable n’est exigée dans le secteur public, sauf exceptions comme la greffe de moelle osseuse.",
+      "ar": "كنوبس: لا يُشترط أي طلب مسبق في القطاع العمومي، باستثناء حالات مثل زرع النخاع العظمي."
+    },
+    {
+      "fr": "À partir du 1er février 2027, la CNSS gère aussi l’assurance des assurés de la CNOPS. Les droits restent les mêmes.",
+      "ar": "ابتداءً من فاتح فبراير 2027، يتولى الضمان الاجتماعي أيضاً تدبير تأمين المؤمنين لدى كنوبس. تبقى الحقوق كما هي."
+    },
+    {
+      "fr": "Sans couverture : demandez le tarif avant un soin non urgent, et comment vous inscrire à l’AMO.",
+      "ar": "دون تغطية: اسألوا عن التعريفة قبل أي علاج غير مستعجل، وعن كيفية التسجيل في التأمين الإجباري."
+    },
+    {
+      "fr": "Pour un remboursement, gardez les ordonnances, les reçus et la feuille de soins signée.",
+      "ar": "لاسترجاع المصاريف، احتفظوا بالوصفات والوصولات وورقة العلاج الموقعة."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité",
+      "ar": "بطاقة الهوية"
+    },
+    {
+      "fr": "Carte, attestation ou numéro d’assuré",
+      "ar": "بطاقة أو شهادة أو رقم التأمين"
+    },
+    {
+      "fr": "Preuve que l’enfant est déclaré à votre charge",
+      "ar": "ما يثبت أن الطفل مصرح به تحت كفالتكم"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "suivi-frais"
+  ],
+  "liens": [
+    "cnss-soins",
+    "cnss-pec",
+    "cnops",
+    "anam",
+    "rsu"
+  ],
+  "a_confirmer": [],
+  "source": "CNSS, CNOPS, loi 54-23",
+  "relecteurs": "Admissions, facturation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

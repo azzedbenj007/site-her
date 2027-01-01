@@ -1,0 +1,50 @@
+{
+  "titre": "Donner son sang pour un enfant",
+  "titre_ar": "التبرع بالدم من أجل طفل",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 80,
+  "icone": "exam",
+  "repere": "D30",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez au service ce qui est nécessaire et où donner.",
+      "ar": "اسألوا المصلحة عن المطلوب وعن مكان التبرع."
+    },
+    {
+      "fr": "Venez reposé, après avoir mangé légèrement et bu de l’eau.",
+      "ar": "احضروا وأنتم مرتاحون بعد أكل خفيف وشرب الماء."
+    },
+    {
+      "fr": "Dites vos maladies et vos médicaments. L’équipe vérifie si vous pouvez donner.",
+      "ar": "أخبروا عن أمراضكم وأدويتكم. يتحقق الفريق من إمكانية تبرعكم."
+    },
+    {
+      "fr": "Le don est gratuit. N’achetez jamais de sang et ne payez personne pour donner.",
+      "ar": "التبرع مجاني. لا تشتروا الدم أبداً ولا تدفعوا لأي شخص مقابل التبرع."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité du donneur",
+      "ar": "بطاقة هوية المتبرع"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Adresse et horaires du centre de transfusion",
+      "ar": "عنوان وأوقات مركز تحاقن الدم"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Hématologie, centre de transfusion",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

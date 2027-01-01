@@ -1,0 +1,56 @@
+{
+  "titre": "Préparer la consultation",
+  "titre_ar": "التحضير للاستشارة",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 20,
+  "icone": "med",
+  "repere": "D16",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Écrivez ce qui vous inquiète, depuis quand et à quels moments.",
+      "ar": "اكتبوا ما يقلقكم ومنذ متى وفي أي أوقات."
+    },
+    {
+      "fr": "Notez tous les médicaments, avec la dose, même ceux achetés sans ordonnance et les plantes.",
+      "ar": "سجلوا كل الأدوية مع الجرعة، حتى التي اشتُريت دون وصفة والأعشاب."
+    },
+    {
+      "fr": "Choisissez vos trois questions les plus importantes.",
+      "ar": "اختاروا أهم ثلاثة أسئلة لديكم."
+    },
+    {
+      "fr": "À la fin, redites au médecin ce que vous avez compris. Demandez-lui de réexpliquer si ce n’est pas clair.",
+      "ar": "في النهاية، أعيدوا على الطبيب ما فهمتموه واطلبوا منه الشرح مرة أخرى إذا لم يكن واضحاً."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Médicaments ou leurs boîtes",
+      "ar": "الأدوية أو علبها"
+    },
+    {
+      "fr": "Carnet de santé",
+      "ar": "الدفتر الصحي"
+    },
+    {
+      "fr": "Anciennes ordonnances et examens",
+      "ar": "الوصفات والفحوص السابقة"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "questions-consultation",
+    "suivi-symptomes"
+  ],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Pédiatres",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

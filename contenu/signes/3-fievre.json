@@ -1,0 +1,57 @@
+{
+  "titre": "Fièvre et peau",
+  "titre_ar": "الحمى والجلد",
+  "ordre": 3,
+  "signes": [
+    {
+      "repere": "S17",
+      "fr": "Il a moins de 3 mois et 38 °C ou plus",
+      "ar": "عمره أقل من 3 أشهر وحرارته 38 درجة أو أكثر",
+      "conduite": "urg",
+      "source": "OMS, NHS",
+      "specialite": "Urgences, néonatologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S18",
+      "fr": "Il a de la fièvre avec des taches rouges ou violettes qui ne s’effacent pas quand on appuie",
+      "ar": "لديه حمى مع بقع حمراء أو بنفسجية لا تختفي عند الضغط عليها",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences, infectiologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S19",
+      "fr": "Il a de 3 à 6 mois et 39 °C ou plus",
+      "ar": "عمره بين 3 و6 أشهر وحرارته 39 درجة أو أكثر",
+      "conduite": "urg",
+      "source": "NHS",
+      "specialite": "Urgences",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S20",
+      "fr": "Il est très pâle, sa peau est marbrée ou anormalement froide",
+      "ar": "شاحب جداً، أو جلده مرقط أو بارد بشكل غير عادي",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences, réanimation",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S21",
+      "fr": "Il a 38 °C ou plus et suit une chimiothérapie, ou a une maladie du sang ou des défenses",
+      "ar": "حرارته 38 درجة أو أكثر وهو يخضع للعلاج الكيميائي أو مصاب بمرض في الدم أو المناعة",
+      "conduite": "urg",
+      "source": "",
+      "specialite": "Hématologie et oncologie",
+      "statut": "a-valider",
+      "date": ""
+    }
+  ]
+}

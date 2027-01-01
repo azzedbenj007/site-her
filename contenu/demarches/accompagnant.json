@@ -1,0 +1,64 @@
+{
+  "titre": "Rester auprès de mon enfant",
+  "titre_ar": "البقاء بجانب طفلي",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 20,
+  "icone": "med",
+  "repere": "D21",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "La mère peut rester avec un enfant de moins de 5 ans.",
+      "ar": "يمكن للأم البقاء مع طفل عمره أقل من 5 سنوات."
+    },
+    {
+      "fr": "Pour un enfant plus âgé, le médecin donne son avis et la direction autorise. Un lit n’est pas garanti.",
+      "ar": "بالنسبة للطفل الأكبر سناً، يبدي الطبيب رأيه وتمنح الإدارة الترخيص. السرير غير مضمون."
+    },
+    {
+      "fr": "Demandez au service où dormir, vous laver et manger.",
+      "ar": "اسألوا المصلحة عن مكان النوم والاغتسال والأكل."
+    },
+    {
+      "fr": "Si vous devez vous absenter, prévenez l’équipe et laissez un numéro.",
+      "ar": "إذا اضطررتم للغياب، أخبروا الفريق واتركوا رقم هاتف."
+    },
+    {
+      "fr": "Si vous êtes malade, dites-le avant d’entrer dans la chambre.",
+      "ar": "إذا كنتم مرضى، أخبروا الفريق قبل دخول الغرفة."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Votre pièce d’identité",
+      "ar": "بطاقة هويتكم"
+    },
+    {
+      "fr": "Vos affaires et vos médicaments",
+      "ar": "أغراضكم وأدويتكم"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "liste-hospitalisation"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Conditions pour le père ou un autre proche",
+      "ar": "شروط بقاء الأب أو قريب آخر"
+    },
+    {
+      "fr": "Repas de l’accompagnant et frais",
+      "ar": "وجبات المرافق والمصاريف"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 41, 48",
+  "relecteurs": "Chefs de service, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

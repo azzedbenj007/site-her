@@ -1,0 +1,60 @@
+{
+  "titre": "Convulsions",
+  "titre_ar": "تشنجات",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 50,
+  "bouton": true,
+  "repere": "G05",
+  "a_savoir": {
+    "fr": "Son corps se raidit ou est secoué de mouvements qu’il ne contrôle pas. Regardez l’heure tout de suite.",
+    "ar": "يتصلب جسمه أو يهتز بحركات لا يتحكم فيها. انظروا إلى الساعة فوراً."
+  },
+  "etapes": [
+    {
+      "fr": "Appelez le 141 si c’est la première fois, si cela dure plus de 5 minutes, si cela recommence ou s’il respire mal.",
+      "ar": "اتصلوا بالرقم 141 إذا كانت المرة الأولى، أو دامت أكثر من 5 دقائق، أو تكررت، أو كان يتنفس بصعوبة."
+    },
+    {
+      "fr": "Écartez les objets dangereux et protégez sa tête.",
+      "ar": "أبعدوا الأشياء الخطرة واحموا رأسه."
+    },
+    {
+      "fr": "Si un médecin vous a donné un traitement pour les crises, donnez-le comme il l’a indiqué.",
+      "ar": "إذا وصف لكم الطبيب علاجاً للنوبات، أعطوه حسب تعليماته."
+    },
+    {
+      "fr": "Dès que les mouvements s’arrêtent, tournez-le sur le côté et vérifiez qu’il respire.",
+      "ar": "بمجرد توقف الحركات، ضعوه على جنبه وتأكدوا أنه يتنفس."
+    },
+    {
+      "fr": "Restez avec lui jusqu’à ce qu’il soit bien réveillé.",
+      "ar": "ابقوا معه حتى يستيقظ تماماً."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne mettez rien dans sa bouche : ni doigt, ni cuillère, ni eau.",
+      "ar": "لا تضعوا شيئاً في فمه: لا إصبع ولا ملعقة ولا ماء."
+    },
+    {
+      "fr": "Ne le tenez pas de force.",
+      "ar": "لا تمسكوه بالقوة."
+    },
+    {
+      "fr": "Ne le mettez pas dans un bain froid.",
+      "ar": "لا تضعوه في حمام بارد."
+    }
+  ],
+  "ensuite": {
+    "fr": "Une première convulsion doit toujours être vue aux urgences, même si elle est terminée.",
+    "ar": "يجب دائماً فحص أول تشنج بالمستعجلات، حتى لو انتهى."
+  },
+  "source": "NHS",
+  "specialite": "Urgences, neurologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

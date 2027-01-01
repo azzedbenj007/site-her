@@ -1,0 +1,49 @@
+{
+  "titre": "J’ai peur pour la sécurité d’un enfant",
+  "titre_ar": "أخاف على سلامة طفل",
+  "publie": false,
+  "groupe": "urgence",
+  "ordre": 900,
+  "icone": "urg",
+  "repere": "D32",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "En danger immédiat, mettez l’enfant à l’abri et appelez la police.",
+      "ar": "في حالة خطر فوري، أبعدوا الطفل إلى مكان آمن واتصلوا بالشرطة."
+    },
+    {
+      "fr": "À l’hôpital, demandez à parler seul à un médecin ou à l’assistante sociale.",
+      "ar": "في المستشفى، اطلبوا التحدث على انفراد مع طبيب أو مساعدة اجتماعية."
+    },
+    {
+      "fr": "L’enfant est soigné et écouté. Ne lui faites pas répéter son récit.",
+      "ar": "يُعالج الطفل ويُستمع إليه. لا تجعلوه يكرر روايته."
+    },
+    {
+      "fr": "Le médecin note les blessures et explique les suites possibles.",
+      "ar": "يسجل الطبيب الإصابات ويشرح الخطوات الممكنة."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Existence d’une unité de prise en charge, responsable et téléphone",
+      "ar": "وجود وحدة للتكفل والمسؤول والهاتف"
+    },
+    {
+      "fr": "Numéros nationaux à afficher et règles de signalement",
+      "ar": "الأرقام الوطنية الواجب عرضها وقواعد التبليغ"
+    }
+  ],
+  "source": "À préciser",
+  "relecteurs": "Direction, urgences, assistance sociale",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

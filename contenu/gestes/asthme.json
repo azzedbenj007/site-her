@@ -1,0 +1,48 @@
+{
+  "titre": "Crise d’asthme",
+  "titre_ar": "نوبة ربو",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 80,
+  "bouton": false,
+  "repere": "G08",
+  "a_savoir": {
+    "fr": "Il siffle, tousse et manque d’air.",
+    "ar": "صدره يصفر ويسعل وينقصه الهواء."
+  },
+  "etapes": [
+    {
+      "fr": "Asseyez-le, le dos droit, et rassurez-le.",
+      "ar": "أجلسوه وظهره مستقيم وطمئنوه."
+    },
+    {
+      "fr": "Donnez son médicament de secours avec la chambre d’inhalation, comme le prévoit son ordonnance.",
+      "ar": "أعطوه بخاخ النجدة مع غرفة الاستنشاق حسب وصفته."
+    },
+    {
+      "fr": "Appelez le 141 s’il ne va pas mieux, n’arrive plus à parler, s’épuise ou devient bleu, ou s’il n’a pas de médicament.",
+      "ar": "اتصلوا بالرقم 141 إذا لم يتحسن، أو عجز عن الكلام، أو أُنهك، أو ازرقّ لونه، أو لم يكن لديه دواء."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne l’allongez pas.",
+      "ar": "لا تمددوه."
+    },
+    {
+      "fr": "Ne lui donnez pas le médicament d’une autre personne sans avis médical.",
+      "ar": "لا تعطوه دواء شخص آخر دون رأي طبي."
+    }
+  ],
+  "ensuite": {
+    "fr": "Consultez le jour même après une crise, même si elle est passée.",
+    "ar": "استشيروا الطبيب في نفس اليوم بعد النوبة، حتى لو انتهت."
+  },
+  "source": "ERC 2025",
+  "specialite": "Pneumologie, urgences",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

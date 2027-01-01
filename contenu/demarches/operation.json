@@ -1,0 +1,55 @@
+{
+  "titre": "Mon enfant va être opéré",
+  "titre_ar": "طفلي سيخضع لعملية جراحية",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 30,
+  "icone": "chir",
+  "repere": "D05",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Le médecin vous explique l’opération, ses risques et les autres solutions. Posez toutes vos questions.",
+      "ar": "يشرح لكم الطبيب العملية ومخاطرها والحلول الأخرى. اطرحوا كل أسئلتكم."
+    },
+    {
+      "fr": "Le père, la mère ou le représentant légal donne son accord par écrit, sur le formulaire de l’hôpital.",
+      "ar": "يوقع الأب أو الأم أو الممثل القانوني موافقة كتابية على مطبوع المستشفى."
+    },
+    {
+      "fr": "Avant l’anesthésie, signalez les allergies, un rhume, une fièvre ou une réaction à une anesthésie passée.",
+      "ar": "قبل التخدير، أخبروا عن الحساسية أو الزكام أو الحمى أو أي رد فعل سابق على التخدير."
+    },
+    {
+      "fr": "Respectez exactement les consignes de jeûne données par l’équipe.",
+      "ar": "احترموا بدقة تعليمات الصيام التي يقدمها الفريق."
+    },
+    {
+      "fr": "En urgence, si le délai est trop court, les médecins peuvent opérer sans attendre l’accord écrit.",
+      "ar": "في الحالات المستعجلة، إذا كان الوقت ضيقاً، يمكن للأطباء إجراء العملية دون انتظار الموافقة الكتابية."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité du parent qui signe",
+      "ar": "بطاقة هوية الوالد الموقع"
+    },
+    {
+      "fr": "Radios, analyses et consignes reçues",
+      "ar": "صور الأشعة والتحاليل والتعليمات"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "fiche-enfant"
+  ],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Chirurgie, anesthésie, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "titre": "Produit dans l’œil ou œil blessé",
+  "titre_ar": "مادة في العين أو إصابة بالعين",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 140,
+  "bouton": false,
+  "repere": "G14",
+  "a_savoir": {
+    "fr": "Produit dans l’œil : rincez tout de suite, avant même d’appeler.",
+    "ar": "مادة في العين: اشطفوا فوراً، حتى قبل الاتصال."
+  },
+  "etapes": [
+    {
+      "fr": "Penchez sa tête du côté de l’œil touché et gardez les paupières ouvertes.",
+      "ar": "أميلوا رأسه نحو جهة العين المصابة وأبقوا الجفون مفتوحة."
+    },
+    {
+      "fr": "Faites couler de l’eau propre et tiède pendant 20 minutes, sans toucher l’autre œil.",
+      "ar": "مرروا ماءً نظيفاً فاتراً لمدة 20 دقيقة دون أن يصل إلى العين الأخرى."
+    },
+    {
+      "fr": "Appelez le centre antipoison au 0801 000 180 et gardez l’emballage.",
+      "ar": "اتصلوا بمركز محاربة التسمم على الرقم ⁦0801 000 180⁩ واحتفظوا بالعبوة."
+    },
+    {
+      "fr": "Si un objet est planté, couvrez l’œil sans appuyer.",
+      "ar": "إذا انغرس جسم في العين، غطوها دون ضغط."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le laissez pas se frotter l’œil.",
+      "ar": "لا تتركوه يفرك عينه."
+    },
+    {
+      "fr": "N’enlevez pas un objet planté et ne mettez aucun autre produit.",
+      "ar": "لا تنزعوا جسماً مغروساً ولا تضعوا أي مادة أخرى."
+    }
+  ],
+  "ensuite": {
+    "fr": "Allez toujours aux urgences après le rinçage.",
+    "ar": "توجهوا دائماً إلى المستعجلات بعد الشطف."
+  },
+  "source": "NHS, ERC 2025",
+  "specialite": "Ophtalmologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

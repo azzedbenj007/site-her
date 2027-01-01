@@ -1,0 +1,52 @@
+{
+  "titre": "Piqûre de scorpion",
+  "titre_ar": "لدغة عقرب",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 180,
+  "bouton": false,
+  "repere": "G18",
+  "a_savoir": {
+    "fr": "Un enfant piqué doit toujours être vu en urgence, même s’il va bien.",
+    "ar": "يجب دائماً فحص الطفل الملدوغ على وجه الاستعجال، حتى لو بدا بخير."
+  },
+  "etapes": [
+    {
+      "fr": "Calmez-le et limitez ses mouvements.",
+      "ar": "هدئوه وقللوا من حركته."
+    },
+    {
+      "fr": "Enlevez les bagues et les bracelets près de la piqûre.",
+      "ar": "انزعوا الخواتم والأساور القريبة من مكان اللدغة."
+    },
+    {
+      "fr": "Notez l’heure de la piqûre.",
+      "ar": "سجلوا ساعة اللدغة."
+    },
+    {
+      "fr": "Allez tout de suite aux urgences les plus proches. Appelez le 141 s’il transpire beaucoup, vomit, respire mal ou somnole.",
+      "ar": "توجهوا فوراً إلى أقرب مستعجلات. اتصلوا بالرقم 141 إذا تعرق كثيراً أو تقيأ أو تنفس بصعوبة أو نعس."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne posez pas de garrot. N’incisez pas, n’aspirez pas et ne brûlez pas la peau.",
+      "ar": "لا تربطوا الطرف. لا تشرطوا الجلد ولا تمصوا السم ولا تكووا المكان."
+    },
+    {
+      "fr": "Ne mettez ni glace ni remède traditionnel.",
+      "ar": "لا تضعوا ثلجاً ولا وصفات تقليدية."
+    }
+  ],
+  "ensuite": {
+    "fr": "Le centre antipoison répond au 0801 000 180.",
+    "ar": "يجيبكم مركز محاربة التسمم على الرقم ⁦0801 000 180⁩."
+  },
+  "source": "CAPM",
+  "specialite": "Urgences, toxicologie, réanimation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

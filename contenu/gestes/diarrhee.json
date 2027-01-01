@@ -1,0 +1,52 @@
+{
+  "titre": "Diarrhée ou vomissements",
+  "titre_ar": "إسهال أو تقيؤ",
+  "publie": true,
+  "groupe": "maladie",
+  "ordre": 240,
+  "bouton": false,
+  "repere": "G24",
+  "a_savoir": {
+    "fr": "Le danger est le manque d’eau, surtout chez un bébé.",
+    "ar": "الخطر هو فقدان الماء، خاصة لدى الرضيع."
+  },
+  "etapes": [
+    {
+      "fr": "Donnez une solution de réhydratation orale (SRO), préparée comme indiqué sur le sachet, par petites quantités et souvent.",
+      "ar": "أعطوه محلول الإماهة الفموي المحضر حسب تعليمات الكيس، بكميات صغيرة ومتكررة."
+    },
+    {
+      "fr": "S’il vomit, attendez 10 minutes, puis recommencez plus lentement.",
+      "ar": "إذا تقيأ، انتظروا 10 دقائق ثم أعيدوا ببطء أكثر."
+    },
+    {
+      "fr": "Continuez l’allaitement et son alimentation habituelle.",
+      "ar": "واصلوا الرضاعة وتغذيته المعتادة."
+    },
+    {
+      "fr": "Lavez-vous les mains après chaque change.",
+      "ar": "اغسلوا أيديكم بعد كل تغيير للحفاض."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne donnez pas de sodas ni de jus très sucrés.",
+      "ar": "لا تعطوه المشروبات الغازية أو العصائر المحلاة."
+    },
+    {
+      "fr": "Ne donnez aucun médicament contre la diarrhée sans avis médical.",
+      "ar": "لا تعطوه أي دواء ضد الإسهال دون رأي طبي."
+    }
+  ],
+  "ensuite": {
+    "fr": "Venez s’il a la bouche sèche, les yeux creux, somnole, n’urine presque plus, vomit tout ou a du sang dans les selles.",
+    "ar": "توجهوا إلى المستعجلات إذا كان فمه جافاً أو عيناه غائرتين أو نعس أو كاد لا يتبول أو تقيأ كل شيء أو كان في برازه دم."
+  },
+  "source": "OMS",
+  "specialite": "Gastro-entérologie, pédiatrie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

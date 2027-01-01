@@ -1,0 +1,52 @@
+{
+  "titre": "Choc à la tête",
+  "titre_ar": "ضربة على الرأس",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 120,
+  "bouton": false,
+  "repere": "G12",
+  "a_savoir": {
+    "fr": "Appelez le 141 s’il est inconscient, somnole, convulse, voit mal, ou si du sang ou un liquide clair coule du nez ou de l’oreille.",
+    "ar": "اتصلوا بالرقم 141 إذا فقد وعيه أو نعس أو تشنج أو ضعفت رؤيته، أو سال دم أو سائل شفاف من أنفه أو أذنه."
+  },
+  "etapes": [
+    {
+      "fr": "Gardez-le au calme, assis ou allongé.",
+      "ar": "أبقوه هادئاً، جالساً أو ممدداً."
+    },
+    {
+      "fr": "S’il saigne, appuyez doucement avec un linge propre.",
+      "ar": "إذا كان ينزف، اضغطوا بلطف بقماش نظيف."
+    },
+    {
+      "fr": "Posez du froid entouré d’un linge sur la bosse, quelques minutes.",
+      "ar": "ضعوا شيئاً بارداً ملفوفاً بقماش على التورم لبضع دقائق."
+    },
+    {
+      "fr": "Surveillez-le pendant 48 heures : réveil, parole, marche, vomissements.",
+      "ar": "راقبوه لمدة 48 ساعة: الاستيقاظ والكلام والمشي والتقيؤ."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le bougez pas s’il est inconscient ou a mal au cou, sauf danger immédiat.",
+      "ar": "لا تحركوه إذا كان فاقد الوعي أو يشعر بألم في الرقبة، إلا عند خطر فوري."
+    },
+    {
+      "fr": "Ne lui donnez pas d’aspirine.",
+      "ar": "لا تعطوه الأسبرين."
+    }
+  ],
+  "ensuite": {
+    "fr": "Allez aux urgences s’il a moins de 1 an, est tombé de plus d’un mètre, a perdu connaissance, vomit, a une grosse bosse ou n’est pas comme d’habitude.",
+    "ar": "توجهوا إلى المستعجلات إذا كان عمره أقل من سنة، أو سقط من علو يفوق متراً، أو فقد وعيه، أو تقيأ، أو لديه تورم كبير، أو لم يكن كعادته."
+  },
+  "source": "NHS",
+  "specialite": "Urgences chirurgicales, neurologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

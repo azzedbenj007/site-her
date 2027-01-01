@@ -1,0 +1,44 @@
+{
+  "titre": "Saignement du nez",
+  "titre_ar": "نزيف الأنف",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 150,
+  "bouton": false,
+  "repere": "G15",
+  "a_savoir": {
+    "fr": "Le plus souvent, ce n’est pas grave.",
+    "ar": "في أغلب الأحيان، الأمر ليس خطيراً."
+  },
+  "etapes": [
+    {
+      "fr": "Asseyez-le, la tête penchée en avant. Il respire par la bouche.",
+      "ar": "أجلسوه ورأسه مائل إلى الأمام، ويتنفس من فمه."
+    },
+    {
+      "fr": "Pincez la partie molle du nez pendant 10 minutes sans relâcher.",
+      "ar": "اضغطوا على الجزء اللين من الأنف لمدة 10 دقائق دون توقف."
+    },
+    {
+      "fr": "S’il saigne encore, recommencez 10 minutes.",
+      "ar": "إذا استمر النزيف، أعيدوا العملية 10 دقائق."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne penchez pas sa tête en arrière et ne l’allongez pas.",
+      "ar": "لا تميلوا رأسه إلى الخلف ولا تمددوه."
+    }
+  ],
+  "ensuite": {
+    "fr": "Allez aux urgences si le saignement dure plus de 20 minutes, est très abondant, suit un choc à la tête, ou si l’enfant a moins de 2 ans ou une maladie du sang.",
+    "ar": "توجهوا إلى المستعجلات إذا دام النزيف أكثر من 20 دقيقة، أو كان غزيراً، أو تلا ضربة على الرأس، أو كان عمر الطفل أقل من سنتين أو لديه مرض في الدم."
+  },
+  "source": "NHS",
+  "specialite": "ORL, hématologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "titre": "Accidents",
+  "titre_ar": "الحوادث",
+  "ordre": 6,
+  "signes": [
+    {
+      "repere": "S35",
+      "fr": "Il a pu avaler un médicament, un produit ménager ou une plante",
+      "ar": "ربما ابتلع دواءً أو مادة منزلية أو نبتة",
+      "conduite": "urg",
+      "source": "CAPM, NHS",
+      "specialite": "Urgences, toxicologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S36",
+      "fr": "Il a été piqué par un scorpion ou mordu par un serpent",
+      "ar": "لدغته عقرب أو عضته أفعى",
+      "conduite": "urg",
+      "source": "CAPM",
+      "specialite": "Urgences, toxicologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S37",
+      "fr": "Il saigne beaucoup, a une brûlure étendue ou un membre déformé",
+      "ar": "ينزف بشدة أو لديه حرق واسع أو طرف مشوه",
+      "conduite": "141",
+      "source": "ERC 2025, NHS",
+      "specialite": "Urgences chirurgicales, orthopédie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S38",
+      "fr": "Il a pu avaler une pile bouton ou des aimants, même s’il va bien",
+      "ar": "ربما ابتلع بطارية زرية أو مغناطيسات، حتى لو بدا بخير",
+      "conduite": "urg",
+      "source": "Centres antipoison (États-Unis)",
+      "specialite": "Urgences, chirurgie, ORL",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S39",
+      "fr": "Il est tombé de plus d’un mètre, ou du sang ou un liquide clair coule de son nez ou de son oreille après un choc",
+      "ar": "سقط من علو يفوق متراً، أو سال دم أو سائل شفاف من أنفه أو أذنه بعد صدمة",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences chirurgicales",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S40",
+      "fr": "Il a failli se noyer, même s’il semble aller mieux",
+      "ar": "كاد أن يغرق، حتى لو بدا أفضل",
+      "conduite": "141",
+      "source": "ERC 2025",
+      "specialite": "Urgences, réanimation",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S41",
+      "fr": "Il a reçu une décharge électrique",
+      "ar": "تعرض لصعقة كهربائية",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Urgences",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S42",
+      "fr": "Il a reçu un produit dans l’œil, ou son œil est blessé",
+      "ar": "دخلت مادة في عينه أو أصيبت عينه",
+      "conduite": "urg",
+      "source": "NHS",
+      "specialite": "Ophtalmologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S43",
+      "fr": "Il a été mordu ou griffé par un chien, un chat ou un autre animal",
+      "ar": "عضه أو خدشه كلب أو قط أو حيوان آخر",
+      "conduite": "urg",
+      "source": "OMS (rage)",
+      "specialite": "Urgences, infectiologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S44",
+      "fr": "Il a respiré de la fumée ou le gaz d’un chauffe-eau ou d’un brasero",
+      "ar": "استنشق دخاناً أو غاز سخان الماء أو المجمر",
+      "conduite": "141",
+      "source": "",
+      "specialite": "Urgences, toxicologie",
+      "statut": "a-valider",
+      "date": ""
+    }
+  ]
+}

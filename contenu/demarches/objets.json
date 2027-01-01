@@ -1,0 +1,41 @@
+{
+  "titre": "Objets de valeur et objets perdus",
+  "titre_ar": "الأشياء الثمينة والمفقودات",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 60,
+  "icone": "med",
+  "repere": "D23",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Ne gardez à l’hôpital ni bijoux ni grosse somme d’argent. Vous êtes responsable de ce que vous gardez.",
+      "ar": "لا تحتفظوا في المستشفى بالحلي أو بمبالغ كبيرة. أنتم مسؤولون عما تحتفظون به."
+    },
+    {
+      "fr": "Si l’enfant arrive inconscient, ses affaires sont notées sur une liste devant témoins. Demandez cette liste.",
+      "ar": "إذا وصل الطفل فاقداً للوعي، تُسجل أغراضه في لائحة أمام شهود. اطلبوا هذه اللائحة."
+    },
+    {
+      "fr": "Pour un objet perdu, prévenez vite le service et l’accueil. Décrivez l’objet, le lieu et l’heure.",
+      "ar": "عند ضياع شيء، أخبروا بسرعة المصلحة والاستقبال مع وصف الشيء والمكان والساعة."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Lieu où sont gardés les objets trouvés",
+      "ar": "مكان حفظ الأشياء التي عُثر عليها"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 45, 69, 70",
+  "relecteurs": "Direction, accueil",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "titre": "Fièvre",
+  "titre_ar": "حمى",
+  "publie": true,
+  "groupe": "maladie",
+  "ordre": 230,
+  "bouton": false,
+  "repere": "G23",
+  "a_savoir": {
+    "fr": "Son état général compte plus que le chiffre. Cherchez les signes d’alerte ci-dessus.",
+    "ar": "حالته العامة أهم من درجة الحرارة. ابحثوا عن علامات الخطر أعلاه."
+  },
+  "etapes": [
+    {
+      "fr": "Prenez sa température avec un thermomètre.",
+      "ar": "قيسوا حرارته بميزان الحرارة."
+    },
+    {
+      "fr": "Habillez-le légèrement et gardez la pièce à une température agréable.",
+      "ar": "ألبسوه ملابس خفيفة وحافظوا على حرارة معتدلة في الغرفة."
+    },
+    {
+      "fr": "Proposez-lui souvent à boire ou le sein.",
+      "ar": "قدموا له الشراب أو الثدي باستمرار."
+    },
+    {
+      "fr": "S’il est gêné, demandez au médecin ou au pharmacien le médicament et la dose pour son poids.",
+      "ar": "إذا كان منزعجاً، اسألوا الطبيب أو الصيدلي عن الدواء والجرعة حسب وزنه."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne lui donnez pas d’aspirine.",
+      "ar": "لا تعطوه الأسبرين."
+    },
+    {
+      "fr": "Pas de bain froid, d’alcool ou de vinaigre sur la peau.",
+      "ar": "لا حمام بارد ولا كحول ولا خل على الجلد."
+    },
+    {
+      "fr": "Ne le couvrez pas trop.",
+      "ar": "لا تفرطوا في تغطيته."
+    }
+  ],
+  "ensuite": {
+    "fr": "Venez aux urgences s’il a moins de 3 mois et 38 °C ou plus, de 3 à 6 mois et 39 °C ou plus, ou un signe d’alerte.",
+    "ar": "توجهوا إلى المستعجلات إذا كان عمره أقل من 3 أشهر وحرارته 38 درجة أو أكثر، أو بين 3 و6 أشهر وحرارته 39 درجة أو أكثر، أو ظهرت علامة خطر."
+  },
+  "source": "NHS",
+  "specialite": "Urgences, pédiatrie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

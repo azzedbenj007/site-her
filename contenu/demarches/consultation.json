@@ -1,0 +1,61 @@
+{
+  "titre": "Obtenir une consultation",
+  "titre_ar": "الحصول على استشارة طبية",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 10,
+  "icone": "med",
+  "repere": "D02",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez une lettre d’orientation à votre médecin ou au centre de santé.",
+      "ar": "اطلبوا رسالة توجيه من طبيبكم أو من المركز الصحي."
+    },
+    {
+      "fr": "Prenez rendez-vous auprès du bureau des rendez-vous ou du standard.",
+      "ar": "خذوا موعداً لدى مكتب المواعيد أو عبر الهاتف."
+    },
+    {
+      "fr": "Le jour même, présentez-vous à l’accueil avec le rendez-vous et vos papiers.",
+      "ar": "في يوم الموعد، توجهوا إلى الاستقبال مع الموعد والوثائق."
+    },
+    {
+      "fr": "En sortant, gardez l’ordonnance et prenez le rendez-vous suivant si le médecin le demande.",
+      "ar": "عند الخروج، احتفظوا بالوصفة وخذوا الموعد التالي إذا طلبه الطبيب."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Lettre du médecin",
+      "ar": "رسالة الطبيب"
+    },
+    {
+      "fr": "Carnet de santé, analyses et radios",
+      "ar": "الدفتر الصحي والتحاليل وصور الأشعة"
+    },
+    {
+      "fr": "Pièce d’identité et assurance maladie",
+      "ar": "بطاقة الهوية والتأمين الصحي"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "fiche-enfant",
+    "questions-consultation"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Horaires et mode de prise de rendez-vous",
+      "ar": "أوقات وطريقة أخذ المواعيد"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Consultations, admissions",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

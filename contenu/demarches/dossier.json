@@ -1,0 +1,56 @@
+{
+  "titre": "Demander une copie du dossier médical ou un certificat",
+  "titre_ar": "طلب نسخة من الملف الطبي أو شهادة",
+  "publie": true,
+  "groupe": "papiers",
+  "ordre": 10,
+  "icone": "exam",
+  "repere": "D11",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Remplissez et signez une demande écrite. Seuls le représentant légal ou le médecin traitant peuvent la faire pour un enfant.",
+      "ar": "املؤوا ووقعوا طلباً كتابياً. لا يمكن تقديمه عن طفل إلا من طرف الممثل القانوني أو الطبيب المعالج."
+    },
+    {
+      "fr": "Déposez-la à l’hôpital avec les justificatifs et gardez une copie.",
+      "ar": "ضعوه بالمستشفى مع الوثائق المثبتة واحتفظوا بنسخة."
+    },
+    {
+      "fr": "L’hôpital peut remettre un résumé ou une copie du dossier.",
+      "ar": "يمكن للمستشفى تسليم ملخص أو نسخة من الملف."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Demande écrite signée",
+      "ar": "طلب كتابي موقع"
+    },
+    {
+      "fr": "Copie de la pièce d’identité",
+      "ar": "نسخة من بطاقة الهوية"
+    },
+    {
+      "fr": "Document prouvant le lien avec l’enfant",
+      "ar": "وثيقة تثبت العلاقة بالطفل"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "demande-dossier"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Lieu de dépôt, délai et frais éventuels",
+      "ar": "مكان الإيداع والأجل والمصاريف المحتملة"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Archives médicales, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "titre": "Brûlure",
+  "titre_ar": "حرق",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 100,
+  "bouton": true,
+  "repere": "G10",
+  "a_savoir": {
+    "fr": "Électricité : coupez le courant avant de toucher l’enfant. Produit chimique : enlevez les vêtements touchés, rincez longtemps à l’eau et appelez le 141.",
+    "ar": "الكهرباء: اقطعوا التيار قبل لمس الطفل. مادة كيميائية: انزعوا الملابس الملوثة، اشطفوا طويلاً بالماء واتصلوا بالرقم 141."
+  },
+  "etapes": [
+    {
+      "fr": "Éloignez l’enfant de la chaleur.",
+      "ar": "أبعدوا الطفل عن مصدر الحرارة."
+    },
+    {
+      "fr": "Faites couler de l’eau fraîche, pas glacée, sur la brûlure pendant 20 minutes.",
+      "ar": "ضعوا الحرق تحت ماء الصنبور البارد، غير المثلج، لمدة 20 دقيقة."
+    },
+    {
+      "fr": "Enlevez les vêtements, la couche et les bijoux autour de la brûlure. Laissez ce qui colle à la peau.",
+      "ar": "انزعوا الملابس والحفاض والحلي حول الحرق. اتركوا ما هو ملتصق بالجلد."
+    },
+    {
+      "fr": "Gardez le reste du corps au chaud : un petit enfant se refroidit vite.",
+      "ar": "حافظوا على دفء باقي الجسم: الطفل الصغير يبرد بسرعة."
+    },
+    {
+      "fr": "Posez dessus un film alimentaire propre, sans l’enrouler, ou un linge propre et sec.",
+      "ar": "ضعوا فوقه غلافاً بلاستيكياً غذائياً نظيفاً دون لفه، أو قماشاً نظيفاً وجافاً."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ni dentifrice, ni beurre, ni huile, ni miel, ni crème, ni glace.",
+      "ar": "لا معجون أسنان ولا زبدة ولا زيت ولا عسل ولا مرهم ولا ثلج."
+    },
+    {
+      "fr": "Ne percez pas les cloques.",
+      "ar": "لا تفقؤوا الفقاعات."
+    }
+  ],
+  "ensuite": {
+    "fr": "Allez aux urgences si c’est un bébé ou un petit enfant, si la brûlure est plus grande que sa main, blanche ou noire, sur le visage, les mains, les pieds, une articulation, les fesses ou les parties intimes, ou due à l’électricité ou à un produit chimique. Appelez le 141 si elle est très étendue ou s’il respire mal.",
+    "ar": "توجهوا إلى المستعجلات إذا كان رضيعاً أو طفلاً صغيراً، أو إذا كان الحرق أكبر من كف يده، أو أبيض أو أسود، أو على الوجه أو اليدين أو القدمين أو مفصل أو المؤخرة أو الأعضاء التناسلية، أو بسبب الكهرباء أو مادة كيميائية. اتصلوا بالرقم 141 إذا كان واسعاً جداً أو كان يتنفس بصعوبة."
+  },
+  "source": "NHS, ERC 2025",
+  "specialite": "Urgences chirurgicales",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

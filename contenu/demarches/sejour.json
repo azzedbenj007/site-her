@@ -1,0 +1,49 @@
+{
+  "titre": "Pendant le séjour",
+  "titre_ar": "أثناء الإقامة بالمستشفى",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 40,
+  "icone": "med",
+  "repere": "D06",
+  "numeroter": false,
+  "etapes": [
+    {
+      "fr": "Lavez-vous les mains en entrant et en sortant de la chambre.",
+      "ar": "اغسلوا أيديكم عند دخول الغرفة والخروج منها."
+    },
+    {
+      "fr": "Ne donnez ni nourriture ni médicament sans l’accord de l’équipe.",
+      "ar": "لا تعطوا طعاماً أو دواءً دون موافقة الفريق."
+    },
+    {
+      "fr": "Ne touchez pas aux appareils ni aux prises d’oxygène.",
+      "ar": "لا تلمسوا الأجهزة ولا مآخذ الأكسجين."
+    },
+    {
+      "fr": "Ne fumez pas dans l’hôpital.",
+      "ar": "لا تدخنوا داخل المستشفى."
+    },
+    {
+      "fr": "Ne photographiez pas les autres enfants.",
+      "ar": "لا تصوروا الأطفال الآخرين."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Heures de visite",
+      "ar": "أوقات الزيارة"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Chefs de service, hygiène",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

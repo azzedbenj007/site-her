@@ -1,0 +1,60 @@
+{
+  "titre": "Papiers pour l’école ou pour l’employeur",
+  "titre_ar": "وثائق للمدرسة أو للمشغل",
+  "publie": true,
+  "groupe": "papiers",
+  "ordre": 20,
+  "icone": "exam",
+  "repere": "D27",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Demandez le document avant de quitter le service : c’est plus simple qu’après.",
+      "ar": "اطلبوا الوثيقة قبل مغادرة المصلحة: ذلك أسهل من طلبها لاحقاً."
+    },
+    {
+      "fr": "Dites à quoi il sert : absence à l’école, sport, cantine, présence d’un parent.",
+      "ar": "وضحوا الغرض منها: الغياب عن المدرسة أو الرياضة أو المطعم أو حضور أحد الوالدين."
+    },
+    {
+      "fr": "L’école n’a pas besoin du diagnostic. Donnez seulement les dates et les précautions utiles.",
+      "ar": "لا تحتاج المدرسة إلى التشخيص. قدموا فقط التواريخ والاحتياطات اللازمة."
+    },
+    {
+      "fr": "Pour une longue absence, parlez à l’école de la suite des cours.",
+      "ar": "في حالة غياب طويل، تحدثوا مع المدرسة عن متابعة الدروس."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Pièce d’identité du parent",
+      "ar": "بطاقة هوية أحد الوالدين"
+    },
+    {
+      "fr": "Dates du séjour ou de la consultation",
+      "ar": "تواريخ الإقامة أو الاستشارة"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "demande-dossier"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Bureau qui délivre les attestations",
+      "ar": "المكتب الذي يسلم الشواهد"
+    },
+    {
+      "fr": "Classe à l’hôpital, si elle existe",
+      "ar": "قسم دراسي بالمستشفى إن وُجد"
+    }
+  ],
+  "source": "Conseil pratique, à confirmer",
+  "relecteurs": "Direction, pédiatres",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

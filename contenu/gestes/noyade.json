@@ -1,0 +1,48 @@
+{
+  "titre": "Noyade",
+  "titre_ar": "غرق",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 90,
+  "bouton": false,
+  "repere": "G09",
+  "a_savoir": {
+    "fr": "Sortez-le de l’eau sans vous mettre en danger.",
+    "ar": "أخرجوه من الماء دون تعريض أنفسكم للخطر."
+  },
+  "etapes": [
+    {
+      "fr": "Faites appeler le 141. Si vous êtes seul, appelez en haut-parleur et commencez tout de suite.",
+      "ar": "اطلبوا من شخص الاتصال بالرقم 141. إذا كنتم وحدكم، اتصلوا بمكبر الصوت وابدؤوا فوراً."
+    },
+    {
+      "fr": "S’il ne respire pas normalement, soufflez 5 fois, puis alternez 30 pressions et 2 souffles.",
+      "ar": "إذا لم يتنفس بشكل طبيعي، انفخوا 5 مرات، ثم تناوبوا بين 30 ضغطة ونفختين."
+    },
+    {
+      "fr": "S’il respire, couchez-le sur le côté.",
+      "ar": "إذا كان يتنفس، ضعوه على جنبه."
+    },
+    {
+      "fr": "Enlevez les vêtements mouillés, séchez-le et couvrez-le.",
+      "ar": "انزعوا الملابس المبللة وجففوه وغطوه."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "N’appuyez pas sur son ventre et ne le pendez pas par les pieds pour faire sortir l’eau.",
+      "ar": "لا تضغطوا على بطنه ولا تعلقوه من قدميه لإخراج الماء."
+    }
+  ],
+  "ensuite": {
+    "fr": "Il doit toujours être examiné à l’hôpital, même s’il semble bien.",
+    "ar": "يجب دائماً فحصه بالمستشفى، حتى لو بدا بخير."
+  },
+  "source": "ERC et RCUK 2025",
+  "specialite": "Urgences, réanimation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

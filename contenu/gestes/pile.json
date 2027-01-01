@@ -1,0 +1,56 @@
+{
+  "titre": "Pile bouton ou aimants",
+  "titre_ar": "بطارية زرية أو مغناطيسات",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 170,
+  "bouton": false,
+  "repere": "G17",
+  "a_savoir": {
+    "fr": "C’est une urgence même s’il va bien : une pile peut brûler l’intérieur du corps en 2 heures.",
+    "ar": "هذه حالة مستعجلة حتى لو بدا بخير: قد تحرق البطارية الجسم من الداخل خلال ساعتين."
+  },
+  "etapes": [
+    {
+      "fr": "Partez tout de suite aux urgences les plus proches.",
+      "ar": "توجهوا فوراً إلى أقرب مستعجلات."
+    },
+    {
+      "fr": "Appelez le 141 s’il bave, tousse, respire mal ou vomit du sang.",
+      "ar": "اتصلوا بالرقم 141 إذا سال لعابه أو سعل أو تنفس بصعوبة أو تقيأ دماً."
+    },
+    {
+      "fr": "Apportez la même pile, l’emballage ou l’appareil.",
+      "ar": "أحضروا بطارية مماثلة أو العبوة أو الجهاز."
+    },
+    {
+      "fr": "Dites-le dès l’arrivée et donnez l’heure.",
+      "ar": "أخبروا الفريق فور الوصول وحددوا الساعة."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le faites pas vomir.",
+      "ar": "لا تجعلوه يتقيأ."
+    },
+    {
+      "fr": "Ne lui donnez rien à manger ni à boire, sauf avis médical.",
+      "ar": "لا تعطوه طعاماً أو شراباً إلا برأي طبي."
+    },
+    {
+      "fr": "N’essayez pas de retirer une pile coincée dans le nez ou l’oreille.",
+      "ar": "لا تحاولوا إخراج بطارية عالقة في الأنف أو الأذن."
+    }
+  ],
+  "ensuite": {
+    "fr": "Une radio est nécessaire en urgence.",
+    "ar": "يلزم إجراء صورة أشعة على وجه الاستعجال."
+  },
+  "source": "Centres antipoison (États-Unis)",
+  "specialite": "Urgences, chirurgie, ORL",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

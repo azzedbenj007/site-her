@@ -1,0 +1,68 @@
+{
+  "titre": "Mon enfant vient en hôpital de jour",
+  "titre_ar": "طفلي سيأتي إلى مستشفى النهار",
+  "publie": true,
+  "groupe": "examens",
+  "ordre": 50,
+  "icone": "med",
+  "repere": "D18",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "L’enfant arrive le matin et rentre le même jour. La date est fixée par le service.",
+      "ar": "يأتي الطفل صباحاً ويعود في اليوم نفسه. تحدد المصلحة التاريخ."
+    },
+    {
+      "fr": "Suivez les consignes de jeûne et de médicaments données par le service.",
+      "ar": "اتبعوا تعليمات الصيام والأدوية التي قدمتها المصلحة."
+    },
+    {
+      "fr": "Appelez avant de venir si l’enfant a de la fièvre ou un rhume.",
+      "ar": "اتصلوا قبل المجيء إذا كان الطفل مصاباً بالحمى أو الزكام."
+    },
+    {
+      "fr": "Faites les papiers d’admission, puis allez au service.",
+      "ar": "أتموا وثائق القبول ثم توجهوا إلى المصلحة."
+    },
+    {
+      "fr": "Avant de repartir, demandez les signes à surveiller et le numéro à appeler.",
+      "ar": "قبل المغادرة، اسألوا عن العلامات الواجب مراقبتها ورقم الهاتف."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Convocation et ordonnance",
+      "ar": "الاستدعاء والوصفة"
+    },
+    {
+      "fr": "Pièce d’identité du parent",
+      "ar": "بطاقة هوية أحد الوالدين"
+    },
+    {
+      "fr": "Carte, attestation ou numéro d’assuré",
+      "ar": "بطاقة أو شهادة أو رقم التأمين"
+    },
+    {
+      "fr": "Un jouet et un repas, si le service est d’accord",
+      "ar": "لعبة ووجبة إذا وافقت المصلحة"
+    }
+  ],
+  "rubriques": [],
+  "modeles": [
+    "retour-maison"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Services concernés, heure d’arrivée et téléphone",
+      "ar": "المصالح المعنية وساعة الوصول والهاتف"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11), art. 36, 37",
+  "relecteurs": "Hémato-oncologie, services concernés",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

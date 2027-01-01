@@ -1,0 +1,118 @@
+{
+  "titre": "Faire hospitaliser mon enfant (séjour prévu)",
+  "titre_ar": "إدخال طفلي إلى المستشفى (إقامة مبرمجة)",
+  "publie": true,
+  "groupe": "hospitalisation",
+  "ordre": 10,
+  "icone": "med",
+  "repere": "D04",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Un médecin de l’hôpital examine l’enfant et signe une ordonnance d’admission.",
+      "ar": "يفحص طبيب من المستشفى الطفل ويوقع وصفة القبول."
+    },
+    {
+      "fr": "Le père, la mère ou le représentant légal se présente au service d’accueil et d’admission avec cette ordonnance.",
+      "ar": "يتوجه الأب أو الأم أو الممثل القانوني إلى مصلحة الاستقبال والقبول مع هذه الوصفة."
+    },
+    {
+      "fr": "L’hôpital vérifie votre identité et votre couverture médicale, puis vous remet un billet d’entrée.",
+      "ar": "يتحقق المستشفى من هويتكم وتغطيتكم الصحية ثم يسلمكم ورقة الدخول."
+    },
+    {
+      "fr": "Allez au service avec le billet. Signalez les allergies, les traitements et les maladies récentes.",
+      "ar": "توجهوا إلى المصلحة مع ورقة الدخول. أخبروا عن الحساسية والعلاجات والأمراض الأخيرة."
+    },
+    {
+      "fr": "La mère peut rester avec un enfant de moins de 5 ans. Pour un enfant plus âgé, demandez l’avis du médecin : cela dépend de son état et de la place.",
+      "ar": "يمكن للأم البقاء مع طفل عمره أقل من 5 سنوات. بالنسبة للأكبر سناً اسألوا الطبيب: يتوقف ذلك على حالته وعلى توفر المكان."
+    }
+  ],
+  "apporter": [
+    {
+      "fr": "Ordonnance d’admission, convocation ou lettre du médecin",
+      "ar": "وصفة القبول أو الاستدعاء أو رسالة الطبيب"
+    },
+    {
+      "fr": "Pièce d’identité du parent ou du représentant légal",
+      "ar": "بطاقة هوية الوالد أو الممثل القانوني"
+    },
+    {
+      "fr": "Document d’état civil de l’enfant",
+      "ar": "وثيقة الحالة المدنية للطفل"
+    },
+    {
+      "fr": "Carte ou attestation d’assurance maladie",
+      "ar": "بطاقة أو شهادة التأمين الصحي"
+    },
+    {
+      "fr": "Carnet de santé, analyses, radios, traitements",
+      "ar": "الدفتر الصحي والتحاليل والأشعة والعلاجات"
+    }
+  ],
+  "rubriques": [
+    {
+      "titre": "Avant de venir",
+      "titre_ar": "قبل المجيء",
+      "points": [
+        {
+          "fr": "Relisez la convocation : date, heure et consignes de jeûne.",
+          "ar": "راجعوا الاستدعاء: التاريخ والساعة وتعليمات الصيام."
+        },
+        {
+          "fr": "Prévenez le service si l’enfant a de la fièvre, tousse ou a été en contact avec une maladie contagieuse.",
+          "ar": "أخبروا المصلحة إذا كان الطفل مصاباً بالحمى أو السعال أو خالط مريضاً بمرض معدٍ."
+        },
+        {
+          "fr": "Expliquez à l’enfant, avec des mots simples, ce qui va se passer.",
+          "ar": "اشرحوا للطفل بكلمات بسيطة ما سيحدث."
+        }
+      ]
+    },
+    {
+      "titre": "Dans le sac de l’enfant",
+      "titre_ar": "في حقيبة الطفل",
+      "points": [
+        {
+          "fr": "Pyjama, sous-vêtements et chaussons",
+          "ar": "بيجاما وملابس داخلية وخف"
+        },
+        {
+          "fr": "Brosse à dents, savon et serviette",
+          "ar": "فرشاة أسنان وصابون ومنشفة"
+        },
+        {
+          "fr": "Couches et biberon pour un bébé",
+          "ar": "حفاضات ورضّاعة للرضيع"
+        },
+        {
+          "fr": "Son jouet ou doudou préféré, propre",
+          "ar": "لعبته المفضلة، نظيفة"
+        },
+        {
+          "fr": "Laissez à la maison les bijoux, l’argent et les objets de valeur.",
+          "ar": "اتركوا في البيت الحلي والنقود والأشياء الثمينة."
+        }
+      ]
+    }
+  ],
+  "modeles": [
+    "liste-hospitalisation",
+    "fiche-enfant"
+  ],
+  "liens": [],
+  "a_confirmer": [
+    {
+      "fr": "Nombre de copies et horaires du bureau",
+      "ar": "عدد النسخ وأوقات عمل المكتب"
+    }
+  ],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Admissions, direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

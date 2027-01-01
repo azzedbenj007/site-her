@@ -1,0 +1,56 @@
+{
+  "titre": "Enfant de plus de 1 an qui s’étouffe",
+  "titre_ar": "طفل أكبر من سنة يختنق",
+  "publie": true,
+  "groupe": "danger",
+  "ordre": 40,
+  "bouton": true,
+  "repere": "G04",
+  "a_savoir": {
+    "fr": "S’il tousse fort, pleure ou parle, ne le tapez pas : laissez-le tousser et surveillez-le. Agissez s’il n’arrive plus à tousser, à crier ou à respirer.",
+    "ar": "إذا كان يسعل بقوة أو يبكي أو يتكلم، لا تضربوه على ظهره: اتركوه يسعل وراقبوه. تدخلوا إذا لم يعد قادراً على السعال أو الصراخ أو التنفس."
+  },
+  "etapes": [
+    {
+      "fr": "Faites appeler le 141. Si vous êtes seul, appelez en haut-parleur et commencez tout de suite.",
+      "ar": "اطلبوا من شخص الاتصال بالرقم 141. إذا كنتم وحدكم، اتصلوا بمكبر الصوت وابدؤوا فوراً."
+    },
+    {
+      "fr": "Penchez-le en avant et donnez jusqu’à 5 claques nettes entre les omoplates.",
+      "ar": "اجعلوه ينحني إلى الأمام وأعطوه حتى 5 ضربات قوية بين لوحي الكتفين."
+    },
+    {
+      "fr": "Si rien ne sort, placez-vous derrière lui. Mettez un poing entre le nombril et le bas du sternum, et l’autre main par-dessus.",
+      "ar": "إذا لم يخرج شيء، قفوا خلفه. ضعوا قبضة يدكم بين السرة وأسفل عظم القص، واليد الأخرى فوقها."
+    },
+    {
+      "fr": "Tirez d’un coup sec vers vous et vers le haut, jusqu’à 5 fois.",
+      "ar": "اسحبوا بقوة وسرعة نحوكم وإلى الأعلى، حتى 5 مرات."
+    },
+    {
+      "fr": "Recommencez : 5 claques, 5 pressions. Arrêtez dès qu’il tousse, crie ou respire.",
+      "ar": "أعيدوا: 5 ضربات ثم 5 ضغطات. توقفوا بمجرد أن يسعل أو يصرخ أو يتنفس."
+    },
+    {
+      "fr": "S’il ne réagit plus, posez-le sur une surface dure et prévenez le 141. Si vous savez le faire, commencez la réanimation : 5 insufflations, puis le massage cardiaque.",
+      "ar": "إذا لم يعد يستجيب، ضعوه على سطح صلب وأخبروا 141. إذا كنتم تعرفون ذلك، ابدؤوا الإنعاش: 5 نفخات ثم تدليك القلب."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne cherchez pas l’objet avec le doigt si vous ne le voyez pas.",
+      "ar": "لا تبحثوا عن الجسم بالإصبع إذا كنتم لا ترونه."
+    }
+  ],
+  "ensuite": {
+    "fr": "Après des pressions sur le ventre, l’enfant doit toujours être examiné, même s’il va bien.",
+    "ar": "بعد الضغط على البطن، يجب دائماً أن يفحص الطبيب الطفل، حتى لو بدا بخير."
+  },
+  "source": "ERC et RCUK 2025",
+  "specialite": "Urgences, ORL",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

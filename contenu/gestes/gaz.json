@@ -1,0 +1,52 @@
+{
+  "titre": "Gaz ou fumée",
+  "titre_ar": "غاز أو دخان",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 210,
+  "bouton": false,
+  "repere": "G21",
+  "a_savoir": {
+    "fr": "Maux de tête, vomissements ou somnolence près d’un chauffe-eau, d’un brasero ou d’un feu : pensez au monoxyde de carbone.",
+    "ar": "صداع أو تقيؤ أو نعاس قرب سخان ماء أو مجمر أو نار: فكروا في أحادي أكسيد الكربون."
+  },
+  "etapes": [
+    {
+      "fr": "Sortez tout le monde à l’air libre, sans vous mettre en danger.",
+      "ar": "أخرجوا الجميع إلى الهواء الطلق دون تعريض أنفسكم للخطر."
+    },
+    {
+      "fr": "Ouvrez les fenêtres et coupez l’appareil si vous pouvez le faire en passant.",
+      "ar": "افتحوا النوافذ وأوقفوا الجهاز إن أمكن ذلك أثناء الخروج."
+    },
+    {
+      "fr": "Appelez le 141, ou le 15 en cas d’incendie.",
+      "ar": "اتصلوا بالرقم 141، أو 15 في حالة حريق."
+    },
+    {
+      "fr": "S’il est inconscient mais respire, couchez-le sur le côté. S’il ne respire pas, commencez la réanimation.",
+      "ar": "إذا كان فاقد الوعي ويتنفس، ضعوه على جنبه. إذا لم يتنفس، ابدؤوا الإنعاش."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne retournez pas à l’intérieur.",
+      "ar": "لا تعودوا إلى الداخل."
+    },
+    {
+      "fr": "N’allumez ni lumière ni flamme si cela sent le gaz.",
+      "ar": "لا تشعلوا الضوء أو النار إذا كانت هناك رائحة غاز."
+    }
+  ],
+  "ensuite": {
+    "fr": "Toutes les personnes présentes doivent être examinées, même si elles vont mieux dehors.",
+    "ar": "يجب فحص كل من كان حاضراً، حتى لو تحسنوا في الخارج."
+  },
+  "source": "",
+  "specialite": "Urgences, toxicologie",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

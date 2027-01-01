@@ -1,0 +1,77 @@
+{
+  "titre": "Boisson, ventre et urines",
+  "titre_ar": "الشرب والبطن والبول",
+  "ordre": 4,
+  "signes": [
+    {
+      "repere": "S22",
+      "fr": "Il ne peut plus boire ou téter, ou vomit tout",
+      "ar": "لا يستطيع الشرب أو الرضاعة، أو يتقيأ كل شيء",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Urgences, gastro-entérologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S23",
+      "fr": "Il a la bouche sèche, les yeux creux ou n’urine presque plus",
+      "ar": "فمه جاف أو عيناه غائرتان أو يكاد لا يتبول",
+      "conduite": "urg",
+      "source": "OMS",
+      "specialite": "Urgences, gastro-entérologie",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S24",
+      "fr": "Il vomit vert, du sang ou un liquide qui ressemble à du marc de café",
+      "ar": "يتقيأ سائلاً أخضر أو دماً أو سائلاً يشبه بقايا القهوة",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Chirurgie viscérale",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S25",
+      "fr": "Il a du sang dans les selles, ou des selles noires et collantes",
+      "ar": "يوجد دم في برازه، أو برازه أسود ولزج",
+      "conduite": "urg",
+      "source": "NHS, OMS",
+      "specialite": "Gastro-entérologie, chirurgie viscérale",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S26",
+      "fr": "Il a très mal au ventre tout à coup, ou son ventre est dur et gonflé",
+      "ar": "لديه ألم بطن شديد ومفاجئ، أو بطنه صلب ومنتفخ",
+      "conduite": "urg",
+      "source": "NHS",
+      "specialite": "Chirurgie viscérale",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S27",
+      "fr": "Un testicule devient tout à coup douloureux ou gonflé",
+      "ar": "ألم أو تورم مفاجئ في إحدى الخصيتين",
+      "conduite": "urg",
+      "source": "",
+      "specialite": "Chirurgie viscérale",
+      "statut": "a-valider",
+      "date": ""
+    },
+    {
+      "repere": "S28",
+      "fr": "Il boit et urine beaucoup, maigrit, puis vomit, respire vite ou a une haleine de fruit",
+      "ar": "يشرب ويتبول كثيراً وينقص وزنه، ثم يتقيأ أو يتنفس بسرعة أو تصبح لنفسه رائحة الفواكه",
+      "conduite": "141",
+      "source": "NHS",
+      "specialite": "Endocrinologie, diabète",
+      "statut": "a-valider",
+      "date": ""
+    }
+  ]
+}

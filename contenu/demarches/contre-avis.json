@@ -1,0 +1,40 @@
+{
+  "titre": "Je veux faire sortir mon enfant contre l’avis du médecin",
+  "titre_ar": "أريد إخراج طفلي ضد رأي الطبيب",
+  "publie": true,
+  "groupe": "sortie",
+  "ordre": 30,
+  "icone": "urg",
+  "repere": "D09",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Parlez d’abord au médecin : dites ce qui pose problème et demandez ce que risque votre enfant.",
+      "ar": "تحدثوا أولاً مع الطبيب: اشرحوا المشكل واسألوا عن المخاطر على طفلكم."
+    },
+    {
+      "fr": "Si vous maintenez votre décision, un procès-verbal est signé devant témoins.",
+      "ar": "إذا تمسكتم بقراركم، يُوقع محضر بحضور شهود."
+    },
+    {
+      "fr": "La mention « sortie contre avis médical » est portée sur le bulletin de sortie.",
+      "ar": "تُكتب عبارة «خروج ضد الرأي الطبي» على ورقة الخروج."
+    },
+    {
+      "fr": "Demandez l’ordonnance et les signes de danger. Si l’état de l’enfant s’aggrave, revenez tout de suite.",
+      "ar": "اطلبوا الوصفة وعلامات الخطر. إذا ساءت حالة الطفل، عودوا فوراً."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [],
+  "liens": [],
+  "a_confirmer": [],
+  "source": "Règlement intérieur des hôpitaux (arrêté 456-11)",
+  "relecteurs": "Direction, chefs de service",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

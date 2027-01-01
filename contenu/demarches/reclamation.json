@@ -1,0 +1,40 @@
+{
+  "titre": "Déposer une réclamation",
+  "titre_ar": "تقديم شكاية",
+  "publie": true,
+  "groupe": "papiers",
+  "ordre": 40,
+  "icone": "exam",
+  "repere": "D12",
+  "numeroter": true,
+  "etapes": [
+    {
+      "fr": "Parlez-en au responsable du service si c’est possible.",
+      "ar": "تحدثوا مع مسؤول المصلحة إن أمكن."
+    },
+    {
+      "fr": "Notez la date, le service et les faits.",
+      "ar": "سجلوا التاريخ والمصلحة والوقائع."
+    },
+    {
+      "fr": "Déposez la réclamation sur Chikaya Santé et gardez le numéro de suivi.",
+      "ar": "قدموا الشكاية عبر «شكاية الصحة» واحتفظوا برقم التتبع."
+    }
+  ],
+  "apporter": [],
+  "rubriques": [],
+  "modeles": [
+    "preparer-reclamation"
+  ],
+  "liens": [
+    "chikaya"
+  ],
+  "a_confirmer": [],
+  "source": "Chikaya Santé",
+  "relecteurs": "Direction",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "titre": "Coup de chaleur",
+  "titre_ar": "ضربة حرارة",
+  "publie": true,
+  "groupe": "accident",
+  "ordre": 220,
+  "bouton": false,
+  "repere": "G22",
+  "a_savoir": {
+    "fr": "Après une forte chaleur, il est brûlant, confus, somnolent ou vomit.",
+    "ar": "بعد حر شديد، يصبح جسمه ساخناً جداً أو مشوشاً أو ناعساً أو يتقيأ."
+  },
+  "etapes": [
+    {
+      "fr": "Appelez le 141.",
+      "ar": "اتصلوا بالرقم 141."
+    },
+    {
+      "fr": "Mettez-le à l’ombre ou dans une pièce fraîche et déshabillez-le.",
+      "ar": "ضعوه في الظل أو في غرفة باردة وانزعوا ملابسه."
+    },
+    {
+      "fr": "Mouillez tout son corps avec de l’eau fraîche et éventez-le.",
+      "ar": "بللوا جسمه كله بماء بارد غير مثلج وحركوا الهواء حوله."
+    },
+    {
+      "fr": "S’il est bien réveillé, faites-le boire par petites gorgées.",
+      "ar": "إذا كان مستيقظاً تماماً، أعطوه الماء برشفات صغيرة."
+    }
+  ],
+  "ne_pas_faire": [
+    {
+      "fr": "Ne le faites pas boire s’il est somnolent.",
+      "ar": "لا تعطوه الشراب إذا كان ناعساً."
+    },
+    {
+      "fr": "Ne laissez jamais un enfant seul dans une voiture.",
+      "ar": "لا تتركوا أبداً طفلاً وحده في السيارة."
+    }
+  ],
+  "ensuite": {
+    "fr": "Refroidissez-le d’abord, puis laissez les secours le transporter.",
+    "ar": "بردوا جسمه أولاً، ثم اتركوا الإسعاف ينقله."
+  },
+  "source": "ERC 2025",
+  "specialite": "Urgences, réanimation",
+  "validation": {
+    "statut": "a-valider",
+    "service": "",
+    "date": ""
+  }
+}
