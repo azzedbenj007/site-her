@@ -115,6 +115,7 @@ MOTS.push(
 ['نمرة النمرة نعيط نتصل تيليفون رقم تواصل nemra numero','c-contact'],
 ['جايين جاي بعاد بعيد البلاد jayin jay b3ad b3id','d-loin v-ville'],
 ['فاس مكناس طنجة وجدة أكادير ورزازات مراكش الناظور العيون الراشيدية خنيفرة القنيطرة الحسيمة تطوان الداخلة آسفي تازة fes meknes tanger oujda agadir ouarzazate marrakech nador laayoune errachidia khenifra kenitra hoceima tetouan dakhla safi taza settat casa casablanca','d-loin v-ville','nom'],
+['مريض مريضة مرض mrid mrida mrad malade','d-urgence s-urgences u-page'],
 ['سخون سخونة سخانة سخن حرارة حمى حمة الحمى عرقان كيعرق 7omma homma skhoun temperature 37 38 39 40 41','u-fievre u-signes-3'],
 ['كيرد يرد رد تقيا كيتقيا يتقيأ قيء القيا إسهال ishal lishal كرش كرشو كرشها جارية حلات مصارن مغص البطن بطنه بطني فشفان يشرب ياكل ماكياكلش yakoul yakol kayakoulch makayakoulch إمساك قبض constipe constipation red rad kayred kerch ventre vomit mange boit','u-diarrhee u-signes-4'],
 ['كيكح كحة الكحة يسعل سعال تنفس يتنفس كيتنفس نفس ضيقة كيصفر زرق زراق زرقين مخنوق صدرو يلهث كينهج nhej bronchiolite koh koha lkoha kouha kou7 tousse toux respire bleu poitrine','u-signes-1 u-asthme'],
