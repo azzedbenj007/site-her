@@ -128,3 +128,5 @@ W(new URL((l?'ar/':'')+p+'.html',R),`<!doctype html>
 W(new URL((l?'ar/':'')+'hospitalisation.html',R),`<!doctype html><html lang="${t('fr','ar')}" dir="${t('ltr','rtl')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${nomH}</title><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="0;url=demarches.html#admission"></head><body><p><a href="demarches.html#admission">${t('Cette page est maintenant dans Démarches.','هذه الصفحة موجودة الآن ضمن الإجراءات.')}</a></p></body></html>
 `);
 }
+// Une erreur ici ne bloque jamais le site : l'ancien document de l'assistant est gardé.
+await import('./assistant.mjs').catch(e=>console.log('::warning::'+e.message));
