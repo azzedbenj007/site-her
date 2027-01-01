@@ -1,4 +1,4 @@
-import {writeFileSync as W,mkdirSync,readFileSync} from 'node:fs';
+import {writeFileSync as W,mkdirSync,readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
 import {demarches as D0,groupes,modeles,liens} from './demarches.mjs';
 import {gestes as G0,sources,groupesGestes} from './gestes.mjs';
 import {plan,lieux} from './plan.mjs';
@@ -33,6 +33,10 @@ geste:Object.fromEntries(G0.map(g=>[g.id,g.n[0]])),demarche:Object.fromEntries(D
 service:Object.fromEntries(brut.services.map(s=>[s.id,s.n?.[0]??s.nom?.[0]])),question:Object.fromEntries(brut.questions.map(q=>[cle(q.q[0]),q.q[0]])),
 document:{...Object.fromEntries(Object.entries(modeles).map(([k,v])=>[k,v[0]])),'plan-patient':'Plan de l’hôpital'},
 action:{'appel-141':'Appuie sur « Appeler le 141 »','appel-15':'Appuie sur « 15 »','appel-antipoison':'Appuie sur le centre antipoison','appel-hopital':'Appuie sur le standard de l’hôpital','itineraire-google':'Itinéraire Google Maps','itineraire-waze':'Itinéraire Waze','itineraire-osm':'Itinéraire OpenStreetMap','partage-whatsapp':'Partage par WhatsApp','lien-officiel':'Lien vers un site officiel',recherche:'Utilise la recherche','recherche-vide':'Recherche sans résultat'}},null,1));
+await import('./recherche.mjs').catch(e=>console.log('::warning::'+e.message));
+// Empreinte ajoutée au nom des fichiers : après une modification, le navigateur ne mélange pas l'ancien style et la nouvelle page.
+const empreinte=(...f)=>{const h=createHash('sha256');for(const n of f)h.update(readFileSync(new URL('assets/'+n,R)));return '?v='+h.digest('hex').slice(0,8)};
+const vCss=empreinte('style.css'),vJs=empreinte('site.js'),vRech=empreinte('recherche.js','recherche-moteur.js','recherche.json'),vLang=empreinte('langue.js');
 for(const l of [0,1]){
 const t=(f,a)=>l?a:f,x=p=>p[l],A=l?'../assets/':'assets/',dt=l?'ar-MA':'fr-FR';
 const tel=(n,h)=>`<a class="num" dir="ltr" href="tel:${h||n.replace(/ /g,'')}">${n}</a>`;
@@ -123,8 +127,8 @@ W(new URL((l?'ar/':'')+p+'.html',R),`<!doctype html>
 <html lang="${t('fr','ar')}" dir="${t('ltr','rtl')}" class="sansjs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${titre}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data:;connect-src 'self' ${new URL(STATS).origin};form-action 'none';base-uri 'none'"><meta name="stats" content="${STATS}"><meta name="referrer" content="no-referrer">
-<link rel="icon" href="${A}icone.png" type="image/png"><link rel="alternate" hreflang="${t('ar','fr')}" href="${l?'../':'ar/'}${p}.html"><link rel="stylesheet" href="${A}style.css"><script src="${A}site.js" defer></script><script src="${A}recherche.js" defer></script></head>
-<body>${p==='index'&&!l?choix:''}<script src="${A}langue.js"></script><a class="saut" href="#contenu">${t('Aller au contenu','الانتقال إلى المحتوى')}</a>
+<link rel="icon" href="${A}icone.png" type="image/png"><link rel="alternate" hreflang="${t('ar','fr')}" href="${l?'../':'ar/'}${p}.html"><link rel="stylesheet" href="${A}style.css${vCss}"><script src="${A}site.js${vJs}" defer></script><script src="${A}recherche.js${vRech}" defer></script></head>
+<body>${p==='index'&&!l?choix:''}<script src="${A}langue.js${vLang}"></script><a class="saut" href="#contenu">${t('Aller au contenu','الانتقال إلى المحتوى')}</a>
 <div class="projet"><div class="w"><strong>${t('Projet de site, non officiel.','مشروع موقع غير رسمي.')}</strong> ${t('Contenu en attente de validation par la direction de l’hôpital.','المحتوى في انتظار مصادقة إدارة المستشفى.')}</div></div>
 <header><div class="w barre"><a class="nom" href="index.html">${logo(A,'embleme')}<span>${nomH}</span></a><nav id="nav" aria-label="${t('Menu principal','القائمة الرئيسية')}"><ul>${pages.slice(1).filter(k=>k!=='actualites').map(k=>`<li><a href="${k}.html"${k===p?' aria-current="page"':''}>${nav[k]}</a></li>`).join('')}</ul></nav><button class="loupe" data-rech hidden aria-label="${t('Rechercher dans le site','البحث في الموقع')}">${loupe}</button><a class="lang" lang="${t('ar','fr')}" data-langue="${t('ar','fr')}" href="${l?'../':'ar/'}${p}.html">${t('العربية','Français')}</a><button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${t('Menu','القائمة')}"><span class="long">${t('Menu','القائمة')}</span><span class="court">☰</span></button></div></header>
 <main id="contenu">${corps}</main>${frise}
@@ -136,4 +140,3 @@ W(new URL((l?'ar/':'')+'hospitalisation.html',R),`<!doctype html><html lang="${t
 }
 // Une erreur ici ne bloque jamais le site : l'ancien document de l'assistant est gardé.
 await import('./assistant.mjs').catch(e=>console.log('::warning::'+e.message));
-await import('./recherche.mjs').catch(e=>console.log('::warning::'+e.message));

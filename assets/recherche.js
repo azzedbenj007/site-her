@@ -2,9 +2,9 @@
 (()=>{const d=document.getElementById('rech');if(!d||!d.showModal)return;
 const ar=document.documentElement.lang==='ar'?1:0,t=(f,a)=>ar?a:f,base=new URL(ar?'../':'./',location.href),pages=new URL('./',location.href);
 const champ=d.querySelector('input'),liste=d.querySelector('.res'),etat=d.querySelector('.etat'),idees=d.querySelector('.idees'),danger=d.querySelector('.danger');
-const ici=document.currentScript.src;let moteur,types,attente,minuteur;
+const ici=document.currentScript.src,fichier=n=>new URL(n+new URL(ici).search,ici).href;let moteur,types,attente,minuteur;
 const mesure=c=>document.dispatchEvent(new CustomEvent('mesure',{detail:c}));
-const charger=()=>attente??=Promise.all([import(new URL('recherche-moteur.js',ici)),fetch(new URL('recherche.json',ici)).then(r=>{if(!r.ok)throw 0;return r.json()})])
+const charger=()=>attente??=Promise.all([import(fichier('recherche-moteur.js')),fetch(fichier('recherche.json')).then(r=>{if(!r.ok)throw 0;return r.json()})])
  .then(([m,i])=>{types=i.types;moteur=m.preparer(i)}).catch(e=>{attente=null;throw e});
 const el=(n,c,x)=>{const e=document.createElement(n);if(c)e.className=c;if(x)e.textContent=x;return e};
 function carte(f,un){const a=el('a','carte carte-'+f.k),li=el('li');a.href=new URL(f.u,f.k==='p'?base:pages);
